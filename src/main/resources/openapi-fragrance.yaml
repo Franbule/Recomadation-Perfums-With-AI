@@ -1,0 +1,189 @@
+openapi: 3.0.3
+info:
+  title: Fragrance Generator API
+  description: API para la generación y recomendación de fragancias personalizadas.
+  version: 1.0.0
+
+paths:
+  /generateFragance:
+    get:
+      summary: Genera una lista de fragancias personalizadas
+      description: Devuelve un array de perfumes recomendados según la actitud, plan, look y género del usuario.
+      operationId: generateFragance
+      parameters:
+        - name: actitud
+          in: query
+          required: true
+          description: Actitud del usuario (e.g. energético, relajado, aventurero)
+          schema:
+            type: string
+        - name: plan
+          in: query
+          required: true
+          description: Plan o actividad del usuario (e.g. trabajo, cita, deporte)
+          schema:
+            type: string
+        - name: look
+          in: query
+          required: true
+          description: Estilo o look del usuario (e.g. casual, formal, urbano)
+          schema:
+            type: string
+        - name: genero
+          in: query
+          required: true
+          description: Género del usuario (e.g. hombre, mujer, unisex)
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Lista de fragancias recomendadas
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Perfume'
+              example:
+                - NameProduct: "MAN BLUE SPIRIT SUMMER EDT 100ML ( 3.4 FL.OZ )"
+                  Price: 12.95
+                  Description: "Ver en web"
+                  Image: "https://static.zara.net/assets/public/910f/aa92/7d114758af38/3ee4cb0c51a2/20210295999-e1/20210295999-e1.jpg?ts=1771579120505&w=2400"
+                  Capacity:
+                    - "100 ML"
+                    - "200 ML"
+                  Mood: "Unknown"
+                  ProductLink: "https://www.zara.com/es/es/man-blue-spirit-summer-edt-100ml---3-4-fl-oz---p20210295.html"
+                  Category: "MAN - PERFUME"
+                - NameProduct: "SEOUL SUMMER EDT 100ML ( 3.4 FL.OZ )"
+                  Price: 12.95
+                  Description: "Ver en web"
+                  Image: "https://static.zara.net/assets/public/6bcc/b26d/39a14d6f979c/6467f15eb51b/20210298999-e1/20210298999-e1.jpg?ts=1771579115174&w=2400"
+                  Capacity:
+                    - "100ML"
+                  Mood: "Unknown"
+                  ProductLink: "https://www.zara.com/es/es/seoul-summer-edt-100ml---3-4-fl-oz---p20210298.html"
+                  Category: "MAN - PERFUME"
+                - NameProduct: "MAN GREEN SAVAGE SUMMER EDT 100ML ( 3.4 FL.OZ )"
+                  Price: 12.95
+                  Description: "Ver en web"
+                  Image: "https://static.zara.net/assets/public/a8d7/b27e/79c34c78b918/9962aec8f342/20210296999-e1/20210296999-e1.jpg?ts=1771579111090&w=2400"
+                  Capacity:
+                    - "100ML"
+                  Mood: "Unknown"
+                  ProductLink: "https://www.zara.com/es/es/man-green-savage-summer-edt-100ml---3-4-fl-oz---p20210296.html"
+                  Category: "MAN - PERFUME"
+        '400':
+          description: Parámetros inválidos o faltantes
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '500':
+          description: Error interno del servidor
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /generateLook:
+    get:
+      summary: Analiza una foto y genera una descripción del look
+      description: Recibe la URL de una imagen del usuario y devuelve una descripción textual del look detectado.
+      operationId: generateLook
+      parameters:
+        - name: foto
+          in: query
+          required: true
+          description: URL de la foto del usuario para analizar el look
+          schema:
+            type: string
+            format: uri
+      responses:
+        '200':
+          description: Descripción del look generada correctamente
+          content:
+            application/json:
+              schema:
+                type: string
+                description: Descripción textual del look detectado en la imagen
+                example: "Look urbano y sofisticado, con tonos oscuros y estilo casual-elegante."
+        '400':
+          description: Parámetros inválidos o imagen no proporcionada
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '500':
+          description: Error interno del servidor
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+components:
+  schemas:
+    Perfume:
+      type: object
+      description: Objeto que representa un perfume del catálogo
+      required:
+        - NameProduct
+        - Price
+        - Description
+        - Capacity
+        - Mood
+        - ProductLink
+        - Category
+      properties:
+        NameProduct:
+          type: string
+          description: Nombre completo del producto
+          example: "MAN BLUE SPIRIT SUMMER EDT 100ML ( 3.4 FL.OZ )"
+        Price:
+          type: number
+          format: float
+          description: Precio del producto en euros
+          example: 12.95
+        Description:
+          type: string
+          description: Descripción detallada del perfume y sus notas olfativas
+          example: "Eau de Toilette. La versión Summer de Blue Spirit reinterpreta su carácter con una energía más luminosa y dinámica."
+        Image:
+          type: string
+          description: URL de la imagen del producto (puede estar vacía)
+          example: ""
+        Capacity:
+          type: array
+          description: Lista de capacidades disponibles
+          items:
+            type: string
+          example:
+            - "100 ML"
+        Mood:
+          type: string
+          description: Estado de ánimo o ambiente asociado al perfume
+          example: "Unknown"
+        ProductLink:
+          type: string
+          format: uri
+          description: URL directa al producto en la tienda
+          example: "https://www.zara.com/es/es/man-blue-spirit-summer-edt-100ml---3-4-fl-oz---p20210295.html"
+        Category:
+          type: string
+          description: Categoría del producto (género y tipo)
+          example: "MAN - PERFUME"
+
+    Error:
+      type: object
+      required:
+        - code
+        - message
+      properties:
+        code:
+          type: integer
+          description: Código de error HTTP
+          example: 400
+        message:
+          type: string
+          description: Descripción del error
+          example: "El parámetro 'actitud' es requerido"
