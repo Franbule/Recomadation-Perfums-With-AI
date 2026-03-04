@@ -1,60 +1,53 @@
 package com.ejemplo.backfragance.look.infrastructure;
 
 import com.ejemplo.backfragance.look.ports.VisionClient;
+import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.ai.chat.messages.UserMessage;
-import org.springframework.ai.chat.model.ChatModel;
-import org.springframework.ai.chat.model.ChatResponse;
-import org.springframework.ai.chat.prompt.Prompt;
-import org.springframework.ai.content.Media;
-import org.springframework.beans.factory.annotation.Qualifier;
-import org.springframework.stereotype.Component;
+import org.springframework.ai.model.Media;
+import org.springframework.core.io.ByteArrayResource;
+import org.springframework.stereotype.Service;
 import org.springframework.util.MimeTypeUtils;
 import org.springframework.web.multipart.MultipartFile;
 
 import java.io.IOException;
 
-@Component
+@Service
 public class GeminiVisionAdapter implements VisionClient {
 
-    private final ChatModel chatModel;
+    private final ChatClient chatClient;
 
-    public GeminiVisionAdapter(@Qualifier("visionChatModel") ChatModel chatModel) {
-        this.chatModel = chatModel;
+    public GeminiVisionAdapter(ChatClient.Builder chatClientBuilder) {
+        this.chatClient = chatClientBuilder.build();
     }
 
     @Override
     public String analyze(MultipartFile image) {
-        return analyze(image, """
-                Analyze the fashion style in this image. Describe:
-                - The overall style (casual, formal, sporty, bohemian, etc.)
-                - Colors and patterns
-                - Types of clothing items visible
-                - Overall mood/vibe
-                """);
+        return analyze(image, "Analiza esta imagen y describe detalladamente el estilo de vestimenta de la persona");
     }
 
     @Override
-    public String analyze(MultipartFile image, String customPrompt) {
+    public String analyze(MultipartFile image, String prompt) {
         try {
+            // Convertir MultipartFile a bytes
             byte[] imageBytes = image.getBytes();
-            String mimeType = image.getContentType() != null
-                    ? image.getContentType() : "image/jpeg";
 
-            Media media = new Media(
-                    MimeTypeUtils.parseMimeType(mimeType),
-                    new org.springframework.core.io.ByteArrayResource(imageBytes)
-            );
+            // Crear recurso desde los bytes
+            var imageResource = new ByteArrayResource(imageBytes);
 
-            UserMessage message = UserMessage.builder()
-                    .text(customPrompt)
-                    .media(media)
-                    .build();
+            // Crear Media
+            var media = new Media(MimeTypeUtils.IMAGE_JPEG, imageResource);
 
-            ChatResponse response = chatModel.call(new Prompt(message));
-            return response.getResult().getOutput().getText();
+            // Crear mensaje con texto e imagen
+            var userMessage = new UserMessage(prompt, media);
+
+            // Llamar a OpenAI Vision
+            return chatClient.prompt()
+                    .messages(userMessage)
+                    .call()
+                    .content();
 
         } catch (IOException e) {
-            throw new RuntimeException("Failed to process image", e);
+            throw new RuntimeException("Error al procesar la imagen: " + e.getMessage(), e);
         }
     }
 }

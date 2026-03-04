@@ -20,17 +20,13 @@ public class AiConfig {
             @Value("${spring.ai.openai.base-url}") String baseUrl,
             @Value("${spring.ai.openai.chat.options.model}") String model) {
 
-        OpenAiApi api = OpenAiApi.builder()
-                .apiKey(apiKey)
-                .baseUrl(baseUrl)
-                .build();
+        // Constructor directo (sin builder)
+        OpenAiApi api = new OpenAiApi(baseUrl, apiKey);
 
-        return OpenAiChatModel.builder()
-                .openAiApi(api)
-                .defaultOptions(OpenAiChatOptions.builder()
-                        .model(model)
-                        .build())
-                .build();
+        // OpenAiChatModel SÍ tiene builder
+        return new OpenAiChatModel(api, OpenAiChatOptions.builder()
+                .model(model)
+                .build());
     }
 
     // Bean de visión — lo inyecta GeminiVisionAdapter con @Qualifier
@@ -41,16 +37,12 @@ public class AiConfig {
             @Value("${vision.base-url}") String baseUrl,
             @Value("${vision.model}") String model) {
 
-        OpenAiApi api = OpenAiApi.builder()
-                .apiKey(apiKey)
-                .baseUrl(baseUrl)
-                .build();
+        // Constructor directo (sin builder)
+        OpenAiApi api = new OpenAiApi(baseUrl, apiKey);
 
-        return OpenAiChatModel.builder()
-                .openAiApi(api)
-                .defaultOptions(OpenAiChatOptions.builder()
-                        .model(model)
-                        .build())
-                .build();
+        // OpenAiChatModel con constructor
+        return new OpenAiChatModel(api, OpenAiChatOptions.builder()
+                .model(model)
+                .build());
     }
 }
