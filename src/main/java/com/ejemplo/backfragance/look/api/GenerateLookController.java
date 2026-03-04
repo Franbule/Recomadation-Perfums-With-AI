@@ -8,8 +8,9 @@ import org.springframework.web.multipart.MultipartFile;
 
 @RestController
 @RequestMapping("/generateLook")
+@CrossOrigin(origins = "http://localhost:5173")
 public class GenerateLookController {
-    
+
     private final LookAgent lookAgent;
 
     public GenerateLookController(LookAgent lookAgent) {
