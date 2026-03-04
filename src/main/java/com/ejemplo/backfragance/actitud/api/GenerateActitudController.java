@@ -4,7 +4,6 @@ import com.ejemplo.backfragance.actitud.application.ActitudAgent;
 import com.ejemplo.backfragance.model.ActitudResponse;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-import org.springframework.web.multipart.MultipartFile;
 
 @RestController
 @RequestMapping("/generateActitud")
@@ -17,9 +16,9 @@ public class GenerateActitudController {
         this.actitudAgent = actitudAgent;
     }
 
-    @PostMapping
-    public ResponseEntity<ActitudResponse> generateActitud(@RequestParam("foto") MultipartFile foto) {
-        ActitudResponse actitudResponse = actitudAgent.analyzeImage(foto);
+    @GetMapping
+    public ResponseEntity<ActitudResponse> generateActitud(@RequestParam("descripcion") String descripcion) {
+        ActitudResponse actitudResponse = actitudAgent.analyzeDescription(descripcion);
         return ResponseEntity.ok(actitudResponse);
     }
 }

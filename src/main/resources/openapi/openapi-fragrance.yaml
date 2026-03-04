@@ -127,22 +127,17 @@ paths:
                 $ref: '#/components/schemas/Error'
 
   /generateActitud:
-    post:
-      summary: Analiza una foto y determina la actitud del usuario
-      description: Recibe una imagen y devuelve la actitud detectada.
+    get:
+      summary: Clasifica una descripción de una actitud en una categoría
+      description: Recibe una descripción en texto libre y devuelve la actitud más adecuada.
       operationId: generateActitud
-      requestBody:
-        required: true
-        content:
-          multipart/form-data:
-            schema:
-              type: object
-              required:
-                - foto
-              properties:
-                foto:
-                  type: string
-                  format: binary
+      parameters:
+        - name: descripcion
+          in: query
+          required: true
+          description: Descripción libre de la actitud del usuario
+          schema:
+            type: string
       responses:
         '200':
           description: Actitud determinada correctamente
@@ -162,7 +157,6 @@ paths:
             application/json:
               schema:
                 $ref: '#/components/schemas/Error'
-
 components:
   schemas:
     Perfume:
