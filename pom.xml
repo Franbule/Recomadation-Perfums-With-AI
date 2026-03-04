@@ -28,7 +28,7 @@
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-web</artifactId>
         </dependency>
-
+        
         <!-- Spring AI OpenAI (compatible con Gemini) -->
         <dependency>
             <groupId>org.springframework.ai</groupId>
