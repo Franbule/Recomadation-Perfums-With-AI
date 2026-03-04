@@ -1,0 +1,261 @@
+openapi: 3.0.3
+info:
+  title: Fragrance Generator API
+  description: API para la generación y recomendación de fragancias personalizadas.
+  version: 1.0.0
+
+paths:
+  /generateFragance:
+    get:
+      summary: Genera una lista de fragancias personalizadas
+      description: Devuelve un array de perfumes recomendados según la actitud, plan, look y género del usuario.
+      operationId: generateFragance
+      parameters:
+        - name: actitud
+          in: query
+          required: true
+          description: Actitud del usuario
+          schema:
+            type: string
+        - name: plan
+          in: query
+          required: true
+          description: Plan o actividad del usuario
+          schema:
+            type: string
+        - name: look
+          in: query
+          required: true
+          description: Estilo o look del usuario
+          schema:
+            type: string
+        - name: genero
+          in: query
+          required: true
+          description: Género del usuario
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Lista de fragancias recomendadas
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Perfume'
+        '400':
+          description: Parámetros inválidos o faltantes
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '500':
+          description: Error interno del servidor
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /generateLook:
+    post:
+      summary: Analiza una foto y genera una descripción del look
+      description: Recibe una imagen y devuelve el estilo detectado.
+      operationId: generateLook
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              required:
+                - foto
+              properties:
+                foto:
+                  type: string
+                  format: binary
+      responses:
+        '200':
+          description: Look detectado correctamente
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/LookResponse'
+        '400':
+          description: Parámetros inválidos
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '500':
+          description: Error interno del servidor
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /generatePlan:
+    get:
+      summary: Clasifica una descripción de plan en una categoría
+      description: Recibe una descripción en texto libre y devuelve el plan más adecuado.
+      operationId: generatePlan
+      parameters:
+        - name: descripcion
+          in: query
+          required: true
+          description: Descripción libre del plan del usuario
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Plan determinado correctamente
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PlanResponse'
+        '400':
+          description: Parámetros inválidos
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '500':
+          description: Error interno del servidor
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /generateActitud:
+    post:
+      summary: Analiza una foto y determina la actitud del usuario
+      description: Recibe una imagen y devuelve la actitud detectada.
+      operationId: generateActitud
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              required:
+                - foto
+              properties:
+                foto:
+                  type: string
+                  format: binary
+      responses:
+        '200':
+          description: Actitud determinada correctamente
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ActitudResponse'
+        '400':
+          description: Parámetros inválidos
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '500':
+          description: Error interno del servidor
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+components:
+  schemas:
+    Perfume:
+      type: object
+      required:
+        - NameProduct
+        - Price
+        - Description
+        - Capacity
+        - Mood
+        - ProductLink
+        - Category
+      properties:
+        NameProduct:
+          type: string
+        Price:
+          type: number
+          format: float
+        Description:
+          type: string
+        Image:
+          type: string
+        Capacity:
+          type: array
+          items:
+            type: string
+        Mood:
+          type: string
+        ProductLink:
+          type: string
+          format: uri
+        Category:
+          type: string
+
+    LookResponse:
+      type: object
+      required:
+        - look
+        - description
+      properties:
+        look:
+          type: string
+          enum:
+            - casual
+            - elegante
+            - deportivo
+            - urban
+            - hippie
+        description:
+          type: string
+
+    PlanResponse:
+      type: object
+      required:
+        - plan
+        - description
+      properties:
+        plan:
+          type: string
+          enum:
+            - trabajo
+            - cita romantica
+            - en casita
+            - gym
+            - fiesta
+        description:
+          type: string
+
+    ActitudResponse:
+      type: object
+      required:
+        - actitud
+        - description
+      properties:
+        actitud:
+          type: string
+          enum:
+            - seguridad
+            - relajacion
+            - sofisticacion
+            - atrevimiento
+            - coqueteria
+            - energia
+        description:
+          type: string
+
+    Error:
+      type: object
+      required:
+        - code
+        - message
+      properties:
+        code:
+          type: integer
+        message:
+          type: string
