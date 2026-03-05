@@ -1,40 +1,39 @@
 package com.ejemplo.backfragance.actitud.application;
 
-import com.ejemplo.backfragance.look.ports.VisionClient;
+import com.ejemplo.backfragance.catalog.ports.LlmClient;
 import com.ejemplo.backfragance.model.ActitudResponse;
 import org.springframework.stereotype.Component;
-import org.springframework.web.multipart.MultipartFile;
 
 @Component
 public class ActitudAgent {
-    
-    private final VisionClient visionClient;
 
-    public ActitudAgent(VisionClient visionClient) {
-        this.visionClient = visionClient;
+    private final LlmClient llmClient;
+
+    public ActitudAgent(LlmClient llmClient) {
+        this.llmClient = llmClient;
     }
 
-    public ActitudResponse analyzeImage(MultipartFile image) {
+    public ActitudResponse analyzeDescription(String description) {
         String prompt = """
-            Analyze this image and determine the person's attitude or vibe.
-            
-            Return ONLY a JSON object with this exact format (no other text):
-            {"actitud": "ATTITUDE", "description": "2-3 sentence description"}
-            
-            Attitude must be one of: seguridad, relajacion, sofisticacion, atrevimiento, coqueteria, energia
-            
-            Consider the person's expression, style, posture, and overall energy.
-            """;
-        
-        String response = visionClient.analyze(image, prompt);
-        
+                Analyze this description and determine the person's attitude or vibe: "%s"
+                
+                Return ONLY a JSON object with this exact format (no other text):
+                {"actitud": "ATTITUDE", "description": "2-3 sentence description"}
+                
+                Attitude must be one of: seguridad, relajacion, sofisticacion, atrevimiento, coqueteria, energia
+                
+                Consider the person's mood, energy level, and overall feeling described.
+                """.formatted(description);
+
+        String response = llmClient.generate(prompt);
+
         return parseResponse(response);
     }
 
     private ActitudResponse parseResponse(String response) {
         try {
             String lowerResponse = response.toLowerCase();
-            
+
             ActitudResponse.ActitudEnum actitudType;
             if (lowerResponse.contains("seguridad") || lowerResponse.contains("confidence") || lowerResponse.contains("confident") || lowerResponse.contains("secure")) {
                 actitudType = ActitudResponse.ActitudEnum.SEGURIDAD;
@@ -51,7 +50,7 @@ public class ActitudAgent {
             } else {
                 actitudType = ActitudResponse.ActitudEnum.SEGURIDAD;
             }
-            
+
             return new ActitudResponse(actitudType, response);
         } catch (Exception e) {
             return new ActitudResponse(ActitudResponse.ActitudEnum.SEGURIDAD, response);

@@ -3,14 +3,11 @@ package com.ejemplo.backfragance.actitud.api;
 import com.ejemplo.backfragance.actitud.application.ActitudAgent;
 import com.ejemplo.backfragance.model.ActitudResponse;
 import org.springframework.http.ResponseEntity;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RequestParam;
-import org.springframework.web.bind.annotation.RestController;
-import org.springframework.web.multipart.MultipartFile;
+import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/generateActitud")
+@CrossOrigin(origins = "http://localhost:5173")
 public class GenerateActitudController {
 
     private final ActitudAgent actitudAgent;
@@ -19,9 +16,9 @@ public class GenerateActitudController {
         this.actitudAgent = actitudAgent;
     }
 
-    @PostMapping
-    public ResponseEntity<ActitudResponse> generateActitud(@RequestParam("foto") MultipartFile foto) {
-        ActitudResponse actitudResponse = actitudAgent.analyzeImage(foto);
+    @GetMapping
+    public ResponseEntity<ActitudResponse> generateActitud(@RequestParam("descripcion") String descripcion) {
+        ActitudResponse actitudResponse = actitudAgent.analyzeDescription(descripcion);
         return ResponseEntity.ok(actitudResponse);
     }
 }
