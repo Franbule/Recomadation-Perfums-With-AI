@@ -41,7 +41,7 @@ build:
 deploy:
   stage: deploy
   script:
-    - curl -fsSL https://railway.app/install.sh | sh
+    - npm install -g @railway/cli
     - railway up --service $RAILWAY_SERVICE_ID --detach
   environment:
     name: production
