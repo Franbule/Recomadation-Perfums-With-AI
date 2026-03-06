@@ -5,11 +5,11 @@ info:
   version: 1.0.0
 
 paths:
-  /generateFragance:
+  /generateFraganceAdult:
     get:
-      summary: Genera una lista de fragancias personalizadas
+      summary: Genera una lista de fragancias personalizadas para adultos
       description: Devuelve un array de perfumes recomendados según la actitud, plan, look y género del usuario.
-      operationId: generateFragance
+      operationId: generateFraganceAdult
       parameters:
         - name: actitud
           in: query
@@ -32,9 +32,67 @@ paths:
         - name: genero
           in: query
           required: true
-          description: Género del usuario
+          description: Género del usuario (hombre, mujer)
           schema:
             type: string
+            enum:
+              - hombre
+              - mujer
+      responses:
+        '200':
+          description: Lista de fragancias recomendadas
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Perfume'
+        '400':
+          description: Parámetros inválidos o faltantes
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '500':
+          description: Error interno del servidor
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /generateFraganceKids:
+    get:
+      summary: Genera una lista de fragancias personalizadas para niños
+      description: Devuelve un array de perfumes recomendados según el color favorito, superhéroe favorito, animal favorito y género del niño.
+      operationId: generateFraganceKids
+      parameters:
+        - name: color
+          in: query
+          required: true
+          description: Color favorito del niño
+          schema:
+            type: string
+        - name: superheroe
+          in: query
+          required: true
+          description: Superhéroe favorito del niño
+          schema:
+            type: string
+        - name: animal
+          in: query
+          required: true
+          description: Animal favorito del niño
+          schema:
+            type: string
+        - name: genero
+          in: query
+          required: true
+          description: Género del niño (niño, niña)
+          schema:
+            type: string
+            enum:
+              - niño
+              - niña
       responses:
         '200':
           description: Lista de fragancias recomendadas
