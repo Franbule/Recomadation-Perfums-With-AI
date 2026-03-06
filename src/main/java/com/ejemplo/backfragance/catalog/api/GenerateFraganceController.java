@@ -1,16 +1,17 @@
 package com.ejemplo.backfragance.catalog.api;
 
+import com.ejemplo.backfragance.api.GenerateFraganceAdultApi;
+import com.ejemplo.backfragance.api.GenerateFraganceKidsApi;
 import com.ejemplo.backfragance.catalog.application.FraganceAgent;
 import com.ejemplo.backfragance.model.Perfume;
 import org.springframework.http.ResponseEntity;
-import org.springframework.web.bind.annotation.*;
+import org.springframework.web.bind.annotation.RestController;
 
 import java.util.List;
 import java.util.Map;
 
 @RestController
-@RequestMapping("/generateFragance")
-public class GenerateFraganceController {
+public class GenerateFraganceController implements GenerateFraganceAdultApi, GenerateFraganceKidsApi {
 
     private final FraganceAgent fraganceAgent;
 
@@ -18,12 +19,9 @@ public class GenerateFraganceController {
         this.fraganceAgent = fraganceAgent;
     }
 
-    @GetMapping("/adult")
+    @Override
     public ResponseEntity<List<Perfume>> generateFraganceAdult(
-            @RequestParam String actitud,
-            @RequestParam String plan,
-            @RequestParam String look,
-            @RequestParam String genero) {
+            String actitud, String plan, String look, String genero) {
 
         List<Perfume> perfumes = fraganceAgent.recommendPerfumes(Map.of(
                 "actitud", actitud,
@@ -31,15 +29,13 @@ public class GenerateFraganceController {
                 "look",    look,
                 "genero",  genero
         ));
+
         return ResponseEntity.ok(perfumes);
     }
 
-    @GetMapping("/kids")
+    @Override
     public ResponseEntity<List<Perfume>> generateFraganceKids(
-            @RequestParam String color,
-            @RequestParam String superheroe,
-            @RequestParam String animal,
-            @RequestParam String genero) {
+            String color, String superheroe, String animal, String genero) {
 
         List<Perfume> perfumes = fraganceAgent.recommendPerfumes(Map.of(
                 "color",      color,
@@ -47,6 +43,7 @@ public class GenerateFraganceController {
                 "animal",     animal,
                 "genero",     genero
         ));
+
         return ResponseEntity.ok(perfumes);
     }
 }
