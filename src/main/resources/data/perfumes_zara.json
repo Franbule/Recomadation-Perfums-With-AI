@@ -3228,1588 +3228,1582 @@
       "Category": "WOMAN - PERFUME"
     }
   ],
-  "PerfumeKid": {
-    "boys_6_14": [
-      {
-        "NameProduct": "Botella de perfume azul con texto \"ZARA TEAM 67 SIX SEVEN\" y sombra proyectada en el fondo.",
-        "Price": 0.0,
-        "Description": "Ver en web",
-        "Image": "https://static.zara.net/assets/public/1f00/1f40/782943a68247/a5aa35890c06/20310509999-e3/20310509999-e3.jpg?ts=1770907310680&w=2400",
-        "Capacity": [],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/zara-team-67-six-seven-edt-50-ml--1-7-fl--oz--p20310509.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "ZARA TEAM 67 SIX SEVEN EDT 50 ML (1.7 FL. OZ)",
-        "Price": 7.95,
-        "Description": "Eau de toilette frutal. Inspirado en la tendencia viral 67 este perfume se compone de jugosa piña, limpio tomillo blanco yenvolvente musgo, una fragancia que juega con contrastes frescos y urbanos, pensada para quienes entienden el código sin necesidad de explicarlo. Contiene una pulsera con el nombre de la colonia.",
-        "Image": "https://static.zara.net/assets/public/1f00/1f40/782943a68247/a5aa35890c06/20310509999-e3/20310509999-e3.jpg?ts=1770907310680&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/zara-team-67-six-seven-edt-50-ml--1-7-fl--oz--p20310509.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "STITCH ANGEL © DISNEY BODY GLITTER 25ML (0.85 FL. OZ.)",
-        "Price": 0.0,
-        "Description": "Roll-on corporal de purpurina rosa con la fragancia del perfume de STITCH ANGEL © DISNEY. Un body glitter inspirado en la estética tropical lleno de magia, aventuras y diversión.",
-        "Image": "https://static.zara.net/assets/public/6dc2/65da/6502486aa92f/87a50ae93f51/20330026999-000-e1/20330026999-000-e1.jpg?ts=1759480193459&w=2400",
-        "Capacity": [
-          "25ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-body-glitter-25ml--0-85-fl--oz---p20330026.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "STITCH ANGEL © DISNEY EDT 50ML (1.69 FL.OZ.)",
-        "Price": 9.95,
-        "Description": "Eau de toilette afrutada. Una colonia inspirada en el colorido y divertido mundo de STITCH ©DISNEY, en ella se combinan dulces notas de frambuesa, algodón de azúcar y suave malvavisco.",
-        "Image": "https://static.zara.net/assets/public/8e31/7845/998e4dc59a9f/7a51f7ea33c6/20310422999-e1/20310422999-e1.jpg?ts=1762331290221&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-edt-50ml--1-69-fl-oz---p20310422.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "LILO & STITCH © DISNEY EDT 50ML (1.69 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Eau de toilette floral afrutada. Una colonia inspirada en el colorido y divertido mundo de LILO & STITCH © DISNEY y sus amigos, en ella se combina jugosa piña, suave sándalo y delicada flor de Tiaré.",
-        "Image": "https://static.zara.net/assets/public/a1cf/a998/abfb4239aa0c/002275eab095/20310377999-e1/20310377999-e1.jpg?ts=1759419899449&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/lilo---stitch---disney-edt-50ml--1-69-fl--oz---p20310377.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "STITCH ANGEL © DISNEY BODY GLITTER 25ML (0.85 FL. OZ.)",
-        "Price": 7.95,
-        "Description": "Roll-on corporal de purpurina rosa con la fragancia del perfume de STITCH ANGEL © DISNEY. Un body glitter inspirado en la estética tropical lleno de magia, aventuras y diversión.",
-        "Image": "https://static.zara.net/assets/public/6dc2/65da/6502486aa92f/87a50ae93f51/20330026999-000-e1/20330026999-000-e1.jpg?ts=1759480193459&w=2400",
-        "Capacity": [
-          "25ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-body-glitter-25ml--0-85-fl--oz---p20330026.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "STITCH ANGEL © DISNEY BODY MIST 100 ML (3.4 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Bruma corporal afrutada. Una colonia inspirada en el colorido y divertido mundo de STITCH ANGEL © DISNEY y sus amigos, en ella se combinan dulces notas de frambuesa, algodón de azúcar y suave malvavisco.",
-        "Image": "https://static.zara.net/assets/public/271d/e4a4/ddcd421bbc6f/568ad236c6a7/20320067999-e1/20320067999-e1.jpg?ts=1762331244995&w=2400",
-        "Capacity": [
-          "100ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-body-mist-100-ml--3-4-fl--oz---p20320067.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "STITCH © DISNEY EDT & SHOWER GEL (50 ML + 40 ML) + (1.69 FL. OZ. + 1.35 FL.OZ.)",
-        "Price": 12.95,
-        "Description": "El regalo ideal para estas fiestas. Esta fragancia amaderada captura la esencia mágica de nuestros personajes favoritos. Esta colonia combina dulces notas de frambuesa, algodón de azúcar y suave malvavisco.",
-        "Image": "https://static.zara.net/assets/public/6aab/2a66/fcd54e059976/e4c7a7c9dff1/20310446999-e1/20310446999-e1.jpg?ts=1760457503229&w=2400",
-        "Capacity": [
-          "50ML",
-          "40ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/stitch---disney-edt---shower-gel--50-ml-40-ml---1-69-fl--oz--1-35-fl-oz---p20310446.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "ZARA BABY EDT 50 ML (1.69 FL. OZ.)",
-        "Price": 0.0,
-        "Description": "Eau de toilette almizclada. Ternura, delicadeza y frescura. Zara presenta una fragancia única para los más pequeños de la casa que combina suave neroli, elegante rosa y un toque ligero de almizcle.",
-        "Image": "https://static.zara.net/assets/public/3d7b/63ae/cff04f928a07/c7bdebdf4081/20310440999-e1/20310440999-e1.jpg?ts=1762510342213&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/zara-baby-edt-50-ml--1-69-fl--oz---p20310440.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "ZARA BABY EDT 50 ML (1.69 FL. OZ.)",
-        "Price": 12.95,
-        "Description": "Eau de toilette almizclada. Ternura, delicadeza y frescura. Zara presenta una fragancia única para los más pequeños de la casa que combina suave neroli, elegante rosa y un toque ligero de almizcle.",
-        "Image": "https://static.zara.net/assets/public/3d7b/63ae/cff04f928a07/c7bdebdf4081/20310440999-e1/20310440999-e1.jpg?ts=1762510342213&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/zara-baby-edt-50-ml--1-69-fl--oz---p20310440.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "FROZEN © DISNEY GLITTER EDT 60ML (2.03 FL. OZ.)",
-        "Price": 0.0,
-        "Description": "Eau de toilette afrutada. Un perfume inspirado en el mágico mundo de Frozen © DISNEY compuesta de dulce sandía, elegante jazmín y suave almizcle.",
-        "Image": "https://static.zara.net/assets/public/7726/e1cf/bd084d489ed0/d3b6a0deac54/20310340999-e1/20310340999-e1.jpg?ts=1762170025627&w=2400",
-        "Capacity": [
-          "60ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/frozen---disney-glitter-edt-60ml--2-03-fl--oz---p20310340.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "ZARA MARVEL © SPIDERMAN EDT 50ML",
-        "Price": 9.95,
-        "Description": "ZARA MARVEL © SPIDERMAN EDT (1.69 OZ)Eau de toilette cítrica. La pirámide olfativa incluye notas de bergamota, lavanda y vetiver. Es una fragancia divertida y fresca.",
-        "Image": "https://static.zara.net/assets/public/87be/ab22/d55c4450b56d/955f26c2d426/20310385999-e1/20310385999-e1.jpg?ts=1747737462557&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/zara-marvel---spiderman-edt-50ml-p20310385.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "MARVEL AVENGERS IRON MAN © MARVEL EDT 50ML (1.69 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Eau de toilette amaderada frutal. Bienvenido al mágico y poderoso mundo de los superhéroes con esta fresca y especial fragancia de Iron Man © MARVEL, compuesta de cítrica y dulce piña, mandarina y suave madera.",
-        "Image": "https://static.zara.net/assets/public/9a5e/10a7/9b9e4a4a9830/9358893cd0d9/20310427999-e1/20310427999-e1.jpg?ts=1738259952159&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/marvel-avengers-iron-man---marvel-edt-50ml--1-69-fl--oz---p20310427.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "STAR WARS THE MANDALORIAN © DISNEY 50ML",
-        "Price": 9.95,
-        "Description": "ZARA STAR WARS THE MANDALORIAN © DISNEY EDC 50ML (1.69 FL.OZ). Eau de cologne frutal. La pirámide olfativa incluye notas de mandarina, pimienta y lavanda. Es una fragancia fresca y luminosa.",
-        "Image": "https://static.zara.net/assets/public/b1dd/e6ef/b82c4514bfce/b776c46ab391/20310383999-e1/20310383999-e1.jpg?ts=1747737460396&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/star-wars-the-mandalorian---disney-50ml-p20310383.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "MARVEL AVENGERS HULK © MARVEL EDT 50ML (1.69 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Eau de toilette floral ambarada. Bienvenido al mágico y poderoso mundo de los superhéroes con esta suave y especial fragancia de Hulk © MARVEL, compuesta de flor de naranjo, dulce vainilla y cítrica mandarina.",
-        "Image": "https://static.zara.net/assets/public/0c04/a80c/26b94cf980b1/81880d9c9f8d/20310428999-e1/20310428999-e1.jpg?ts=1749208286814&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/marvel-avengers-hulk---marvel-edt-50ml--1-69-fl--oz---p20310428.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "STAR WARS DARTH VADER © DISNEY EDT 50ML (1.69 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Eau de toilette fougére amaderada. Bienvenido al mágico y poderoso mundo de los superhéroes con esta enérgica y especial fragancia de Darth Vader © DISNEY, compuesta de dulce vainilla, piña y suave geranio.",
-        "Image": "https://static.zara.net/assets/public/8086/c154/ae7e4cfb8682/455f8c5b6f6d/20310430999-e1/20310430999-e1.jpg?ts=1738320312027&w=2400",
-        "Capacity": [
-          "50 ML",
-          "90 ML GIFT SET"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/star-wars-darth-vader---disney-edt-50ml--1-69-fl--oz---p20310430.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "ZARA STAR WARS STORMTROOPER EDT 50ML (1.69 FL OZ)",
-        "Price": 9.95,
-        "Description": "Eau de toilette frutal. Adéntrate en la galaxia y prepárate para una aventura mágica. Esta divertida y atrevida fragancia comienza con una explosión de mandarina y notas verdes afrutadas, que dan paso a un corazón de jugosa manzana y flor de azahar. El viaje concluye con un cálido y amaderado final ambarino, ideal para los jóvenes héroes listos para explorar las estrellas.",
-        "Image": "https://static.zara.net/assets/public/8929/8c95/daf64afc8a3d/3720ad6ee9da/20310376999-e1/20310376999-e1.jpg?ts=1724833284194&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/zara-star-wars-stormtrooper-edt-50ml--1-69-fl-oz--p20310376.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "BATMAN © & ™ DC COMICS © EDT 50ML (1.69 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Eau de toilette ambarada. Comienza una nueva aventura con esta fragancia de BATMAN © & ™ DC COMICS © , compuesta de cítrica mandarina, suave almizcle blanco y un toque de acorde especiado.",
-        "Image": "https://static.zara.net/assets/public/6ea4/479d/29e248b29990/758f60ed7329/20310443999-e1/20310443999-e1.jpg?ts=1741160151066&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/batman-------dc-comics---edt-50ml--1-69-fl--oz---p20310443.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "MARVEL SPIDEY AND HIS AMAZING FRIENDS © MARVEL EDT & SHOWER GEL (50 ML + 40 ML) + (1.69 FL. OZ. + 1.35 FL.OZ.)",
-        "Price": 12.95,
-        "Description": "El regalo ideal para estas fiestas. Esta fragancia afrutada captura la esencia mágica de nuestros personajes favoritos. Esta colonia combina cítrico yuzu, lavandin y suave almizcle.",
-        "Image": "https://static.zara.net/assets/public/7095/ffc1/e6324ad2b8bf/36267a4458a2/20310448999-e1/20310448999-e1.jpg?ts=1760457503987&w=2400",
-        "Capacity": [
-          "50ML",
-          "40ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/marvel-spidey-and-his-amazing-friends---marvel-edt---shower-gel--50-ml-40-ml---1-69-fl--oz--1-35-fl-oz---p20310448.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "STAR WARS DARTH VADER © DISNEY EDT & SHOWER GEL (50 ML + 40 ML) + (1.69 FL. OZ. + 1.35 FL.OZ.)",
-        "Price": 12.95,
-        "Description": "El regalo ideal para estas fiestas. Esta fragancia afrutada captura la esencia mágica de nuestros personajes favoritos. Esta colonia combina dulce vainilla, piña y suave geranio.",
-        "Image": "https://static.zara.net/assets/public/93b6/f0ba/624842688e1e/25667dd4231c/20310449999-e1/20310449999-e1.jpg?ts=1760456335605&w=2400",
-        "Capacity": [
-          "50 ML",
-          "90 ML GIFT SET"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/star-wars-darth-vader---disney-edt---shower-gel--50-ml-40-ml---1-69-fl--oz--1-35-fl-oz---p20310449.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "SPIDEY AND HIS AMAZING FRIENDS © MARVEL BODY MIST 100 ML (3.4 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Body mist amaderado cítrico. Comienza una nueva aventura con esta fragancia de SPIDEY AND HIS AMAZING FRIENDS © MARVEL, compuesta de cítrico yuzu, lavandin y suave almizcle.",
-        "Image": "https://static.zara.net/assets/public/b66f/2871/e52447b78874/12104dfbdd75/20330030999-e1/20330030999-e1.jpg?ts=1753191663517&w=2400",
-        "Capacity": [
-          "100ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/spidey-and-his-amazing-friends---marvel-body-mist-100-ml--3-4-fl--oz---p20330030.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "FROZEN © DISNEY GLITTER EDT 60ML (2.03 FL. OZ.)",
-        "Price": 12.95,
-        "Description": "Eau de toilette afrutada. Un perfume inspirado en el mágico mundo de Frozen © DISNEY compuesta de dulce sandía, elegante jazmín y suave almizcle.",
-        "Image": "https://static.zara.net/assets/public/7726/e1cf/bd084d489ed0/d3b6a0deac54/20310340999-e1/20310340999-e1.jpg?ts=1762170025627&w=2400",
-        "Capacity": [
-          "60ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/frozen---disney-glitter-edt-60ml--2-03-fl--oz---p20310340.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "GABBY'S DOLLHOUSE EDT 60 ML",
-        "Price": 9.95,
-        "Description": "Ver en web",
-        "Image": "https://static.zara.net/assets/public/efee/2fda/bd1141398733/2b86dd1f01ab/20310475999-e1/20310475999-e1.jpg?ts=1761907777571&w=2400",
-        "Capacity": [
-          "60 ML",
-          "60 ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/gabby-s-dollhouse-edt-60-ml-p20310475.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "HOLIDAY MOOD EDC 100 ML (3.4 FL. OZ.)",
-        "Price": 8.95,
-        "Description": "Eau de cologne floral afrutado. Zara Holiday Mood combina notas afrutadas como el sorbete de frutos rojos, la dulzura del hibiscus y una base cálida de madera de sándalo, un perfume único que transmite frescura, suavidad y calma.",
-        "Image": "https://static.zara.net/assets/public/0454/6eed/11e443fc8035/19e6c0f8c03e/20310442999-e1/20310442999-e1.jpg?ts=1747739751400&w=2400",
-        "Capacity": [
-          "100ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/holiday-mood-edc-100-ml--3-4-fl--oz---p20310442.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "STRANGER THINGS EDT 50 ML (1.69 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Ver en web",
-        "Image": "https://static.zara.net/assets/public/d93b/2f8a/0d3443a7b147/bfb3ffcc1e78/20310471999-e1/20310471999-e1.jpg?ts=1763728583200&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/stranger-things-edt-50-ml--1-69-fl--oz---p20310471.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "BLUEY © LUDO STUDIO EDT 100ML (3.4 FL. OZ.)",
-        "Price": 12.95,
-        "Description": "Ver en web",
-        "Image": "https://static.zara.net/assets/public/4d5c/bcb8/237240d1a373/cc872ac04a03/20310397999-e1/20310397999-e1.jpg?ts=1741160148343&w=2400",
-        "Capacity": [
-          "100ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/bluey---ludo-studio-edt-100ml--3-4-fl--oz---p20310397.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "MY LOVELY CAPYBARA EDT 80 ML (2.71 FL. OZ)",
-        "Price": 8.95,
-        "Description": "Eau de toilette afrutado. Un perfume cálido y suave que abraza como un gesto de cariño. Las notas dulces de pera aportan jugosidad y brillo, la peonia añade un corazón floral delicado y femenino, y el almizcle elegante se posa como un velo limpio y aterciopelado sobre la piel. Una fraganciatierna, luminosa y entrañable que transmite calma, dulzura y serenidad.",
-        "Image": "https://static.zara.net/assets/public/293f/1234/a0e34245830c/6030ce9cd283/20310464999-e1/20310464999-e1.jpg?ts=1764666596926&w=2400",
-        "Capacity": [
-          "80ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/my-lovely-capybara-edt-80-ml--2-71-fl--oz--p20310464.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "BERRY GLAZED EDT 30 ML (1.0 FL OZ)",
-        "Price": 0.0,
-        "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce arándanos, suave crema y galleta.",
-        "Image": "https://static.zara.net/assets/public/7774/e6a4/9c714df99bc7/62637f0d5dcd/20320074999-e1/20320074999-e1.jpg?ts=1764852378269&w=2400",
-        "Capacity": [
-          "30ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/berry-glazed-edt-30-ml--1-0-fl-oz--p20320074.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "MILKY FOAM EDT 30 ML (1.0 FL OZ)",
-        "Price": 0.0,
-        "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce fresas, suave magnolia y cedro.",
-        "Image": "https://static.zara.net/assets/public/a0be/3514/66ec4cae9c88/a507a13fef5b/20320075999-e1/20320075999-e1.jpg?ts=1764852691950&w=2400",
-        "Capacity": [
-          "30ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/milky-foam-edt-30-ml--1-0-fl-oz--p20320075.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "BERRY GLAZED EDT 30 ML (1.0 FL OZ)",
-        "Price": 9.95,
-        "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce arándanos, suave crema y galleta.",
-        "Image": "https://static.zara.net/assets/public/7774/e6a4/9c714df99bc7/62637f0d5dcd/20320074999-e1/20320074999-e1.jpg?ts=1764852378269&w=2400",
-        "Capacity": [
-          "30ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/berry-glazed-edt-30-ml--1-0-fl-oz--p20320074.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "MILKY FOAM EDT 30 ML (1.0 FL OZ)",
-        "Price": 9.95,
-        "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce fresas, suave magnolia y cedro.",
-        "Image": "https://static.zara.net/assets/public/a0be/3514/66ec4cae9c88/a507a13fef5b/20320075999-e1/20320075999-e1.jpg?ts=1764852691950&w=2400",
-        "Capacity": [
-          "30ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/milky-foam-edt-30-ml--1-0-fl-oz--p20320075.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "Botella de perfume con texto \"MI ABUELA FAVORITA I love my grandmom\" en el frente, tapa beige.",
-        "Price": 0.0,
-        "Description": "Ver en web",
-        "Image": "https://static.zara.net/assets/public/e6ae/6e9b/3370487c8e10/ac748afcc138/20320076999-e1/20320076999-e1.jpg?ts=1772554449122&w=2400",
-        "Capacity": [],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/mi-abuela-favorita-i-love-my-grandmom-edt-100-ml--3-4-fl-oz--p20320076.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "Botella de perfume con texto \"MI ABUELO FAVORITO I love my grandad\" en el frente, tapa beige.",
-        "Price": 0.0,
-        "Description": "Ver en web",
-        "Image": "https://static.zara.net/assets/public/ae36/8080/73df45b8bd1c/d98805b150c7/20320077999-e1/20320077999-e1.jpg?ts=1772554440286&w=2400",
-        "Capacity": [],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/mi-abuelo-favorito-i-love-my-grandad-edt-100-ml--3-4-fl-oz--p20320077.html",
-        "Category": "BOY - PERFUME"
-      }
-    ],
-    "girls_6_14": [
-      {
-        "NameProduct": "Botella de perfume con texto \"MI ABUELA FAVORITA I love my grandmom\" en el frente, tapa beige.",
-        "Price": 0.0,
-        "Description": "Ver en web",
-        "Image": "https://static.zara.net/assets/public/e6ae/6e9b/3370487c8e10/ac748afcc138/20320076999-e1/20320076999-e1.jpg?ts=1772554449122&w=2400",
-        "Capacity": [],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/mi-abuela-favorita-i-love-my-grandmom-edt-100-ml--3-4-fl-oz--p20320076.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "Botella de perfume con texto \"MI ABUELA FAVORITA I love my grandmom\" junto a bolsa de tela con el mismo texto y corazón negro.",
-        "Price": 0.0,
-        "Description": "Ver en web",
-        "Image": "https://static.zara.net/assets/public/e6ae/6e9b/3370487c8e10/ac748afcc138/20320076999-e1/20320076999-e1.jpg?ts=1772554449122&w=2400",
-        "Capacity": [],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/mi-abuela-favorita-i-love-my-grandmom-edt-100-ml--3-4-fl-oz--p20320076.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "Botella de perfume con tapa esférica blanca, texto \"ZARA baby\" en la etiqueta, adornada con mariposas de colores.",
-        "Price": 0.0,
-        "Description": "Ver en web",
-        "Image": "https://static.zara.net/assets/public/3d7b/63ae/cff04f928a07/c7bdebdf4081/20310440999-e1/20310440999-e1.jpg?ts=1762510342213&w=2400",
-        "Capacity": [],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/zara-baby-edt-50-ml--1-69-fl--oz---p20310440.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "ZARA BABY EDT 50 ML (1.69 FL. OZ.)",
-        "Price": 12.95,
-        "Description": "Eau de toilette almizclada. Ternura, delicadeza y frescura. Zara presenta una fragancia única para los más pequeños de la casa que combina suave neroli, elegante rosa y un toque ligero de almizcle.",
-        "Image": "https://static.zara.net/assets/public/3d7b/63ae/cff04f928a07/c7bdebdf4081/20310440999-e1/20310440999-e1.jpg?ts=1762510342213&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/zara-baby-edt-50-ml--1-69-fl--oz---p20310440.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "LE PETIT LULLABY EDC 60 ML (2.03 FL. OZ.)",
-        "Price": 0.0,
-        "Description": "Eau de cologne cítrica. Zara presenta su colección más exclusiva de la mano de la perfumista Nathalie Lorson y la creadora de Jo Loves. Le Petit Lullaby se inspira en el mundo mágico y encantador de los más pequeños de la casa, combinando notas frescas de agua de pera, suave almizcle y delicada fresia. Esta fragancia única evoca la ternura y la inocencia de la infancia, creando un ambiente único y especial.",
-        "Image": "https://static.zara.net/assets/public/efa8/75a3/9a6c48398d2c/90f71ef31536/20310392999-e1/20310392999-e1.jpg?ts=1755684653141&w=2400",
-        "Capacity": [
-          "60ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/le-petit-lullaby-edc-60-ml--2-03-fl--oz---p20310392.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "LE PETIT LULLABY EDC 60 ML (2.03 FL. OZ.)",
-        "Price": 15.95,
-        "Description": "Eau de cologne cítrica. Zara presenta su colección más exclusiva de la mano de la perfumista Nathalie Lorson y la creadora de Jo Loves. Le Petit Lullaby se inspira en el mundo mágico y encantador de los más pequeños de la casa, combinando notas frescas de agua de pera, suave almizcle y delicada fresia. Esta fragancia única evoca la ternura y la inocencia de la infancia, creando un ambiente único y especial.",
-        "Image": "https://static.zara.net/assets/public/efa8/75a3/9a6c48398d2c/90f71ef31536/20310392999-e1/20310392999-e1.jpg?ts=1755684653141&w=2400",
-        "Capacity": [
-          "60ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/le-petit-lullaby-edc-60-ml--2-03-fl--oz---p20310392.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "FROZEN © DISNEY GLITTER EDT 60ML (2.03 FL. OZ.)",
-        "Price": 12.95,
-        "Description": "Eau de toilette afrutada. Un perfume inspirado en el mágico mundo de Frozen © DISNEY compuesta de dulce sandía, elegante jazmín y suave almizcle.",
-        "Image": "https://static.zara.net/assets/public/7726/e1cf/bd084d489ed0/d3b6a0deac54/20310340999-e1/20310340999-e1.jpg?ts=1762170025627&w=2400",
-        "Capacity": [
-          "60ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/frozen---disney-glitter-edt-60ml--2-03-fl--oz---p20310340.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "GABBY'S DOLLHOUSE EDT 60 ML",
-        "Price": 9.95,
-        "Description": "Ver en web",
-        "Image": "https://static.zara.net/assets/public/efee/2fda/bd1141398733/2b86dd1f01ab/20310475999-e1/20310475999-e1.jpg?ts=1761907777571&w=2400",
-        "Capacity": [
-          "60 ML",
-          "60 ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/gabby-s-dollhouse-edt-60-ml-p20310475.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "HOLIDAY MOOD EDC 100 ML (3.4 FL. OZ.)",
-        "Price": 8.95,
-        "Description": "Eau de cologne floral afrutado. Zara Holiday Mood combina notas afrutadas como el sorbete de frutos rojos, la dulzura del hibiscus y una base cálida de madera de sándalo, un perfume único que transmite frescura, suavidad y calma.",
-        "Image": "https://static.zara.net/assets/public/0454/6eed/11e443fc8035/19e6c0f8c03e/20310442999-e1/20310442999-e1.jpg?ts=1747739751400&w=2400",
-        "Capacity": [
-          "100ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/holiday-mood-edc-100-ml--3-4-fl--oz---p20310442.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "STRANGER THINGS EDT 50 ML (1.69 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Ver en web",
-        "Image": "https://static.zara.net/assets/public/d93b/2f8a/0d3443a7b147/bfb3ffcc1e78/20310471999-e1/20310471999-e1.jpg?ts=1763728583200&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/stranger-things-edt-50-ml--1-69-fl--oz---p20310471.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "BLUEY © LUDO STUDIO EDT 100ML (3.4 FL. OZ.)",
-        "Price": 12.95,
-        "Description": "Ver en web",
-        "Image": "https://static.zara.net/assets/public/4d5c/bcb8/237240d1a373/cc872ac04a03/20310397999-e1/20310397999-e1.jpg?ts=1741160148343&w=2400",
-        "Capacity": [
-          "100ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/bluey---ludo-studio-edt-100ml--3-4-fl--oz---p20310397.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "MY LOVELY CAPYBARA EDT 80 ML (2.71 FL. OZ)",
-        "Price": 8.95,
-        "Description": "Eau de toilette afrutado. Un perfume cálido y suave que abraza como un gesto de cariño. Las notas dulces de pera aportan jugosidad y brillo, la peonia añade un corazón floral delicado y femenino, y el almizcle elegante se posa como un velo limpio y aterciopelado sobre la piel. Una fraganciatierna, luminosa y entrañable que transmite calma, dulzura y serenidad.",
-        "Image": "https://static.zara.net/assets/public/293f/1234/a0e34245830c/6030ce9cd283/20310464999-e1/20310464999-e1.jpg?ts=1764666596926&w=2400",
-        "Capacity": [
-          "80ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/my-lovely-capybara-edt-80-ml--2-71-fl--oz--p20310464.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "ZARA TEAM 67 SIX SEVEN EDT 50 ML (1.7 FL. OZ)",
-        "Price": 0.0,
-        "Description": "Eau de toilette frutal. Inspirado en la tendencia viral 67 este perfume se compone de jugosa piña, limpio tomillo blanco yenvolvente musgo, una fragancia que juega con contrastes frescos y urbanos, pensada para quienes entienden el código sin necesidad de explicarlo. Contiene una pulsera con el nombre de la colonia.",
-        "Image": "https://static.zara.net/assets/public/1f00/1f40/782943a68247/a5aa35890c06/20310509999-e3/20310509999-e3.jpg?ts=1770907310680&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/zara-team-67-six-seven-edt-50-ml--1-7-fl--oz--p20310509.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "ZARA TEAM 67 SIX SEVEN EDT 50 ML (1.7 FL. OZ)",
-        "Price": 7.95,
-        "Description": "Eau de toilette frutal. Inspirado en la tendencia viral 67 este perfume se compone de jugosa piña, limpio tomillo blanco yenvolvente musgo, una fragancia que juega con contrastes frescos y urbanos, pensada para quienes entienden el código sin necesidad de explicarlo. Contiene una pulsera con el nombre de la colonia.",
-        "Image": "https://static.zara.net/assets/public/1f00/1f40/782943a68247/a5aa35890c06/20310509999-e3/20310509999-e3.jpg?ts=1770907310680&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/zara-team-67-six-seven-edt-50-ml--1-7-fl--oz--p20310509.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "HELLO KITTY© MAGIC RAINBOW EDT 50 ML (1.69 FL.OZ)",
-        "Price": 9.95,
-        "Description": "Eau de toilette. Una fragancia luminosa, con un bouquet floral y maderas afrutadas. Una deliciosa nota de algodón de azúcar cremoso con notas de pera y flor de naranjo.",
-        "Image": "https://static.zara.net/assets/public/ffaf/7713/9de2475f81c8/31525fc26b1b/20310381999-000-e1/20310381999-000-e1.jpg?ts=1747319107871&w=2400",
-        "Capacity": [
-          "50 ML",
-          "50 ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/hello-kitty--magic-rainbow-edt-50-ml--1-69-fl-oz--p20310381.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "HELLO KITTY © EDT 50 ML (1.7 FL.OZ)",
-        "Price": 9.95,
-        "Description": "Eau de toilette. La pirámide olfativa incluye notas de bergamota, pera y peonía. Es una fragancia envolvente y divertida.",
-        "Image": "https://static.zara.net/assets/public/8cf7/a669/d5b14119a5f6/b952f45e3ace/20310380999-e1/20310380999-e1.jpg?ts=1749202203727&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/hello-kitty---edt-50-ml--1-7-fl-oz--p20310380.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "KUROMI © SANRIO EDT 60 ML (2.03 FL. OZ.)",
-        "Price": 0.0,
-        "Description": "Eau de toilette cítrica floral. Descubre el mundo de los amigos de Hello Kitty con la fragancia de KUROMI © SANRIO. Esta colonia combina intenso almizcle negro, refrescante bergamota y suave fresia para componer una colonia llena de aventura y diversión.",
-        "Image": "https://static.zara.net/assets/public/2ff7/18b0/7f7d4ed6bc0d/4bacfee57275/20310461999-e1/20310461999-e1.jpg?ts=1764086148207&w=2400",
-        "Capacity": [
-          "60ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/kuromi---sanrio-edt-60-ml--2-03-fl--oz---p20310461.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "MY MELODY © SANRIO EDT 60 ML (2.03 FL. OZ.)",
-        "Price": 0.0,
-        "Description": "Eau de toilette amabarada floral. Descubre el mundo de los amigos de Hello Kitty con la fragancia de MY MELODY © SANRIO. Esta colonia combina suave leche de almendra, miel cítrica y magnolia para componer una colonia llena de aventura y diversión.",
-        "Image": "https://static.zara.net/assets/public/cb48/7e4c/492a4294b8cc/1ba297e30aa9/20310462999-e1/20310462999-e1.jpg?ts=1764086162045&w=2400",
-        "Capacity": [
-          "60ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/my-melody---sanrio-edt-60-ml--2-03-fl--oz---p20310462.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "CINNAMOROLL © SANRIO EDT 60 ML (2.03 FL. OZ.)",
-        "Price": 0.0,
-        "Description": "Eau de toilette frutal amaderada. Descubre el mundo de los amigos de Hello Kitty con la fragancia de CINNAMOROLL © SANRIO. Esta colonia combina la dulzura de la piña y la pera con un toque suave de madera de cedro para componer una colonia llena de aventura y diversión.",
-        "Image": "https://static.zara.net/assets/public/4833/e7ab/c49b4d69a8dd/b305ac099c46/20310463999-e1/20310463999-e1.jpg?ts=1764089592449&w=2400",
-        "Capacity": [
-          "60ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/cinnamoroll---sanrio-edt-60-ml--2-03-fl--oz---p20310463.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "KUROMI © SANRIO EDT 60 ML (2.03 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Eau de toilette cítrica floral. Descubre el mundo de los amigos de Hello Kitty con la fragancia de KUROMI © SANRIO. Esta colonia combina intenso almizcle negro, refrescante bergamota y suave fresia para componer una colonia llena de aventura y diversión.",
-        "Image": "https://static.zara.net/assets/public/2ff7/18b0/7f7d4ed6bc0d/4bacfee57275/20310461999-e1/20310461999-e1.jpg?ts=1764086148207&w=2400",
-        "Capacity": [
-          "60ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/kuromi---sanrio-edt-60-ml--2-03-fl--oz---p20310461.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "CINNAMOROLL © SANRIO EDT 60 ML (2.03 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Eau de toilette frutal amaderada. Descubre el mundo de los amigos de Hello Kitty con la fragancia de CINNAMOROLL © SANRIO. Esta colonia combina la dulzura de la piña y la pera con un toque suave de madera de cedro para componer una colonia llena de aventura y diversión.",
-        "Image": "https://static.zara.net/assets/public/4833/e7ab/c49b4d69a8dd/b305ac099c46/20310463999-e1/20310463999-e1.jpg?ts=1764089592449&w=2400",
-        "Capacity": [
-          "60ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/cinnamoroll---sanrio-edt-60-ml--2-03-fl--oz---p20310463.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "MY MELODY © SANRIO EDT 60 ML (2.03 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Eau de toilette amabarada floral. Descubre el mundo de los amigos de Hello Kitty con la fragancia de MY MELODY © SANRIO. Esta colonia combina suave leche de almendra, miel cítrica y magnolia para componer una colonia llena de aventura y diversión.",
-        "Image": "https://static.zara.net/assets/public/cb48/7e4c/492a4294b8cc/1ba297e30aa9/20310462999-e1/20310462999-e1.jpg?ts=1764086162045&w=2400",
-        "Capacity": [
-          "60ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/my-melody---sanrio-edt-60-ml--2-03-fl--oz---p20310462.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "Botella de esmalte de uñas rosa con diseño de Stitch y Angel de Disney. Texto visible: \"Stitch Angel ZARA\". Fondo blanco con detalles rosados.",
-        "Price": 0.0,
-        "Description": "Ver en web",
-        "Image": "https://static.zara.net/assets/public/6dc2/65da/6502486aa92f/87a50ae93f51/20330026999-000-e1/20330026999-000-e1.jpg?ts=1759480193459&w=2400",
-        "Capacity": [],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-body-glitter-25ml--0-85-fl--oz---p20330026.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "STITCH ANGEL © DISNEY EDT 50ML (1.69 FL.OZ.)",
-        "Price": 9.95,
-        "Description": "Eau de toilette afrutada. Una colonia inspirada en el colorido y divertido mundo de STITCH ©DISNEY, en ella se combinan dulces notas de frambuesa, algodón de azúcar y suave malvavisco.",
-        "Image": "https://static.zara.net/assets/public/8e31/7845/998e4dc59a9f/7a51f7ea33c6/20310422999-e1/20310422999-e1.jpg?ts=1762331290221&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-edt-50ml--1-69-fl-oz---p20310422.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "LILO & STITCH © DISNEY EDT 50ML (1.69 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Eau de toilette floral afrutada. Una colonia inspirada en el colorido y divertido mundo de LILO & STITCH © DISNEY y sus amigos, en ella se combina jugosa piña, suave sándalo y delicada flor de Tiaré.",
-        "Image": "https://static.zara.net/assets/public/a1cf/a998/abfb4239aa0c/002275eab095/20310377999-e1/20310377999-e1.jpg?ts=1759419899449&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/lilo---stitch---disney-edt-50ml--1-69-fl--oz---p20310377.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "STITCH ANGEL © DISNEY BODY GLITTER 25ML (0.85 FL. OZ.)",
-        "Price": 7.95,
-        "Description": "Roll-on corporal de purpurina rosa con la fragancia del perfume de STITCH ANGEL © DISNEY. Un body glitter inspirado en la estética tropical lleno de magia, aventuras y diversión.",
-        "Image": "https://static.zara.net/assets/public/6dc2/65da/6502486aa92f/87a50ae93f51/20330026999-000-e1/20330026999-000-e1.jpg?ts=1759480193459&w=2400",
-        "Capacity": [
-          "25ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-body-glitter-25ml--0-85-fl--oz---p20330026.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "STITCH ANGEL © DISNEY BODY MIST 100 ML (3.4 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Bruma corporal afrutada. Una colonia inspirada en el colorido y divertido mundo de STITCH ANGEL © DISNEY y sus amigos, en ella se combinan dulces notas de frambuesa, algodón de azúcar y suave malvavisco.",
-        "Image": "https://static.zara.net/assets/public/271d/e4a4/ddcd421bbc6f/568ad236c6a7/20320067999-e1/20320067999-e1.jpg?ts=1762331244995&w=2400",
-        "Capacity": [
-          "100ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-body-mist-100-ml--3-4-fl--oz---p20320067.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "STITCH © DISNEY EDT & SHOWER GEL (50 ML + 40 ML) + (1.69 FL. OZ. + 1.35 FL.OZ.)",
-        "Price": 12.95,
-        "Description": "El regalo ideal para estas fiestas. Esta fragancia amaderada captura la esencia mágica de nuestros personajes favoritos. Esta colonia combina dulces notas de frambuesa, algodón de azúcar y suave malvavisco.",
-        "Image": "https://static.zara.net/assets/public/6aab/2a66/fcd54e059976/e4c7a7c9dff1/20310446999-e1/20310446999-e1.jpg?ts=1760457503229&w=2400",
-        "Capacity": [
-          "50ML",
-          "40ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/stitch---disney-edt---shower-gel--50-ml-40-ml---1-69-fl--oz--1-35-fl-oz---p20310446.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "FROZEN © DISNEY GLITTER EDT 60ML (2.03 FL. OZ.)",
-        "Price": 0.0,
-        "Description": "Eau de toilette afrutada. Un perfume inspirado en el mágico mundo de Frozen © DISNEY compuesta de dulce sandía, elegante jazmín y suave almizcle.",
-        "Image": "https://static.zara.net/assets/public/7726/e1cf/bd084d489ed0/d3b6a0deac54/20310340999-e1/20310340999-e1.jpg?ts=1762170025627&w=2400",
-        "Capacity": [
-          "60ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/frozen---disney-glitter-edt-60ml--2-03-fl--oz---p20310340.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "BERRY GLAZED EDT 30 ML (1.0 FL OZ)",
-        "Price": 0.0,
-        "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce arándanos, suave crema y galleta.",
-        "Image": "https://static.zara.net/assets/public/7774/e6a4/9c714df99bc7/62637f0d5dcd/20320074999-e1/20320074999-e1.jpg?ts=1764852378269&w=2400",
-        "Capacity": [
-          "30ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/berry-glazed-edt-30-ml--1-0-fl-oz--p20320074.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "MILKY FOAM EDT 30 ML (1.0 FL OZ)",
-        "Price": 0.0,
-        "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce fresas, suave magnolia y cedro.",
-        "Image": "https://static.zara.net/assets/public/a0be/3514/66ec4cae9c88/a507a13fef5b/20320075999-e1/20320075999-e1.jpg?ts=1764852691950&w=2400",
-        "Capacity": [
-          "30ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/milky-foam-edt-30-ml--1-0-fl-oz--p20320075.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "BERRY GLAZED EDT 30 ML (1.0 FL OZ)",
-        "Price": 9.95,
-        "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce arándanos, suave crema y galleta.",
-        "Image": "https://static.zara.net/assets/public/7774/e6a4/9c714df99bc7/62637f0d5dcd/20320074999-e1/20320074999-e1.jpg?ts=1764852378269&w=2400",
-        "Capacity": [
-          "30ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/berry-glazed-edt-30-ml--1-0-fl-oz--p20320074.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "MILKY FOAM EDT 30 ML (1.0 FL OZ)",
-        "Price": 9.95,
-        "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce fresas, suave magnolia y cedro.",
-        "Image": "https://static.zara.net/assets/public/a0be/3514/66ec4cae9c88/a507a13fef5b/20320075999-e1/20320075999-e1.jpg?ts=1764852691950&w=2400",
-        "Capacity": [
-          "30ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/milky-foam-edt-30-ml--1-0-fl-oz--p20320075.html",
-        "Category": "GIRL - PERFUME"
-      }
-    ],
-    "boys_1_5_to_6": [
-      {
-        "NameProduct": "Botella de perfume azul con texto \"ZARA TEAM 67 SIX SEVEN\" y sombra proyectada en el fondo.",
-        "Price": 0.0,
-        "Description": "Ver en web",
-        "Image": "https://static.zara.net/assets/public/1f00/1f40/782943a68247/a5aa35890c06/20310509999-e3/20310509999-e3.jpg?ts=1770907310680&w=2400",
-        "Capacity": [],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/zara-team-67-six-seven-edt-50-ml--1-7-fl--oz--p20310509.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "ZARA TEAM 67 SIX SEVEN EDT 50 ML (1.7 FL. OZ)",
-        "Price": 7.95,
-        "Description": "Eau de toilette frutal. Inspirado en la tendencia viral 67 este perfume se compone de jugosa piña, limpio tomillo blanco yenvolvente musgo, una fragancia que juega con contrastes frescos y urbanos, pensada para quienes entienden el código sin necesidad de explicarlo. Contiene una pulsera con el nombre de la colonia.",
-        "Image": "https://static.zara.net/assets/public/1f00/1f40/782943a68247/a5aa35890c06/20310509999-e3/20310509999-e3.jpg?ts=1770907310680&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/zara-team-67-six-seven-edt-50-ml--1-7-fl--oz--p20310509.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "STITCH ANGEL © DISNEY BODY GLITTER 25ML (0.85 FL. OZ.)",
-        "Price": 0.0,
-        "Description": "Roll-on corporal de purpurina rosa con la fragancia del perfume de STITCH ANGEL © DISNEY. Un body glitter inspirado en la estética tropical lleno de magia, aventuras y diversión.",
-        "Image": "https://static.zara.net/assets/public/6dc2/65da/6502486aa92f/87a50ae93f51/20330026999-000-e1/20330026999-000-e1.jpg?ts=1759480193459&w=2400",
-        "Capacity": [
-          "25ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-body-glitter-25ml--0-85-fl--oz---p20330026.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "STITCH ANGEL © DISNEY EDT 50ML (1.69 FL.OZ.)",
-        "Price": 9.95,
-        "Description": "Eau de toilette afrutada. Una colonia inspirada en el colorido y divertido mundo de STITCH ©DISNEY, en ella se combinan dulces notas de frambuesa, algodón de azúcar y suave malvavisco.",
-        "Image": "https://static.zara.net/assets/public/8e31/7845/998e4dc59a9f/7a51f7ea33c6/20310422999-e1/20310422999-e1.jpg?ts=1762331290221&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-edt-50ml--1-69-fl-oz---p20310422.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "LILO & STITCH © DISNEY EDT 50ML (1.69 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Eau de toilette floral afrutada. Una colonia inspirada en el colorido y divertido mundo de LILO & STITCH © DISNEY y sus amigos, en ella se combina jugosa piña, suave sándalo y delicada flor de Tiaré.",
-        "Image": "https://static.zara.net/assets/public/a1cf/a998/abfb4239aa0c/002275eab095/20310377999-e1/20310377999-e1.jpg?ts=1759419899449&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/lilo---stitch---disney-edt-50ml--1-69-fl--oz---p20310377.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "STITCH ANGEL © DISNEY BODY GLITTER 25ML (0.85 FL. OZ.)",
-        "Price": 7.95,
-        "Description": "Roll-on corporal de purpurina rosa con la fragancia del perfume de STITCH ANGEL © DISNEY. Un body glitter inspirado en la estética tropical lleno de magia, aventuras y diversión.",
-        "Image": "https://static.zara.net/assets/public/6dc2/65da/6502486aa92f/87a50ae93f51/20330026999-000-e1/20330026999-000-e1.jpg?ts=1759480193459&w=2400",
-        "Capacity": [
-          "25ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-body-glitter-25ml--0-85-fl--oz---p20330026.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "STITCH ANGEL © DISNEY BODY MIST 100 ML (3.4 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Bruma corporal afrutada. Una colonia inspirada en el colorido y divertido mundo de STITCH ANGEL © DISNEY y sus amigos, en ella se combinan dulces notas de frambuesa, algodón de azúcar y suave malvavisco.",
-        "Image": "https://static.zara.net/assets/public/271d/e4a4/ddcd421bbc6f/568ad236c6a7/20320067999-e1/20320067999-e1.jpg?ts=1762331244995&w=2400",
-        "Capacity": [
-          "100ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-body-mist-100-ml--3-4-fl--oz---p20320067.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "STITCH © DISNEY EDT & SHOWER GEL (50 ML + 40 ML) + (1.69 FL. OZ. + 1.35 FL.OZ.)",
-        "Price": 12.95,
-        "Description": "El regalo ideal para estas fiestas. Esta fragancia amaderada captura la esencia mágica de nuestros personajes favoritos. Esta colonia combina dulces notas de frambuesa, algodón de azúcar y suave malvavisco.",
-        "Image": "https://static.zara.net/assets/public/6aab/2a66/fcd54e059976/e4c7a7c9dff1/20310446999-e1/20310446999-e1.jpg?ts=1760457503229&w=2400",
-        "Capacity": [
-          "50ML",
-          "40ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/stitch---disney-edt---shower-gel--50-ml-40-ml---1-69-fl--oz--1-35-fl-oz---p20310446.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "ZARA BABY EDT 50 ML (1.69 FL. OZ.)",
-        "Price": 0.0,
-        "Description": "Eau de toilette almizclada. Ternura, delicadeza y frescura. Zara presenta una fragancia única para los más pequeños de la casa que combina suave neroli, elegante rosa y un toque ligero de almizcle.",
-        "Image": "https://static.zara.net/assets/public/3d7b/63ae/cff04f928a07/c7bdebdf4081/20310440999-e1/20310440999-e1.jpg?ts=1762510342213&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/zara-baby-edt-50-ml--1-69-fl--oz---p20310440.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "ZARA BABY EDT 50 ML (1.69 FL. OZ.)",
-        "Price": 12.95,
-        "Description": "Eau de toilette almizclada. Ternura, delicadeza y frescura. Zara presenta una fragancia única para los más pequeños de la casa que combina suave neroli, elegante rosa y un toque ligero de almizcle.",
-        "Image": "https://static.zara.net/assets/public/3d7b/63ae/cff04f928a07/c7bdebdf4081/20310440999-e1/20310440999-e1.jpg?ts=1762510342213&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/zara-baby-edt-50-ml--1-69-fl--oz---p20310440.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "FROZEN © DISNEY GLITTER EDT 60ML (2.03 FL. OZ.)",
-        "Price": 0.0,
-        "Description": "Eau de toilette afrutada. Un perfume inspirado en el mágico mundo de Frozen © DISNEY compuesta de dulce sandía, elegante jazmín y suave almizcle.",
-        "Image": "https://static.zara.net/assets/public/7726/e1cf/bd084d489ed0/d3b6a0deac54/20310340999-e1/20310340999-e1.jpg?ts=1762170025627&w=2400",
-        "Capacity": [
-          "60ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/frozen---disney-glitter-edt-60ml--2-03-fl--oz---p20310340.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "FROZEN © DISNEY GLITTER EDT 60ML (2.03 FL. OZ.)",
-        "Price": 12.95,
-        "Description": "Eau de toilette afrutada. Un perfume inspirado en el mágico mundo de Frozen © DISNEY compuesta de dulce sandía, elegante jazmín y suave almizcle.",
-        "Image": "https://static.zara.net/assets/public/7726/e1cf/bd084d489ed0/d3b6a0deac54/20310340999-e1/20310340999-e1.jpg?ts=1762170025627&w=2400",
-        "Capacity": [
-          "60ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/frozen---disney-glitter-edt-60ml--2-03-fl--oz---p20310340.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "GABBY'S DOLLHOUSE EDT 60 ML",
-        "Price": 9.95,
-        "Description": "Ver en web",
-        "Image": "https://static.zara.net/assets/public/efee/2fda/bd1141398733/2b86dd1f01ab/20310475999-e1/20310475999-e1.jpg?ts=1761907777571&w=2400",
-        "Capacity": [
-          "60 ML",
-          "60 ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/gabby-s-dollhouse-edt-60-ml-p20310475.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "HOLIDAY MOOD EDC 100 ML (3.4 FL. OZ.)",
-        "Price": 8.95,
-        "Description": "Eau de cologne floral afrutado. Zara Holiday Mood combina notas afrutadas como el sorbete de frutos rojos, la dulzura del hibiscus y una base cálida de madera de sándalo, un perfume único que transmite frescura, suavidad y calma.",
-        "Image": "https://static.zara.net/assets/public/0454/6eed/11e443fc8035/19e6c0f8c03e/20310442999-e1/20310442999-e1.jpg?ts=1747739751400&w=2400",
-        "Capacity": [
-          "100ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/holiday-mood-edc-100-ml--3-4-fl--oz---p20310442.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "STRANGER THINGS EDT 50 ML (1.69 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Ver en web",
-        "Image": "https://static.zara.net/assets/public/d93b/2f8a/0d3443a7b147/bfb3ffcc1e78/20310471999-e1/20310471999-e1.jpg?ts=1763728583200&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/stranger-things-edt-50-ml--1-69-fl--oz---p20310471.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "BLUEY © LUDO STUDIO EDT 100ML (3.4 FL. OZ.)",
-        "Price": 12.95,
-        "Description": "Ver en web",
-        "Image": "https://static.zara.net/assets/public/4d5c/bcb8/237240d1a373/cc872ac04a03/20310397999-e1/20310397999-e1.jpg?ts=1741160148343&w=2400",
-        "Capacity": [
-          "100ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/bluey---ludo-studio-edt-100ml--3-4-fl--oz---p20310397.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "MY LOVELY CAPYBARA EDT 80 ML (2.71 FL. OZ)",
-        "Price": 8.95,
-        "Description": "Eau de toilette afrutado. Un perfume cálido y suave que abraza como un gesto de cariño. Las notas dulces de pera aportan jugosidad y brillo, la peonia añade un corazón floral delicado y femenino, y el almizcle elegante se posa como un velo limpio y aterciopelado sobre la piel. Una fraganciatierna, luminosa y entrañable que transmite calma, dulzura y serenidad.",
-        "Image": "https://static.zara.net/assets/public/293f/1234/a0e34245830c/6030ce9cd283/20310464999-e1/20310464999-e1.jpg?ts=1764666596926&w=2400",
-        "Capacity": [
-          "80ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/my-lovely-capybara-edt-80-ml--2-71-fl--oz--p20310464.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "ZARA MARVEL © SPIDERMAN EDT 50ML",
-        "Price": 9.95,
-        "Description": "ZARA MARVEL © SPIDERMAN EDT (1.69 OZ)Eau de toilette cítrica. La pirámide olfativa incluye notas de bergamota, lavanda y vetiver. Es una fragancia divertida y fresca.",
-        "Image": "https://static.zara.net/assets/public/87be/ab22/d55c4450b56d/955f26c2d426/20310385999-e1/20310385999-e1.jpg?ts=1747737462557&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/zara-marvel---spiderman-edt-50ml-p20310385.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "MARVEL AVENGERS IRON MAN © MARVEL EDT 50ML (1.69 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Eau de toilette amaderada frutal. Bienvenido al mágico y poderoso mundo de los superhéroes con esta fresca y especial fragancia de Iron Man © MARVEL, compuesta de cítrica y dulce piña, mandarina y suave madera.",
-        "Image": "https://static.zara.net/assets/public/9a5e/10a7/9b9e4a4a9830/9358893cd0d9/20310427999-e1/20310427999-e1.jpg?ts=1738259952159&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/marvel-avengers-iron-man---marvel-edt-50ml--1-69-fl--oz---p20310427.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "STAR WARS THE MANDALORIAN © DISNEY 50ML",
-        "Price": 9.95,
-        "Description": "ZARA STAR WARS THE MANDALORIAN © DISNEY EDC 50ML (1.69 FL.OZ). Eau de cologne frutal. La pirámide olfativa incluye notas de mandarina, pimienta y lavanda. Es una fragancia fresca y luminosa.",
-        "Image": "https://static.zara.net/assets/public/b1dd/e6ef/b82c4514bfce/b776c46ab391/20310383999-e1/20310383999-e1.jpg?ts=1747737460396&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/star-wars-the-mandalorian---disney-50ml-p20310383.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "MARVEL AVENGERS HULK © MARVEL EDT 50ML (1.69 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Eau de toilette floral ambarada. Bienvenido al mágico y poderoso mundo de los superhéroes con esta suave y especial fragancia de Hulk © MARVEL, compuesta de flor de naranjo, dulce vainilla y cítrica mandarina.",
-        "Image": "https://static.zara.net/assets/public/0c04/a80c/26b94cf980b1/81880d9c9f8d/20310428999-e1/20310428999-e1.jpg?ts=1749208286814&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/marvel-avengers-hulk---marvel-edt-50ml--1-69-fl--oz---p20310428.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "STAR WARS DARTH VADER © DISNEY EDT 50ML (1.69 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Eau de toilette fougére amaderada. Bienvenido al mágico y poderoso mundo de los superhéroes con esta enérgica y especial fragancia de Darth Vader © DISNEY, compuesta de dulce vainilla, piña y suave geranio.",
-        "Image": "https://static.zara.net/assets/public/8086/c154/ae7e4cfb8682/455f8c5b6f6d/20310430999-e1/20310430999-e1.jpg?ts=1738320312027&w=2400",
-        "Capacity": [
-          "50 ML",
-          "90 ML GIFT SET"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/star-wars-darth-vader---disney-edt-50ml--1-69-fl--oz---p20310430.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "ZARA STAR WARS STORMTROOPER EDT 50ML (1.69 FL OZ)",
-        "Price": 9.95,
-        "Description": "Eau de toilette frutal. Adéntrate en la galaxia y prepárate para una aventura mágica. Esta divertida y atrevida fragancia comienza con una explosión de mandarina y notas verdes afrutadas, que dan paso a un corazón de jugosa manzana y flor de azahar. El viaje concluye con un cálido y amaderado final ambarino, ideal para los jóvenes héroes listos para explorar las estrellas.",
-        "Image": "https://static.zara.net/assets/public/8929/8c95/daf64afc8a3d/3720ad6ee9da/20310376999-e1/20310376999-e1.jpg?ts=1724833284194&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/zara-star-wars-stormtrooper-edt-50ml--1-69-fl-oz--p20310376.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "BATMAN © & ™ DC COMICS © EDT 50ML (1.69 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Eau de toilette ambarada. Comienza una nueva aventura con esta fragancia de BATMAN © & ™ DC COMICS © , compuesta de cítrica mandarina, suave almizcle blanco y un toque de acorde especiado.",
-        "Image": "https://static.zara.net/assets/public/6ea4/479d/29e248b29990/758f60ed7329/20310443999-e1/20310443999-e1.jpg?ts=1741160151066&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/batman-------dc-comics---edt-50ml--1-69-fl--oz---p20310443.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "MARVEL SPIDEY AND HIS AMAZING FRIENDS © MARVEL EDT & SHOWER GEL (50 ML + 40 ML) + (1.69 FL. OZ. + 1.35 FL.OZ.)",
-        "Price": 12.95,
-        "Description": "El regalo ideal para estas fiestas. Esta fragancia afrutada captura la esencia mágica de nuestros personajes favoritos. Esta colonia combina cítrico yuzu, lavandin y suave almizcle.",
-        "Image": "https://static.zara.net/assets/public/7095/ffc1/e6324ad2b8bf/36267a4458a2/20310448999-e1/20310448999-e1.jpg?ts=1760457503987&w=2400",
-        "Capacity": [
-          "50ML",
-          "40ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/marvel-spidey-and-his-amazing-friends---marvel-edt---shower-gel--50-ml-40-ml---1-69-fl--oz--1-35-fl-oz---p20310448.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "STAR WARS DARTH VADER © DISNEY EDT & SHOWER GEL (50 ML + 40 ML) + (1.69 FL. OZ. + 1.35 FL.OZ.)",
-        "Price": 12.95,
-        "Description": "El regalo ideal para estas fiestas. Esta fragancia afrutada captura la esencia mágica de nuestros personajes favoritos. Esta colonia combina dulce vainilla, piña y suave geranio.",
-        "Image": "https://static.zara.net/assets/public/93b6/f0ba/624842688e1e/25667dd4231c/20310449999-e1/20310449999-e1.jpg?ts=1760456335605&w=2400",
-        "Capacity": [
-          "50 ML",
-          "90 ML GIFT SET"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/star-wars-darth-vader---disney-edt---shower-gel--50-ml-40-ml---1-69-fl--oz--1-35-fl-oz---p20310449.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "SPIDEY AND HIS AMAZING FRIENDS © MARVEL BODY MIST 100 ML (3.4 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Body mist amaderado cítrico. Comienza una nueva aventura con esta fragancia de SPIDEY AND HIS AMAZING FRIENDS © MARVEL, compuesta de cítrico yuzu, lavandin y suave almizcle.",
-        "Image": "https://static.zara.net/assets/public/b66f/2871/e52447b78874/12104dfbdd75/20330030999-e1/20330030999-e1.jpg?ts=1753191663517&w=2400",
-        "Capacity": [
-          "100ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/spidey-and-his-amazing-friends---marvel-body-mist-100-ml--3-4-fl--oz---p20330030.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "BERRY GLAZED EDT 30 ML (1.0 FL OZ)",
-        "Price": 0.0,
-        "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce arándanos, suave crema y galleta.",
-        "Image": "https://static.zara.net/assets/public/7774/e6a4/9c714df99bc7/62637f0d5dcd/20320074999-e1/20320074999-e1.jpg?ts=1764852378269&w=2400",
-        "Capacity": [
-          "30ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/berry-glazed-edt-30-ml--1-0-fl-oz--p20320074.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "MILKY FOAM EDT 30 ML (1.0 FL OZ)",
-        "Price": 0.0,
-        "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce fresas, suave magnolia y cedro.",
-        "Image": "https://static.zara.net/assets/public/a0be/3514/66ec4cae9c88/a507a13fef5b/20320075999-e1/20320075999-e1.jpg?ts=1764852691950&w=2400",
-        "Capacity": [
-          "30ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/milky-foam-edt-30-ml--1-0-fl-oz--p20320075.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "BERRY GLAZED EDT 30 ML (1.0 FL OZ)",
-        "Price": 9.95,
-        "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce arándanos, suave crema y galleta.",
-        "Image": "https://static.zara.net/assets/public/7774/e6a4/9c714df99bc7/62637f0d5dcd/20320074999-e1/20320074999-e1.jpg?ts=1764852378269&w=2400",
-        "Capacity": [
-          "30ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/berry-glazed-edt-30-ml--1-0-fl-oz--p20320074.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "MILKY FOAM EDT 30 ML (1.0 FL OZ)",
-        "Price": 9.95,
-        "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce fresas, suave magnolia y cedro.",
-        "Image": "https://static.zara.net/assets/public/a0be/3514/66ec4cae9c88/a507a13fef5b/20320075999-e1/20320075999-e1.jpg?ts=1764852691950&w=2400",
-        "Capacity": [
-          "30ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/milky-foam-edt-30-ml--1-0-fl-oz--p20320075.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "Botella de perfume con texto \"MI ABUELA FAVORITA I love my grandmom\" en el frente, tapa beige.",
-        "Price": 0.0,
-        "Description": "Ver en web",
-        "Image": "https://static.zara.net/assets/public/e6ae/6e9b/3370487c8e10/ac748afcc138/20320076999-e1/20320076999-e1.jpg?ts=1772554449122&w=2400",
-        "Capacity": [],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/mi-abuela-favorita-i-love-my-grandmom-edt-100-ml--3-4-fl-oz--p20320076.html",
-        "Category": "BOY - PERFUME"
-      },
-      {
-        "NameProduct": "Botella de perfume con texto \"MI ABUELO FAVORITO I love my grandad\" en el frente, tapa beige.",
-        "Price": 0.0,
-        "Description": "Ver en web",
-        "Image": "https://static.zara.net/assets/public/ae36/8080/73df45b8bd1c/d98805b150c7/20320077999-e1/20320077999-e1.jpg?ts=1772554440286&w=2400",
-        "Capacity": [],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/mi-abuelo-favorito-i-love-my-grandad-edt-100-ml--3-4-fl-oz--p20320077.html",
-        "Category": "BOY - PERFUME"
-      }
-    ],
-    "girls_1_5_to_6": [
-      {
-        "NameProduct": "Botella de perfume con texto \"MI ABUELA FAVORITA I love my grandmom\" en el frente, tapa beige.",
-        "Price": 0.0,
-        "Description": "Ver en web",
-        "Image": "https://static.zara.net/assets/public/e6ae/6e9b/3370487c8e10/ac748afcc138/20320076999-e1/20320076999-e1.jpg?ts=1772554449122&w=2400",
-        "Capacity": [],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/mi-abuela-favorita-i-love-my-grandmom-edt-100-ml--3-4-fl-oz--p20320076.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "Botella de perfume con texto \"MI ABUELA FAVORITA I love my grandmom\" junto a bolsa de tela con el mismo texto y corazón negro.",
-        "Price": 0.0,
-        "Description": "Ver en web",
-        "Image": "https://static.zara.net/assets/public/e6ae/6e9b/3370487c8e10/ac748afcc138/20320076999-e1/20320076999-e1.jpg?ts=1772554449122&w=2400",
-        "Capacity": [],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/mi-abuela-favorita-i-love-my-grandmom-edt-100-ml--3-4-fl-oz--p20320076.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "Botella de perfume con tapa esférica blanca, texto \"ZARA baby\" en la etiqueta, adornada con mariposas de colores.",
-        "Price": 0.0,
-        "Description": "Ver en web",
-        "Image": "https://static.zara.net/assets/public/3d7b/63ae/cff04f928a07/c7bdebdf4081/20310440999-e1/20310440999-e1.jpg?ts=1762510342213&w=2400",
-        "Capacity": [],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/zara-baby-edt-50-ml--1-69-fl--oz---p20310440.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "ZARA BABY EDT 50 ML (1.69 FL. OZ.)",
-        "Price": 12.95,
-        "Description": "Eau de toilette almizclada. Ternura, delicadeza y frescura. Zara presenta una fragancia única para los más pequeños de la casa que combina suave neroli, elegante rosa y un toque ligero de almizcle.",
-        "Image": "https://static.zara.net/assets/public/3d7b/63ae/cff04f928a07/c7bdebdf4081/20310440999-e1/20310440999-e1.jpg?ts=1762510342213&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/zara-baby-edt-50-ml--1-69-fl--oz---p20310440.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "LE PETIT LULLABY EDC 60 ML (2.03 FL. OZ.)",
-        "Price": 0.0,
-        "Description": "Eau de cologne cítrica. Zara presenta su colección más exclusiva de la mano de la perfumista Nathalie Lorson y la creadora de Jo Loves. Le Petit Lullaby se inspira en el mundo mágico y encantador de los más pequeños de la casa, combinando notas frescas de agua de pera, suave almizcle y delicada fresia. Esta fragancia única evoca la ternura y la inocencia de la infancia, creando un ambiente único y especial.",
-        "Image": "https://static.zara.net/assets/public/efa8/75a3/9a6c48398d2c/90f71ef31536/20310392999-e1/20310392999-e1.jpg?ts=1755684653141&w=2400",
-        "Capacity": [
-          "60ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/le-petit-lullaby-edc-60-ml--2-03-fl--oz---p20310392.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "LE PETIT LULLABY EDC 60 ML (2.03 FL. OZ.)",
-        "Price": 15.95,
-        "Description": "Eau de cologne cítrica. Zara presenta su colección más exclusiva de la mano de la perfumista Nathalie Lorson y la creadora de Jo Loves. Le Petit Lullaby se inspira en el mundo mágico y encantador de los más pequeños de la casa, combinando notas frescas de agua de pera, suave almizcle y delicada fresia. Esta fragancia única evoca la ternura y la inocencia de la infancia, creando un ambiente único y especial.",
-        "Image": "https://static.zara.net/assets/public/efa8/75a3/9a6c48398d2c/90f71ef31536/20310392999-e1/20310392999-e1.jpg?ts=1755684653141&w=2400",
-        "Capacity": [
-          "60ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/le-petit-lullaby-edc-60-ml--2-03-fl--oz---p20310392.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "FROZEN © DISNEY GLITTER EDT 60ML (2.03 FL. OZ.)",
-        "Price": 12.95,
-        "Description": "Eau de toilette afrutada. Un perfume inspirado en el mágico mundo de Frozen © DISNEY compuesta de dulce sandía, elegante jazmín y suave almizcle.",
-        "Image": "https://static.zara.net/assets/public/7726/e1cf/bd084d489ed0/d3b6a0deac54/20310340999-e1/20310340999-e1.jpg?ts=1762170025627&w=2400",
-        "Capacity": [
-          "60ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/frozen---disney-glitter-edt-60ml--2-03-fl--oz---p20310340.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "GABBY'S DOLLHOUSE EDT 60 ML",
-        "Price": 9.95,
-        "Description": "Ver en web",
-        "Image": "https://static.zara.net/assets/public/efee/2fda/bd1141398733/2b86dd1f01ab/20310475999-e1/20310475999-e1.jpg?ts=1761907777571&w=2400",
-        "Capacity": [
-          "60 ML",
-          "60 ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/gabby-s-dollhouse-edt-60-ml-p20310475.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "HOLIDAY MOOD EDC 100 ML (3.4 FL. OZ.)",
-        "Price": 8.95,
-        "Description": "Eau de cologne floral afrutado. Zara Holiday Mood combina notas afrutadas como el sorbete de frutos rojos, la dulzura del hibiscus y una base cálida de madera de sándalo, un perfume único que transmite frescura, suavidad y calma.",
-        "Image": "https://static.zara.net/assets/public/0454/6eed/11e443fc8035/19e6c0f8c03e/20310442999-e1/20310442999-e1.jpg?ts=1747739751400&w=2400",
-        "Capacity": [
-          "100ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/holiday-mood-edc-100-ml--3-4-fl--oz---p20310442.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "STRANGER THINGS EDT 50 ML (1.69 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Ver en web",
-        "Image": "https://static.zara.net/assets/public/d93b/2f8a/0d3443a7b147/bfb3ffcc1e78/20310471999-e1/20310471999-e1.jpg?ts=1763728583200&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/stranger-things-edt-50-ml--1-69-fl--oz---p20310471.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "BLUEY © LUDO STUDIO EDT 100ML (3.4 FL. OZ.)",
-        "Price": 12.95,
-        "Description": "Ver en web",
-        "Image": "https://static.zara.net/assets/public/4d5c/bcb8/237240d1a373/cc872ac04a03/20310397999-e1/20310397999-e1.jpg?ts=1741160148343&w=2400",
-        "Capacity": [
-          "100ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/bluey---ludo-studio-edt-100ml--3-4-fl--oz---p20310397.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "MY LOVELY CAPYBARA EDT 80 ML (2.71 FL. OZ)",
-        "Price": 8.95,
-        "Description": "Eau de toilette afrutado. Un perfume cálido y suave que abraza como un gesto de cariño. Las notas dulces de pera aportan jugosidad y brillo, la peonia añade un corazón floral delicado y femenino, y el almizcle elegante se posa como un velo limpio y aterciopelado sobre la piel. Una fraganciatierna, luminosa y entrañable que transmite calma, dulzura y serenidad.",
-        "Image": "https://static.zara.net/assets/public/293f/1234/a0e34245830c/6030ce9cd283/20310464999-e1/20310464999-e1.jpg?ts=1764666596926&w=2400",
-        "Capacity": [
-          "80ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/my-lovely-capybara-edt-80-ml--2-71-fl--oz--p20310464.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "ZARA TEAM 67 SIX SEVEN EDT 50 ML (1.7 FL. OZ)",
-        "Price": 0.0,
-        "Description": "Eau de toilette frutal. Inspirado en la tendencia viral 67 este perfume se compone de jugosa piña, limpio tomillo blanco yenvolvente musgo, una fragancia que juega con contrastes frescos y urbanos, pensada para quienes entienden el código sin necesidad de explicarlo. Contiene una pulsera con el nombre de la colonia.",
-        "Image": "https://static.zara.net/assets/public/1f00/1f40/782943a68247/a5aa35890c06/20310509999-e3/20310509999-e3.jpg?ts=1770907310680&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/zara-team-67-six-seven-edt-50-ml--1-7-fl--oz--p20310509.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "ZARA TEAM 67 SIX SEVEN EDT 50 ML (1.7 FL. OZ)",
-        "Price": 7.95,
-        "Description": "Eau de toilette frutal. Inspirado en la tendencia viral 67 este perfume se compone de jugosa piña, limpio tomillo blanco yenvolvente musgo, una fragancia que juega con contrastes frescos y urbanos, pensada para quienes entienden el código sin necesidad de explicarlo. Contiene una pulsera con el nombre de la colonia.",
-        "Image": "https://static.zara.net/assets/public/1f00/1f40/782943a68247/a5aa35890c06/20310509999-e3/20310509999-e3.jpg?ts=1770907310680&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/zara-team-67-six-seven-edt-50-ml--1-7-fl--oz--p20310509.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "HELLO KITTY© MAGIC RAINBOW EDT 50 ML (1.69 FL.OZ)",
-        "Price": 9.95,
-        "Description": "Eau de toilette. Una fragancia luminosa, con un bouquet floral y maderas afrutadas. Una deliciosa nota de algodón de azúcar cremoso con notas de pera y flor de naranjo.",
-        "Image": "https://static.zara.net/assets/public/ffaf/7713/9de2475f81c8/31525fc26b1b/20310381999-000-e1/20310381999-000-e1.jpg?ts=1747319107871&w=2400",
-        "Capacity": [
-          "50 ML",
-          "50 ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/hello-kitty--magic-rainbow-edt-50-ml--1-69-fl-oz--p20310381.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "HELLO KITTY © EDT 50 ML (1.7 FL.OZ)",
-        "Price": 9.95,
-        "Description": "Eau de toilette. La pirámide olfativa incluye notas de bergamota, pera y peonía. Es una fragancia envolvente y divertida.",
-        "Image": "https://static.zara.net/assets/public/8cf7/a669/d5b14119a5f6/b952f45e3ace/20310380999-e1/20310380999-e1.jpg?ts=1749202203727&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/hello-kitty---edt-50-ml--1-7-fl-oz--p20310380.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "KUROMI © SANRIO EDT 60 ML (2.03 FL. OZ.)",
-        "Price": 0.0,
-        "Description": "Eau de toilette cítrica floral. Descubre el mundo de los amigos de Hello Kitty con la fragancia de KUROMI © SANRIO. Esta colonia combina intenso almizcle negro, refrescante bergamota y suave fresia para componer una colonia llena de aventura y diversión.",
-        "Image": "https://static.zara.net/assets/public/2ff7/18b0/7f7d4ed6bc0d/4bacfee57275/20310461999-e1/20310461999-e1.jpg?ts=1764086148207&w=2400",
-        "Capacity": [
-          "60ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/kuromi---sanrio-edt-60-ml--2-03-fl--oz---p20310461.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "MY MELODY © SANRIO EDT 60 ML (2.03 FL. OZ.)",
-        "Price": 0.0,
-        "Description": "Eau de toilette amabarada floral. Descubre el mundo de los amigos de Hello Kitty con la fragancia de MY MELODY © SANRIO. Esta colonia combina suave leche de almendra, miel cítrica y magnolia para componer una colonia llena de aventura y diversión.",
-        "Image": "https://static.zara.net/assets/public/cb48/7e4c/492a4294b8cc/1ba297e30aa9/20310462999-e1/20310462999-e1.jpg?ts=1764086162045&w=2400",
-        "Capacity": [
-          "60ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/my-melody---sanrio-edt-60-ml--2-03-fl--oz---p20310462.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "CINNAMOROLL © SANRIO EDT 60 ML (2.03 FL. OZ.)",
-        "Price": 0.0,
-        "Description": "Eau de toilette frutal amaderada. Descubre el mundo de los amigos de Hello Kitty con la fragancia de CINNAMOROLL © SANRIO. Esta colonia combina la dulzura de la piña y la pera con un toque suave de madera de cedro para componer una colonia llena de aventura y diversión.",
-        "Image": "https://static.zara.net/assets/public/4833/e7ab/c49b4d69a8dd/b305ac099c46/20310463999-e1/20310463999-e1.jpg?ts=1764089592449&w=2400",
-        "Capacity": [
-          "60ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/cinnamoroll---sanrio-edt-60-ml--2-03-fl--oz---p20310463.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "KUROMI © SANRIO EDT 60 ML (2.03 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Eau de toilette cítrica floral. Descubre el mundo de los amigos de Hello Kitty con la fragancia de KUROMI © SANRIO. Esta colonia combina intenso almizcle negro, refrescante bergamota y suave fresia para componer una colonia llena de aventura y diversión.",
-        "Image": "https://static.zara.net/assets/public/2ff7/18b0/7f7d4ed6bc0d/4bacfee57275/20310461999-e1/20310461999-e1.jpg?ts=1764086148207&w=2400",
-        "Capacity": [
-          "60ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/kuromi---sanrio-edt-60-ml--2-03-fl--oz---p20310461.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "CINNAMOROLL © SANRIO EDT 60 ML (2.03 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Eau de toilette frutal amaderada. Descubre el mundo de los amigos de Hello Kitty con la fragancia de CINNAMOROLL © SANRIO. Esta colonia combina la dulzura de la piña y la pera con un toque suave de madera de cedro para componer una colonia llena de aventura y diversión.",
-        "Image": "https://static.zara.net/assets/public/4833/e7ab/c49b4d69a8dd/b305ac099c46/20310463999-e1/20310463999-e1.jpg?ts=1764089592449&w=2400",
-        "Capacity": [
-          "60ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/cinnamoroll---sanrio-edt-60-ml--2-03-fl--oz---p20310463.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "MY MELODY © SANRIO EDT 60 ML (2.03 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Eau de toilette amabarada floral. Descubre el mundo de los amigos de Hello Kitty con la fragancia de MY MELODY © SANRIO. Esta colonia combina suave leche de almendra, miel cítrica y magnolia para componer una colonia llena de aventura y diversión.",
-        "Image": "https://static.zara.net/assets/public/cb48/7e4c/492a4294b8cc/1ba297e30aa9/20310462999-e1/20310462999-e1.jpg?ts=1764086162045&w=2400",
-        "Capacity": [
-          "60ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/my-melody---sanrio-edt-60-ml--2-03-fl--oz---p20310462.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "STITCH ANGEL © DISNEY BODY GLITTER 25ML (0.85 FL. OZ.)",
-        "Price": 0.0,
-        "Description": "Roll-on corporal de purpurina rosa con la fragancia del perfume de STITCH ANGEL © DISNEY. Un body glitter inspirado en la estética tropical lleno de magia, aventuras y diversión.",
-        "Image": "https://static.zara.net/assets/public/6dc2/65da/6502486aa92f/87a50ae93f51/20330026999-000-e1/20330026999-000-e1.jpg?ts=1759480193459&w=2400",
-        "Capacity": [
-          "25ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-body-glitter-25ml--0-85-fl--oz---p20330026.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "STITCH ANGEL © DISNEY EDT 50ML (1.69 FL.OZ.)",
-        "Price": 9.95,
-        "Description": "Eau de toilette afrutada. Una colonia inspirada en el colorido y divertido mundo de STITCH ©DISNEY, en ella se combinan dulces notas de frambuesa, algodón de azúcar y suave malvavisco.",
-        "Image": "https://static.zara.net/assets/public/8e31/7845/998e4dc59a9f/7a51f7ea33c6/20310422999-e1/20310422999-e1.jpg?ts=1762331290221&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-edt-50ml--1-69-fl-oz---p20310422.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "LILO & STITCH © DISNEY EDT 50ML (1.69 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Eau de toilette floral afrutada. Una colonia inspirada en el colorido y divertido mundo de LILO & STITCH © DISNEY y sus amigos, en ella se combina jugosa piña, suave sándalo y delicada flor de Tiaré.",
-        "Image": "https://static.zara.net/assets/public/a1cf/a998/abfb4239aa0c/002275eab095/20310377999-e1/20310377999-e1.jpg?ts=1759419899449&w=2400",
-        "Capacity": [
-          "50ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/lilo---stitch---disney-edt-50ml--1-69-fl--oz---p20310377.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "STITCH ANGEL © DISNEY BODY GLITTER 25ML (0.85 FL. OZ.)",
-        "Price": 7.95,
-        "Description": "Roll-on corporal de purpurina rosa con la fragancia del perfume de STITCH ANGEL © DISNEY. Un body glitter inspirado en la estética tropical lleno de magia, aventuras y diversión.",
-        "Image": "https://static.zara.net/assets/public/6dc2/65da/6502486aa92f/87a50ae93f51/20330026999-000-e1/20330026999-000-e1.jpg?ts=1759480193459&w=2400",
-        "Capacity": [
-          "25ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-body-glitter-25ml--0-85-fl--oz---p20330026.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "STITCH ANGEL © DISNEY BODY MIST 100 ML (3.4 FL. OZ.)",
-        "Price": 9.95,
-        "Description": "Bruma corporal afrutada. Una colonia inspirada en el colorido y divertido mundo de STITCH ANGEL © DISNEY y sus amigos, en ella se combinan dulces notas de frambuesa, algodón de azúcar y suave malvavisco.",
-        "Image": "https://static.zara.net/assets/public/271d/e4a4/ddcd421bbc6f/568ad236c6a7/20320067999-e1/20320067999-e1.jpg?ts=1762331244995&w=2400",
-        "Capacity": [
-          "100ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-body-mist-100-ml--3-4-fl--oz---p20320067.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "STITCH © DISNEY EDT & SHOWER GEL (50 ML + 40 ML) + (1.69 FL. OZ. + 1.35 FL.OZ.)",
-        "Price": 12.95,
-        "Description": "El regalo ideal para estas fiestas. Esta fragancia amaderada captura la esencia mágica de nuestros personajes favoritos. Esta colonia combina dulces notas de frambuesa, algodón de azúcar y suave malvavisco.",
-        "Image": "https://static.zara.net/assets/public/6aab/2a66/fcd54e059976/e4c7a7c9dff1/20310446999-e1/20310446999-e1.jpg?ts=1760457503229&w=2400",
-        "Capacity": [
-          "50ML",
-          "40ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/stitch---disney-edt---shower-gel--50-ml-40-ml---1-69-fl--oz--1-35-fl-oz---p20310446.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "FROZEN © DISNEY GLITTER EDT 60ML (2.03 FL. OZ.)",
-        "Price": 0.0,
-        "Description": "Eau de toilette afrutada. Un perfume inspirado en el mágico mundo de Frozen © DISNEY compuesta de dulce sandía, elegante jazmín y suave almizcle.",
-        "Image": "https://static.zara.net/assets/public/7726/e1cf/bd084d489ed0/d3b6a0deac54/20310340999-e1/20310340999-e1.jpg?ts=1762170025627&w=2400",
-        "Capacity": [
-          "60ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/frozen---disney-glitter-edt-60ml--2-03-fl--oz---p20310340.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "BERRY GLAZED EDT 30 ML (1.0 FL OZ)",
-        "Price": 0.0,
-        "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce arándanos, suave crema y galleta.",
-        "Image": "https://static.zara.net/assets/public/7774/e6a4/9c714df99bc7/62637f0d5dcd/20320074999-e1/20320074999-e1.jpg?ts=1764852378269&w=2400",
-        "Capacity": [
-          "30ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/berry-glazed-edt-30-ml--1-0-fl-oz--p20320074.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "MILKY FOAM EDT 30 ML (1.0 FL OZ)",
-        "Price": 0.0,
-        "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce fresas, suave magnolia y cedro.",
-        "Image": "https://static.zara.net/assets/public/a0be/3514/66ec4cae9c88/a507a13fef5b/20320075999-e1/20320075999-e1.jpg?ts=1764852691950&w=2400",
-        "Capacity": [
-          "30ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/milky-foam-edt-30-ml--1-0-fl-oz--p20320075.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "BERRY GLAZED EDT 30 ML (1.0 FL OZ)",
-        "Price": 9.95,
-        "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce arándanos, suave crema y galleta.",
-        "Image": "https://static.zara.net/assets/public/7774/e6a4/9c714df99bc7/62637f0d5dcd/20320074999-e1/20320074999-e1.jpg?ts=1764852378269&w=2400",
-        "Capacity": [
-          "30ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/berry-glazed-edt-30-ml--1-0-fl-oz--p20320074.html",
-        "Category": "GIRL - PERFUME"
-      },
-      {
-        "NameProduct": "MILKY FOAM EDT 30 ML (1.0 FL OZ)",
-        "Price": 9.95,
-        "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce fresas, suave magnolia y cedro.",
-        "Image": "https://static.zara.net/assets/public/a0be/3514/66ec4cae9c88/a507a13fef5b/20320075999-e1/20320075999-e1.jpg?ts=1764852691950&w=2400",
-        "Capacity": [
-          "30ML"
-        ],
-        "Mood": "Unknown",
-        "ProductLink": "https://www.zara.com/es/es/milky-foam-edt-30-ml--1-0-fl-oz--p20320075.html",
-        "Category": "GIRL - PERFUME"
-      }
-    ]
-  }
+  "PerfumeBoys": [
+    {
+      "NameProduct": "Botella de perfume azul con texto \"ZARA TEAM 67 SIX SEVEN\" y sombra proyectada en el fondo.",
+      "Price": 0.0,
+      "Description": "Ver en web",
+      "Image": "https://static.zara.net/assets/public/1f00/1f40/782943a68247/a5aa35890c06/20310509999-e3/20310509999-e3.jpg?ts=1770907310680&w=2400",
+      "Capacity": [],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/zara-team-67-six-seven-edt-50-ml--1-7-fl--oz--p20310509.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "ZARA TEAM 67 SIX SEVEN EDT 50 ML (1.7 FL. OZ)",
+      "Price": 7.95,
+      "Description": "Eau de toilette frutal. Inspirado en la tendencia viral 67 este perfume se compone de jugosa piña, limpio tomillo blanco yenvolvente musgo, una fragancia que juega con contrastes frescos y urbanos, pensada para quienes entienden el código sin necesidad de explicarlo. Contiene una pulsera con el nombre de la colonia.",
+      "Image": "https://static.zara.net/assets/public/1f00/1f40/782943a68247/a5aa35890c06/20310509999-e3/20310509999-e3.jpg?ts=1770907310680&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/zara-team-67-six-seven-edt-50-ml--1-7-fl--oz--p20310509.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "STITCH ANGEL © DISNEY BODY GLITTER 25ML (0.85 FL. OZ.)",
+      "Price": 0.0,
+      "Description": "Roll-on corporal de purpurina rosa con la fragancia del perfume de STITCH ANGEL © DISNEY. Un body glitter inspirado en la estética tropical lleno de magia, aventuras y diversión.",
+      "Image": "https://static.zara.net/assets/public/6dc2/65da/6502486aa92f/87a50ae93f51/20330026999-000-e1/20330026999-000-e1.jpg?ts=1759480193459&w=2400",
+      "Capacity": [
+        "25ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-body-glitter-25ml--0-85-fl--oz---p20330026.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "STITCH ANGEL © DISNEY EDT 50ML (1.69 FL.OZ.)",
+      "Price": 9.95,
+      "Description": "Eau de toilette afrutada. Una colonia inspirada en el colorido y divertido mundo de STITCH ©DISNEY, en ella se combinan dulces notas de frambuesa, algodón de azúcar y suave malvavisco.",
+      "Image": "https://static.zara.net/assets/public/8e31/7845/998e4dc59a9f/7a51f7ea33c6/20310422999-e1/20310422999-e1.jpg?ts=1762331290221&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-edt-50ml--1-69-fl-oz---p20310422.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "LILO & STITCH © DISNEY EDT 50ML (1.69 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Eau de toilette floral afrutada. Una colonia inspirada en el colorido y divertido mundo de LILO & STITCH © DISNEY y sus amigos, en ella se combina jugosa piña, suave sándalo y delicada flor de Tiaré.",
+      "Image": "https://static.zara.net/assets/public/a1cf/a998/abfb4239aa0c/002275eab095/20310377999-e1/20310377999-e1.jpg?ts=1759419899449&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/lilo---stitch---disney-edt-50ml--1-69-fl--oz---p20310377.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "STITCH ANGEL © DISNEY BODY GLITTER 25ML (0.85 FL. OZ.)",
+      "Price": 7.95,
+      "Description": "Roll-on corporal de purpurina rosa con la fragancia del perfume de STITCH ANGEL © DISNEY. Un body glitter inspirado en la estética tropical lleno de magia, aventuras y diversión.",
+      "Image": "https://static.zara.net/assets/public/6dc2/65da/6502486aa92f/87a50ae93f51/20330026999-000-e1/20330026999-000-e1.jpg?ts=1759480193459&w=2400",
+      "Capacity": [
+        "25ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-body-glitter-25ml--0-85-fl--oz---p20330026.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "STITCH ANGEL © DISNEY BODY MIST 100 ML (3.4 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Bruma corporal afrutada. Una colonia inspirada en el colorido y divertido mundo de STITCH ANGEL © DISNEY y sus amigos, en ella se combinan dulces notas de frambuesa, algodón de azúcar y suave malvavisco.",
+      "Image": "https://static.zara.net/assets/public/271d/e4a4/ddcd421bbc6f/568ad236c6a7/20320067999-e1/20320067999-e1.jpg?ts=1762331244995&w=2400",
+      "Capacity": [
+        "100ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-body-mist-100-ml--3-4-fl--oz---p20320067.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "STITCH © DISNEY EDT & SHOWER GEL (50 ML + 40 ML) + (1.69 FL. OZ. + 1.35 FL.OZ.)",
+      "Price": 12.95,
+      "Description": "El regalo ideal para estas fiestas. Esta fragancia amaderada captura la esencia mágica de nuestros personajes favoritos. Esta colonia combina dulces notas de frambuesa, algodón de azúcar y suave malvavisco.",
+      "Image": "https://static.zara.net/assets/public/6aab/2a66/fcd54e059976/e4c7a7c9dff1/20310446999-e1/20310446999-e1.jpg?ts=1760457503229&w=2400",
+      "Capacity": [
+        "50ML",
+        "40ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/stitch---disney-edt---shower-gel--50-ml-40-ml---1-69-fl--oz--1-35-fl-oz---p20310446.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "ZARA BABY EDT 50 ML (1.69 FL. OZ.)",
+      "Price": 0.0,
+      "Description": "Eau de toilette almizclada. Ternura, delicadeza y frescura. Zara presenta una fragancia única para los más pequeños de la casa que combina suave neroli, elegante rosa y un toque ligero de almizcle.",
+      "Image": "https://static.zara.net/assets/public/3d7b/63ae/cff04f928a07/c7bdebdf4081/20310440999-e1/20310440999-e1.jpg?ts=1762510342213&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/zara-baby-edt-50-ml--1-69-fl--oz---p20310440.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "ZARA BABY EDT 50 ML (1.69 FL. OZ.)",
+      "Price": 12.95,
+      "Description": "Eau de toilette almizclada. Ternura, delicadeza y frescura. Zara presenta una fragancia única para los más pequeños de la casa que combina suave neroli, elegante rosa y un toque ligero de almizcle.",
+      "Image": "https://static.zara.net/assets/public/3d7b/63ae/cff04f928a07/c7bdebdf4081/20310440999-e1/20310440999-e1.jpg?ts=1762510342213&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/zara-baby-edt-50-ml--1-69-fl--oz---p20310440.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "FROZEN © DISNEY GLITTER EDT 60ML (2.03 FL. OZ.)",
+      "Price": 0.0,
+      "Description": "Eau de toilette afrutada. Un perfume inspirado en el mágico mundo de Frozen © DISNEY compuesta de dulce sandía, elegante jazmín y suave almizcle.",
+      "Image": "https://static.zara.net/assets/public/7726/e1cf/bd084d489ed0/d3b6a0deac54/20310340999-e1/20310340999-e1.jpg?ts=1762170025627&w=2400",
+      "Capacity": [
+        "60ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/frozen---disney-glitter-edt-60ml--2-03-fl--oz---p20310340.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "ZARA MARVEL © SPIDERMAN EDT 50ML",
+      "Price": 9.95,
+      "Description": "ZARA MARVEL © SPIDERMAN EDT (1.69 OZ)Eau de toilette cítrica. La pirámide olfativa incluye notas de bergamota, lavanda y vetiver. Es una fragancia divertida y fresca.",
+      "Image": "https://static.zara.net/assets/public/87be/ab22/d55c4450b56d/955f26c2d426/20310385999-e1/20310385999-e1.jpg?ts=1747737462557&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/zara-marvel---spiderman-edt-50ml-p20310385.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "MARVEL AVENGERS IRON MAN © MARVEL EDT 50ML (1.69 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Eau de toilette amaderada frutal. Bienvenido al mágico y poderoso mundo de los superhéroes con esta fresca y especial fragancia de Iron Man © MARVEL, compuesta de cítrica y dulce piña, mandarina y suave madera.",
+      "Image": "https://static.zara.net/assets/public/9a5e/10a7/9b9e4a4a9830/9358893cd0d9/20310427999-e1/20310427999-e1.jpg?ts=1738259952159&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/marvel-avengers-iron-man---marvel-edt-50ml--1-69-fl--oz---p20310427.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "STAR WARS THE MANDALORIAN © DISNEY 50ML",
+      "Price": 9.95,
+      "Description": "ZARA STAR WARS THE MANDALORIAN © DISNEY EDC 50ML (1.69 FL.OZ). Eau de cologne frutal. La pirámide olfativa incluye notas de mandarina, pimienta y lavanda. Es una fragancia fresca y luminosa.",
+      "Image": "https://static.zara.net/assets/public/b1dd/e6ef/b82c4514bfce/b776c46ab391/20310383999-e1/20310383999-e1.jpg?ts=1747737460396&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/star-wars-the-mandalorian---disney-50ml-p20310383.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "MARVEL AVENGERS HULK © MARVEL EDT 50ML (1.69 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Eau de toilette floral ambarada. Bienvenido al mágico y poderoso mundo de los superhéroes con esta suave y especial fragancia de Hulk © MARVEL, compuesta de flor de naranjo, dulce vainilla y cítrica mandarina.",
+      "Image": "https://static.zara.net/assets/public/0c04/a80c/26b94cf980b1/81880d9c9f8d/20310428999-e1/20310428999-e1.jpg?ts=1749208286814&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/marvel-avengers-hulk---marvel-edt-50ml--1-69-fl--oz---p20310428.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "STAR WARS DARTH VADER © DISNEY EDT 50ML (1.69 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Eau de toilette fougére amaderada. Bienvenido al mágico y poderoso mundo de los superhéroes con esta enérgica y especial fragancia de Darth Vader © DISNEY, compuesta de dulce vainilla, piña y suave geranio.",
+      "Image": "https://static.zara.net/assets/public/8086/c154/ae7e4cfb8682/455f8c5b6f6d/20310430999-e1/20310430999-e1.jpg?ts=1738320312027&w=2400",
+      "Capacity": [
+        "50 ML",
+        "90 ML GIFT SET"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/star-wars-darth-vader---disney-edt-50ml--1-69-fl--oz---p20310430.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "ZARA STAR WARS STORMTROOPER EDT 50ML (1.69 FL OZ)",
+      "Price": 9.95,
+      "Description": "Eau de toilette frutal. Adéntrate en la galaxia y prepárate para una aventura mágica. Esta divertida y atrevida fragancia comienza con una explosión de mandarina y notas verdes afrutadas, que dan paso a un corazón de jugosa manzana y flor de azahar. El viaje concluye con un cálido y amaderado final ambarino, ideal para los jóvenes héroes listos para explorar las estrellas.",
+      "Image": "https://static.zara.net/assets/public/8929/8c95/daf64afc8a3d/3720ad6ee9da/20310376999-e1/20310376999-e1.jpg?ts=1724833284194&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/zara-star-wars-stormtrooper-edt-50ml--1-69-fl-oz--p20310376.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "BATMAN © & ™ DC COMICS © EDT 50ML (1.69 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Eau de toilette ambarada. Comienza una nueva aventura con esta fragancia de BATMAN © & ™ DC COMICS © , compuesta de cítrica mandarina, suave almizcle blanco y un toque de acorde especiado.",
+      "Image": "https://static.zara.net/assets/public/6ea4/479d/29e248b29990/758f60ed7329/20310443999-e1/20310443999-e1.jpg?ts=1741160151066&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/batman-------dc-comics---edt-50ml--1-69-fl--oz---p20310443.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "MARVEL SPIDEY AND HIS AMAZING FRIENDS © MARVEL EDT & SHOWER GEL (50 ML + 40 ML) + (1.69 FL. OZ. + 1.35 FL.OZ.)",
+      "Price": 12.95,
+      "Description": "El regalo ideal para estas fiestas. Esta fragancia afrutada captura la esencia mágica de nuestros personajes favoritos. Esta colonia combina cítrico yuzu, lavandin y suave almizcle.",
+      "Image": "https://static.zara.net/assets/public/7095/ffc1/e6324ad2b8bf/36267a4458a2/20310448999-e1/20310448999-e1.jpg?ts=1760457503987&w=2400",
+      "Capacity": [
+        "50ML",
+        "40ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/marvel-spidey-and-his-amazing-friends---marvel-edt---shower-gel--50-ml-40-ml---1-69-fl--oz--1-35-fl-oz---p20310448.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "STAR WARS DARTH VADER © DISNEY EDT & SHOWER GEL (50 ML + 40 ML) + (1.69 FL. OZ. + 1.35 FL.OZ.)",
+      "Price": 12.95,
+      "Description": "El regalo ideal para estas fiestas. Esta fragancia afrutada captura la esencia mágica de nuestros personajes favoritos. Esta colonia combina dulce vainilla, piña y suave geranio.",
+      "Image": "https://static.zara.net/assets/public/93b6/f0ba/624842688e1e/25667dd4231c/20310449999-e1/20310449999-e1.jpg?ts=1760456335605&w=2400",
+      "Capacity": [
+        "50 ML",
+        "90 ML GIFT SET"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/star-wars-darth-vader---disney-edt---shower-gel--50-ml-40-ml---1-69-fl--oz--1-35-fl-oz---p20310449.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "SPIDEY AND HIS AMAZING FRIENDS © MARVEL BODY MIST 100 ML (3.4 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Body mist amaderado cítrico. Comienza una nueva aventura con esta fragancia de SPIDEY AND HIS AMAZING FRIENDS © MARVEL, compuesta de cítrico yuzu, lavandin y suave almizcle.",
+      "Image": "https://static.zara.net/assets/public/b66f/2871/e52447b78874/12104dfbdd75/20330030999-e1/20330030999-e1.jpg?ts=1753191663517&w=2400",
+      "Capacity": [
+        "100ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/spidey-and-his-amazing-friends---marvel-body-mist-100-ml--3-4-fl--oz---p20330030.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "FROZEN © DISNEY GLITTER EDT 60ML (2.03 FL. OZ.)",
+      "Price": 12.95,
+      "Description": "Eau de toilette afrutada. Un perfume inspirado en el mágico mundo de Frozen © DISNEY compuesta de dulce sandía, elegante jazmín y suave almizcle.",
+      "Image": "https://static.zara.net/assets/public/7726/e1cf/bd084d489ed0/d3b6a0deac54/20310340999-e1/20310340999-e1.jpg?ts=1762170025627&w=2400",
+      "Capacity": [
+        "60ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/frozen---disney-glitter-edt-60ml--2-03-fl--oz---p20310340.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "GABBY'S DOLLHOUSE EDT 60 ML",
+      "Price": 9.95,
+      "Description": "Ver en web",
+      "Image": "https://static.zara.net/assets/public/efee/2fda/bd1141398733/2b86dd1f01ab/20310475999-e1/20310475999-e1.jpg?ts=1761907777571&w=2400",
+      "Capacity": [
+        "60 ML",
+        "60 ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/gabby-s-dollhouse-edt-60-ml-p20310475.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "HOLIDAY MOOD EDC 100 ML (3.4 FL. OZ.)",
+      "Price": 8.95,
+      "Description": "Eau de cologne floral afrutado. Zara Holiday Mood combina notas afrutadas como el sorbete de frutos rojos, la dulzura del hibiscus y una base cálida de madera de sándalo, un perfume único que transmite frescura, suavidad y calma.",
+      "Image": "https://static.zara.net/assets/public/0454/6eed/11e443fc8035/19e6c0f8c03e/20310442999-e1/20310442999-e1.jpg?ts=1747739751400&w=2400",
+      "Capacity": [
+        "100ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/holiday-mood-edc-100-ml--3-4-fl--oz---p20310442.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "STRANGER THINGS EDT 50 ML (1.69 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Ver en web",
+      "Image": "https://static.zara.net/assets/public/d93b/2f8a/0d3443a7b147/bfb3ffcc1e78/20310471999-e1/20310471999-e1.jpg?ts=1763728583200&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/stranger-things-edt-50-ml--1-69-fl--oz---p20310471.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "BLUEY © LUDO STUDIO EDT 100ML (3.4 FL. OZ.)",
+      "Price": 12.95,
+      "Description": "Ver en web",
+      "Image": "https://static.zara.net/assets/public/4d5c/bcb8/237240d1a373/cc872ac04a03/20310397999-e1/20310397999-e1.jpg?ts=1741160148343&w=2400",
+      "Capacity": [
+        "100ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/bluey---ludo-studio-edt-100ml--3-4-fl--oz---p20310397.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "MY LOVELY CAPYBARA EDT 80 ML (2.71 FL. OZ)",
+      "Price": 8.95,
+      "Description": "Eau de toilette afrutado. Un perfume cálido y suave que abraza como un gesto de cariño. Las notas dulces de pera aportan jugosidad y brillo, la peonia añade un corazón floral delicado y femenino, y el almizcle elegante se posa como un velo limpio y aterciopelado sobre la piel. Una fraganciatierna, luminosa y entrañable que transmite calma, dulzura y serenidad.",
+      "Image": "https://static.zara.net/assets/public/293f/1234/a0e34245830c/6030ce9cd283/20310464999-e1/20310464999-e1.jpg?ts=1764666596926&w=2400",
+      "Capacity": [
+        "80ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/my-lovely-capybara-edt-80-ml--2-71-fl--oz--p20310464.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "BERRY GLAZED EDT 30 ML (1.0 FL OZ)",
+      "Price": 0.0,
+      "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce arándanos, suave crema y galleta.",
+      "Image": "https://static.zara.net/assets/public/7774/e6a4/9c714df99bc7/62637f0d5dcd/20320074999-e1/20320074999-e1.jpg?ts=1764852378269&w=2400",
+      "Capacity": [
+        "30ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/berry-glazed-edt-30-ml--1-0-fl-oz--p20320074.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "MILKY FOAM EDT 30 ML (1.0 FL OZ)",
+      "Price": 0.0,
+      "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce fresas, suave magnolia y cedro.",
+      "Image": "https://static.zara.net/assets/public/a0be/3514/66ec4cae9c88/a507a13fef5b/20320075999-e1/20320075999-e1.jpg?ts=1764852691950&w=2400",
+      "Capacity": [
+        "30ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/milky-foam-edt-30-ml--1-0-fl-oz--p20320075.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "BERRY GLAZED EDT 30 ML (1.0 FL OZ)",
+      "Price": 9.95,
+      "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce arándanos, suave crema y galleta.",
+      "Image": "https://static.zara.net/assets/public/7774/e6a4/9c714df99bc7/62637f0d5dcd/20320074999-e1/20320074999-e1.jpg?ts=1764852378269&w=2400",
+      "Capacity": [
+        "30ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/berry-glazed-edt-30-ml--1-0-fl-oz--p20320074.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "MILKY FOAM EDT 30 ML (1.0 FL OZ)",
+      "Price": 9.95,
+      "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce fresas, suave magnolia y cedro.",
+      "Image": "https://static.zara.net/assets/public/a0be/3514/66ec4cae9c88/a507a13fef5b/20320075999-e1/20320075999-e1.jpg?ts=1764852691950&w=2400",
+      "Capacity": [
+        "30ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/milky-foam-edt-30-ml--1-0-fl-oz--p20320075.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "Botella de perfume con texto \"MI ABUELA FAVORITA I love my grandmom\" en el frente, tapa beige.",
+      "Price": 0.0,
+      "Description": "Ver en web",
+      "Image": "https://static.zara.net/assets/public/e6ae/6e9b/3370487c8e10/ac748afcc138/20320076999-e1/20320076999-e1.jpg?ts=1772554449122&w=2400",
+      "Capacity": [],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/mi-abuela-favorita-i-love-my-grandmom-edt-100-ml--3-4-fl-oz--p20320076.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "Botella de perfume con texto \"MI ABUELO FAVORITO I love my grandad\" en el frente, tapa beige.",
+      "Price": 0.0,
+      "Description": "Ver en web",
+      "Image": "https://static.zara.net/assets/public/ae36/8080/73df45b8bd1c/d98805b150c7/20320077999-e1/20320077999-e1.jpg?ts=1772554440286&w=2400",
+      "Capacity": [],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/mi-abuelo-favorito-i-love-my-grandad-edt-100-ml--3-4-fl-oz--p20320077.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "Botella de perfume azul con texto \"ZARA TEAM 67 SIX SEVEN\" y sombra proyectada en el fondo.",
+      "Price": 0.0,
+      "Description": "Ver en web",
+      "Image": "https://static.zara.net/assets/public/1f00/1f40/782943a68247/a5aa35890c06/20310509999-e3/20310509999-e3.jpg?ts=1770907310680&w=2400",
+      "Capacity": [],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/zara-team-67-six-seven-edt-50-ml--1-7-fl--oz--p20310509.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "ZARA TEAM 67 SIX SEVEN EDT 50 ML (1.7 FL. OZ)",
+      "Price": 7.95,
+      "Description": "Eau de toilette frutal. Inspirado en la tendencia viral 67 este perfume se compone de jugosa piña, limpio tomillo blanco yenvolvente musgo, una fragancia que juega con contrastes frescos y urbanos, pensada para quienes entienden el código sin necesidad de explicarlo. Contiene una pulsera con el nombre de la colonia.",
+      "Image": "https://static.zara.net/assets/public/1f00/1f40/782943a68247/a5aa35890c06/20310509999-e3/20310509999-e3.jpg?ts=1770907310680&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/zara-team-67-six-seven-edt-50-ml--1-7-fl--oz--p20310509.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "STITCH ANGEL © DISNEY BODY GLITTER 25ML (0.85 FL. OZ.)",
+      "Price": 0.0,
+      "Description": "Roll-on corporal de purpurina rosa con la fragancia del perfume de STITCH ANGEL © DISNEY. Un body glitter inspirado en la estética tropical lleno de magia, aventuras y diversión.",
+      "Image": "https://static.zara.net/assets/public/6dc2/65da/6502486aa92f/87a50ae93f51/20330026999-000-e1/20330026999-000-e1.jpg?ts=1759480193459&w=2400",
+      "Capacity": [
+        "25ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-body-glitter-25ml--0-85-fl--oz---p20330026.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "STITCH ANGEL © DISNEY EDT 50ML (1.69 FL.OZ.)",
+      "Price": 9.95,
+      "Description": "Eau de toilette afrutada. Una colonia inspirada en el colorido y divertido mundo de STITCH ©DISNEY, en ella se combinan dulces notas de frambuesa, algodón de azúcar y suave malvavisco.",
+      "Image": "https://static.zara.net/assets/public/8e31/7845/998e4dc59a9f/7a51f7ea33c6/20310422999-e1/20310422999-e1.jpg?ts=1762331290221&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-edt-50ml--1-69-fl-oz---p20310422.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "LILO & STITCH © DISNEY EDT 50ML (1.69 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Eau de toilette floral afrutada. Una colonia inspirada en el colorido y divertido mundo de LILO & STITCH © DISNEY y sus amigos, en ella se combina jugosa piña, suave sándalo y delicada flor de Tiaré.",
+      "Image": "https://static.zara.net/assets/public/a1cf/a998/abfb4239aa0c/002275eab095/20310377999-e1/20310377999-e1.jpg?ts=1759419899449&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/lilo---stitch---disney-edt-50ml--1-69-fl--oz---p20310377.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "STITCH ANGEL © DISNEY BODY GLITTER 25ML (0.85 FL. OZ.)",
+      "Price": 7.95,
+      "Description": "Roll-on corporal de purpurina rosa con la fragancia del perfume de STITCH ANGEL © DISNEY. Un body glitter inspirado en la estética tropical lleno de magia, aventuras y diversión.",
+      "Image": "https://static.zara.net/assets/public/6dc2/65da/6502486aa92f/87a50ae93f51/20330026999-000-e1/20330026999-000-e1.jpg?ts=1759480193459&w=2400",
+      "Capacity": [
+        "25ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-body-glitter-25ml--0-85-fl--oz---p20330026.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "STITCH ANGEL © DISNEY BODY MIST 100 ML (3.4 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Bruma corporal afrutada. Una colonia inspirada en el colorido y divertido mundo de STITCH ANGEL © DISNEY y sus amigos, en ella se combinan dulces notas de frambuesa, algodón de azúcar y suave malvavisco.",
+      "Image": "https://static.zara.net/assets/public/271d/e4a4/ddcd421bbc6f/568ad236c6a7/20320067999-e1/20320067999-e1.jpg?ts=1762331244995&w=2400",
+      "Capacity": [
+        "100ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-body-mist-100-ml--3-4-fl--oz---p20320067.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "STITCH © DISNEY EDT & SHOWER GEL (50 ML + 40 ML) + (1.69 FL. OZ. + 1.35 FL.OZ.)",
+      "Price": 12.95,
+      "Description": "El regalo ideal para estas fiestas. Esta fragancia amaderada captura la esencia mágica de nuestros personajes favoritos. Esta colonia combina dulces notas de frambuesa, algodón de azúcar y suave malvavisco.",
+      "Image": "https://static.zara.net/assets/public/6aab/2a66/fcd54e059976/e4c7a7c9dff1/20310446999-e1/20310446999-e1.jpg?ts=1760457503229&w=2400",
+      "Capacity": [
+        "50ML",
+        "40ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/stitch---disney-edt---shower-gel--50-ml-40-ml---1-69-fl--oz--1-35-fl-oz---p20310446.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "ZARA BABY EDT 50 ML (1.69 FL. OZ.)",
+      "Price": 0.0,
+      "Description": "Eau de toilette almizclada. Ternura, delicadeza y frescura. Zara presenta una fragancia única para los más pequeños de la casa que combina suave neroli, elegante rosa y un toque ligero de almizcle.",
+      "Image": "https://static.zara.net/assets/public/3d7b/63ae/cff04f928a07/c7bdebdf4081/20310440999-e1/20310440999-e1.jpg?ts=1762510342213&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/zara-baby-edt-50-ml--1-69-fl--oz---p20310440.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "ZARA BABY EDT 50 ML (1.69 FL. OZ.)",
+      "Price": 12.95,
+      "Description": "Eau de toilette almizclada. Ternura, delicadeza y frescura. Zara presenta una fragancia única para los más pequeños de la casa que combina suave neroli, elegante rosa y un toque ligero de almizcle.",
+      "Image": "https://static.zara.net/assets/public/3d7b/63ae/cff04f928a07/c7bdebdf4081/20310440999-e1/20310440999-e1.jpg?ts=1762510342213&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/zara-baby-edt-50-ml--1-69-fl--oz---p20310440.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "FROZEN © DISNEY GLITTER EDT 60ML (2.03 FL. OZ.)",
+      "Price": 0.0,
+      "Description": "Eau de toilette afrutada. Un perfume inspirado en el mágico mundo de Frozen © DISNEY compuesta de dulce sandía, elegante jazmín y suave almizcle.",
+      "Image": "https://static.zara.net/assets/public/7726/e1cf/bd084d489ed0/d3b6a0deac54/20310340999-e1/20310340999-e1.jpg?ts=1762170025627&w=2400",
+      "Capacity": [
+        "60ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/frozen---disney-glitter-edt-60ml--2-03-fl--oz---p20310340.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "FROZEN © DISNEY GLITTER EDT 60ML (2.03 FL. OZ.)",
+      "Price": 12.95,
+      "Description": "Eau de toilette afrutada. Un perfume inspirado en el mágico mundo de Frozen © DISNEY compuesta de dulce sandía, elegante jazmín y suave almizcle.",
+      "Image": "https://static.zara.net/assets/public/7726/e1cf/bd084d489ed0/d3b6a0deac54/20310340999-e1/20310340999-e1.jpg?ts=1762170025627&w=2400",
+      "Capacity": [
+        "60ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/frozen---disney-glitter-edt-60ml--2-03-fl--oz---p20310340.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "GABBY'S DOLLHOUSE EDT 60 ML",
+      "Price": 9.95,
+      "Description": "Ver en web",
+      "Image": "https://static.zara.net/assets/public/efee/2fda/bd1141398733/2b86dd1f01ab/20310475999-e1/20310475999-e1.jpg?ts=1761907777571&w=2400",
+      "Capacity": [
+        "60 ML",
+        "60 ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/gabby-s-dollhouse-edt-60-ml-p20310475.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "HOLIDAY MOOD EDC 100 ML (3.4 FL. OZ.)",
+      "Price": 8.95,
+      "Description": "Eau de cologne floral afrutado. Zara Holiday Mood combina notas afrutadas como el sorbete de frutos rojos, la dulzura del hibiscus y una base cálida de madera de sándalo, un perfume único que transmite frescura, suavidad y calma.",
+      "Image": "https://static.zara.net/assets/public/0454/6eed/11e443fc8035/19e6c0f8c03e/20310442999-e1/20310442999-e1.jpg?ts=1747739751400&w=2400",
+      "Capacity": [
+        "100ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/holiday-mood-edc-100-ml--3-4-fl--oz---p20310442.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "STRANGER THINGS EDT 50 ML (1.69 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Ver en web",
+      "Image": "https://static.zara.net/assets/public/d93b/2f8a/0d3443a7b147/bfb3ffcc1e78/20310471999-e1/20310471999-e1.jpg?ts=1763728583200&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/stranger-things-edt-50-ml--1-69-fl--oz---p20310471.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "BLUEY © LUDO STUDIO EDT 100ML (3.4 FL. OZ.)",
+      "Price": 12.95,
+      "Description": "Ver en web",
+      "Image": "https://static.zara.net/assets/public/4d5c/bcb8/237240d1a373/cc872ac04a03/20310397999-e1/20310397999-e1.jpg?ts=1741160148343&w=2400",
+      "Capacity": [
+        "100ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/bluey---ludo-studio-edt-100ml--3-4-fl--oz---p20310397.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "MY LOVELY CAPYBARA EDT 80 ML (2.71 FL. OZ)",
+      "Price": 8.95,
+      "Description": "Eau de toilette afrutado. Un perfume cálido y suave que abraza como un gesto de cariño. Las notas dulces de pera aportan jugosidad y brillo, la peonia añade un corazón floral delicado y femenino, y el almizcle elegante se posa como un velo limpio y aterciopelado sobre la piel. Una fraganciatierna, luminosa y entrañable que transmite calma, dulzura y serenidad.",
+      "Image": "https://static.zara.net/assets/public/293f/1234/a0e34245830c/6030ce9cd283/20310464999-e1/20310464999-e1.jpg?ts=1764666596926&w=2400",
+      "Capacity": [
+        "80ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/my-lovely-capybara-edt-80-ml--2-71-fl--oz--p20310464.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "ZARA MARVEL © SPIDERMAN EDT 50ML",
+      "Price": 9.95,
+      "Description": "ZARA MARVEL © SPIDERMAN EDT (1.69 OZ)Eau de toilette cítrica. La pirámide olfativa incluye notas de bergamota, lavanda y vetiver. Es una fragancia divertida y fresca.",
+      "Image": "https://static.zara.net/assets/public/87be/ab22/d55c4450b56d/955f26c2d426/20310385999-e1/20310385999-e1.jpg?ts=1747737462557&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/zara-marvel---spiderman-edt-50ml-p20310385.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "MARVEL AVENGERS IRON MAN © MARVEL EDT 50ML (1.69 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Eau de toilette amaderada frutal. Bienvenido al mágico y poderoso mundo de los superhéroes con esta fresca y especial fragancia de Iron Man © MARVEL, compuesta de cítrica y dulce piña, mandarina y suave madera.",
+      "Image": "https://static.zara.net/assets/public/9a5e/10a7/9b9e4a4a9830/9358893cd0d9/20310427999-e1/20310427999-e1.jpg?ts=1738259952159&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/marvel-avengers-iron-man---marvel-edt-50ml--1-69-fl--oz---p20310427.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "STAR WARS THE MANDALORIAN © DISNEY 50ML",
+      "Price": 9.95,
+      "Description": "ZARA STAR WARS THE MANDALORIAN © DISNEY EDC 50ML (1.69 FL.OZ). Eau de cologne frutal. La pirámide olfativa incluye notas de mandarina, pimienta y lavanda. Es una fragancia fresca y luminosa.",
+      "Image": "https://static.zara.net/assets/public/b1dd/e6ef/b82c4514bfce/b776c46ab391/20310383999-e1/20310383999-e1.jpg?ts=1747737460396&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/star-wars-the-mandalorian---disney-50ml-p20310383.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "MARVEL AVENGERS HULK © MARVEL EDT 50ML (1.69 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Eau de toilette floral ambarada. Bienvenido al mágico y poderoso mundo de los superhéroes con esta suave y especial fragancia de Hulk © MARVEL, compuesta de flor de naranjo, dulce vainilla y cítrica mandarina.",
+      "Image": "https://static.zara.net/assets/public/0c04/a80c/26b94cf980b1/81880d9c9f8d/20310428999-e1/20310428999-e1.jpg?ts=1749208286814&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/marvel-avengers-hulk---marvel-edt-50ml--1-69-fl--oz---p20310428.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "STAR WARS DARTH VADER © DISNEY EDT 50ML (1.69 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Eau de toilette fougére amaderada. Bienvenido al mágico y poderoso mundo de los superhéroes con esta enérgica y especial fragancia de Darth Vader © DISNEY, compuesta de dulce vainilla, piña y suave geranio.",
+      "Image": "https://static.zara.net/assets/public/8086/c154/ae7e4cfb8682/455f8c5b6f6d/20310430999-e1/20310430999-e1.jpg?ts=1738320312027&w=2400",
+      "Capacity": [
+        "50 ML",
+        "90 ML GIFT SET"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/star-wars-darth-vader---disney-edt-50ml--1-69-fl--oz---p20310430.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "ZARA STAR WARS STORMTROOPER EDT 50ML (1.69 FL OZ)",
+      "Price": 9.95,
+      "Description": "Eau de toilette frutal. Adéntrate en la galaxia y prepárate para una aventura mágica. Esta divertida y atrevida fragancia comienza con una explosión de mandarina y notas verdes afrutadas, que dan paso a un corazón de jugosa manzana y flor de azahar. El viaje concluye con un cálido y amaderado final ambarino, ideal para los jóvenes héroes listos para explorar las estrellas.",
+      "Image": "https://static.zara.net/assets/public/8929/8c95/daf64afc8a3d/3720ad6ee9da/20310376999-e1/20310376999-e1.jpg?ts=1724833284194&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/zara-star-wars-stormtrooper-edt-50ml--1-69-fl-oz--p20310376.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "BATMAN © & ™ DC COMICS © EDT 50ML (1.69 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Eau de toilette ambarada. Comienza una nueva aventura con esta fragancia de BATMAN © & ™ DC COMICS © , compuesta de cítrica mandarina, suave almizcle blanco y un toque de acorde especiado.",
+      "Image": "https://static.zara.net/assets/public/6ea4/479d/29e248b29990/758f60ed7329/20310443999-e1/20310443999-e1.jpg?ts=1741160151066&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/batman-------dc-comics---edt-50ml--1-69-fl--oz---p20310443.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "MARVEL SPIDEY AND HIS AMAZING FRIENDS © MARVEL EDT & SHOWER GEL (50 ML + 40 ML) + (1.69 FL. OZ. + 1.35 FL.OZ.)",
+      "Price": 12.95,
+      "Description": "El regalo ideal para estas fiestas. Esta fragancia afrutada captura la esencia mágica de nuestros personajes favoritos. Esta colonia combina cítrico yuzu, lavandin y suave almizcle.",
+      "Image": "https://static.zara.net/assets/public/7095/ffc1/e6324ad2b8bf/36267a4458a2/20310448999-e1/20310448999-e1.jpg?ts=1760457503987&w=2400",
+      "Capacity": [
+        "50ML",
+        "40ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/marvel-spidey-and-his-amazing-friends---marvel-edt---shower-gel--50-ml-40-ml---1-69-fl--oz--1-35-fl-oz---p20310448.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "STAR WARS DARTH VADER © DISNEY EDT & SHOWER GEL (50 ML + 40 ML) + (1.69 FL. OZ. + 1.35 FL.OZ.)",
+      "Price": 12.95,
+      "Description": "El regalo ideal para estas fiestas. Esta fragancia afrutada captura la esencia mágica de nuestros personajes favoritos. Esta colonia combina dulce vainilla, piña y suave geranio.",
+      "Image": "https://static.zara.net/assets/public/93b6/f0ba/624842688e1e/25667dd4231c/20310449999-e1/20310449999-e1.jpg?ts=1760456335605&w=2400",
+      "Capacity": [
+        "50 ML",
+        "90 ML GIFT SET"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/star-wars-darth-vader---disney-edt---shower-gel--50-ml-40-ml---1-69-fl--oz--1-35-fl-oz---p20310449.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "SPIDEY AND HIS AMAZING FRIENDS © MARVEL BODY MIST 100 ML (3.4 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Body mist amaderado cítrico. Comienza una nueva aventura con esta fragancia de SPIDEY AND HIS AMAZING FRIENDS © MARVEL, compuesta de cítrico yuzu, lavandin y suave almizcle.",
+      "Image": "https://static.zara.net/assets/public/b66f/2871/e52447b78874/12104dfbdd75/20330030999-e1/20330030999-e1.jpg?ts=1753191663517&w=2400",
+      "Capacity": [
+        "100ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/spidey-and-his-amazing-friends---marvel-body-mist-100-ml--3-4-fl--oz---p20330030.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "BERRY GLAZED EDT 30 ML (1.0 FL OZ)",
+      "Price": 0.0,
+      "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce arándanos, suave crema y galleta.",
+      "Image": "https://static.zara.net/assets/public/7774/e6a4/9c714df99bc7/62637f0d5dcd/20320074999-e1/20320074999-e1.jpg?ts=1764852378269&w=2400",
+      "Capacity": [
+        "30ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/berry-glazed-edt-30-ml--1-0-fl-oz--p20320074.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "MILKY FOAM EDT 30 ML (1.0 FL OZ)",
+      "Price": 0.0,
+      "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce fresas, suave magnolia y cedro.",
+      "Image": "https://static.zara.net/assets/public/a0be/3514/66ec4cae9c88/a507a13fef5b/20320075999-e1/20320075999-e1.jpg?ts=1764852691950&w=2400",
+      "Capacity": [
+        "30ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/milky-foam-edt-30-ml--1-0-fl-oz--p20320075.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "BERRY GLAZED EDT 30 ML (1.0 FL OZ)",
+      "Price": 9.95,
+      "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce arándanos, suave crema y galleta.",
+      "Image": "https://static.zara.net/assets/public/7774/e6a4/9c714df99bc7/62637f0d5dcd/20320074999-e1/20320074999-e1.jpg?ts=1764852378269&w=2400",
+      "Capacity": [
+        "30ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/berry-glazed-edt-30-ml--1-0-fl-oz--p20320074.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "MILKY FOAM EDT 30 ML (1.0 FL OZ)",
+      "Price": 9.95,
+      "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce fresas, suave magnolia y cedro.",
+      "Image": "https://static.zara.net/assets/public/a0be/3514/66ec4cae9c88/a507a13fef5b/20320075999-e1/20320075999-e1.jpg?ts=1764852691950&w=2400",
+      "Capacity": [
+        "30ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/milky-foam-edt-30-ml--1-0-fl-oz--p20320075.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "Botella de perfume con texto \"MI ABUELA FAVORITA I love my grandmom\" en el frente, tapa beige.",
+      "Price": 0.0,
+      "Description": "Ver en web",
+      "Image": "https://static.zara.net/assets/public/e6ae/6e9b/3370487c8e10/ac748afcc138/20320076999-e1/20320076999-e1.jpg?ts=1772554449122&w=2400",
+      "Capacity": [],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/mi-abuela-favorita-i-love-my-grandmom-edt-100-ml--3-4-fl-oz--p20320076.html",
+      "Category": "BOY - PERFUME"
+    },
+    {
+      "NameProduct": "Botella de perfume con texto \"MI ABUELO FAVORITO I love my grandad\" en el frente, tapa beige.",
+      "Price": 0.0,
+      "Description": "Ver en web",
+      "Image": "https://static.zara.net/assets/public/ae36/8080/73df45b8bd1c/d98805b150c7/20320077999-e1/20320077999-e1.jpg?ts=1772554440286&w=2400",
+      "Capacity": [],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/mi-abuelo-favorito-i-love-my-grandad-edt-100-ml--3-4-fl-oz--p20320077.html",
+      "Category": "BOY - PERFUME"
+    }
+  ],
+  "PerfumeGirls": [
+    {
+      "NameProduct": "Botella de perfume con texto \"MI ABUELA FAVORITA I love my grandmom\" en el frente, tapa beige.",
+      "Price": 0.0,
+      "Description": "Ver en web",
+      "Image": "https://static.zara.net/assets/public/e6ae/6e9b/3370487c8e10/ac748afcc138/20320076999-e1/20320076999-e1.jpg?ts=1772554449122&w=2400",
+      "Capacity": [],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/mi-abuela-favorita-i-love-my-grandmom-edt-100-ml--3-4-fl-oz--p20320076.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "Botella de perfume con texto \"MI ABUELA FAVORITA I love my grandmom\" junto a bolsa de tela con el mismo texto y corazón negro.",
+      "Price": 0.0,
+      "Description": "Ver en web",
+      "Image": "https://static.zara.net/assets/public/e6ae/6e9b/3370487c8e10/ac748afcc138/20320076999-e1/20320076999-e1.jpg?ts=1772554449122&w=2400",
+      "Capacity": [],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/mi-abuela-favorita-i-love-my-grandmom-edt-100-ml--3-4-fl-oz--p20320076.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "Botella de perfume con tapa esférica blanca, texto \"ZARA baby\" en la etiqueta, adornada con mariposas de colores.",
+      "Price": 0.0,
+      "Description": "Ver en web",
+      "Image": "https://static.zara.net/assets/public/3d7b/63ae/cff04f928a07/c7bdebdf4081/20310440999-e1/20310440999-e1.jpg?ts=1762510342213&w=2400",
+      "Capacity": [],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/zara-baby-edt-50-ml--1-69-fl--oz---p20310440.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "ZARA BABY EDT 50 ML (1.69 FL. OZ.)",
+      "Price": 12.95,
+      "Description": "Eau de toilette almizclada. Ternura, delicadeza y frescura. Zara presenta una fragancia única para los más pequeños de la casa que combina suave neroli, elegante rosa y un toque ligero de almizcle.",
+      "Image": "https://static.zara.net/assets/public/3d7b/63ae/cff04f928a07/c7bdebdf4081/20310440999-e1/20310440999-e1.jpg?ts=1762510342213&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/zara-baby-edt-50-ml--1-69-fl--oz---p20310440.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "LE PETIT LULLABY EDC 60 ML (2.03 FL. OZ.)",
+      "Price": 0.0,
+      "Description": "Eau de cologne cítrica. Zara presenta su colección más exclusiva de la mano de la perfumista Nathalie Lorson y la creadora de Jo Loves. Le Petit Lullaby se inspira en el mundo mágico y encantador de los más pequeños de la casa, combinando notas frescas de agua de pera, suave almizcle y delicada fresia. Esta fragancia única evoca la ternura y la inocencia de la infancia, creando un ambiente único y especial.",
+      "Image": "https://static.zara.net/assets/public/efa8/75a3/9a6c48398d2c/90f71ef31536/20310392999-e1/20310392999-e1.jpg?ts=1755684653141&w=2400",
+      "Capacity": [
+        "60ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/le-petit-lullaby-edc-60-ml--2-03-fl--oz---p20310392.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "LE PETIT LULLABY EDC 60 ML (2.03 FL. OZ.)",
+      "Price": 15.95,
+      "Description": "Eau de cologne cítrica. Zara presenta su colección más exclusiva de la mano de la perfumista Nathalie Lorson y la creadora de Jo Loves. Le Petit Lullaby se inspira en el mundo mágico y encantador de los más pequeños de la casa, combinando notas frescas de agua de pera, suave almizcle y delicada fresia. Esta fragancia única evoca la ternura y la inocencia de la infancia, creando un ambiente único y especial.",
+      "Image": "https://static.zara.net/assets/public/efa8/75a3/9a6c48398d2c/90f71ef31536/20310392999-e1/20310392999-e1.jpg?ts=1755684653141&w=2400",
+      "Capacity": [
+        "60ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/le-petit-lullaby-edc-60-ml--2-03-fl--oz---p20310392.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "FROZEN © DISNEY GLITTER EDT 60ML (2.03 FL. OZ.)",
+      "Price": 12.95,
+      "Description": "Eau de toilette afrutada. Un perfume inspirado en el mágico mundo de Frozen © DISNEY compuesta de dulce sandía, elegante jazmín y suave almizcle.",
+      "Image": "https://static.zara.net/assets/public/7726/e1cf/bd084d489ed0/d3b6a0deac54/20310340999-e1/20310340999-e1.jpg?ts=1762170025627&w=2400",
+      "Capacity": [
+        "60ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/frozen---disney-glitter-edt-60ml--2-03-fl--oz---p20310340.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "GABBY'S DOLLHOUSE EDT 60 ML",
+      "Price": 9.95,
+      "Description": "Ver en web",
+      "Image": "https://static.zara.net/assets/public/efee/2fda/bd1141398733/2b86dd1f01ab/20310475999-e1/20310475999-e1.jpg?ts=1761907777571&w=2400",
+      "Capacity": [
+        "60 ML",
+        "60 ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/gabby-s-dollhouse-edt-60-ml-p20310475.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "HOLIDAY MOOD EDC 100 ML (3.4 FL. OZ.)",
+      "Price": 8.95,
+      "Description": "Eau de cologne floral afrutado. Zara Holiday Mood combina notas afrutadas como el sorbete de frutos rojos, la dulzura del hibiscus y una base cálida de madera de sándalo, un perfume único que transmite frescura, suavidad y calma.",
+      "Image": "https://static.zara.net/assets/public/0454/6eed/11e443fc8035/19e6c0f8c03e/20310442999-e1/20310442999-e1.jpg?ts=1747739751400&w=2400",
+      "Capacity": [
+        "100ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/holiday-mood-edc-100-ml--3-4-fl--oz---p20310442.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "STRANGER THINGS EDT 50 ML (1.69 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Ver en web",
+      "Image": "https://static.zara.net/assets/public/d93b/2f8a/0d3443a7b147/bfb3ffcc1e78/20310471999-e1/20310471999-e1.jpg?ts=1763728583200&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/stranger-things-edt-50-ml--1-69-fl--oz---p20310471.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "BLUEY © LUDO STUDIO EDT 100ML (3.4 FL. OZ.)",
+      "Price": 12.95,
+      "Description": "Ver en web",
+      "Image": "https://static.zara.net/assets/public/4d5c/bcb8/237240d1a373/cc872ac04a03/20310397999-e1/20310397999-e1.jpg?ts=1741160148343&w=2400",
+      "Capacity": [
+        "100ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/bluey---ludo-studio-edt-100ml--3-4-fl--oz---p20310397.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "MY LOVELY CAPYBARA EDT 80 ML (2.71 FL. OZ)",
+      "Price": 8.95,
+      "Description": "Eau de toilette afrutado. Un perfume cálido y suave que abraza como un gesto de cariño. Las notas dulces de pera aportan jugosidad y brillo, la peonia añade un corazón floral delicado y femenino, y el almizcle elegante se posa como un velo limpio y aterciopelado sobre la piel. Una fraganciatierna, luminosa y entrañable que transmite calma, dulzura y serenidad.",
+      "Image": "https://static.zara.net/assets/public/293f/1234/a0e34245830c/6030ce9cd283/20310464999-e1/20310464999-e1.jpg?ts=1764666596926&w=2400",
+      "Capacity": [
+        "80ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/my-lovely-capybara-edt-80-ml--2-71-fl--oz--p20310464.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "ZARA TEAM 67 SIX SEVEN EDT 50 ML (1.7 FL. OZ)",
+      "Price": 0.0,
+      "Description": "Eau de toilette frutal. Inspirado en la tendencia viral 67 este perfume se compone de jugosa piña, limpio tomillo blanco yenvolvente musgo, una fragancia que juega con contrastes frescos y urbanos, pensada para quienes entienden el código sin necesidad de explicarlo. Contiene una pulsera con el nombre de la colonia.",
+      "Image": "https://static.zara.net/assets/public/1f00/1f40/782943a68247/a5aa35890c06/20310509999-e3/20310509999-e3.jpg?ts=1770907310680&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/zara-team-67-six-seven-edt-50-ml--1-7-fl--oz--p20310509.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "ZARA TEAM 67 SIX SEVEN EDT 50 ML (1.7 FL. OZ)",
+      "Price": 7.95,
+      "Description": "Eau de toilette frutal. Inspirado en la tendencia viral 67 este perfume se compone de jugosa piña, limpio tomillo blanco yenvolvente musgo, una fragancia que juega con contrastes frescos y urbanos, pensada para quienes entienden el código sin necesidad de explicarlo. Contiene una pulsera con el nombre de la colonia.",
+      "Image": "https://static.zara.net/assets/public/1f00/1f40/782943a68247/a5aa35890c06/20310509999-e3/20310509999-e3.jpg?ts=1770907310680&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/zara-team-67-six-seven-edt-50-ml--1-7-fl--oz--p20310509.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "HELLO KITTY© MAGIC RAINBOW EDT 50 ML (1.69 FL.OZ)",
+      "Price": 9.95,
+      "Description": "Eau de toilette. Una fragancia luminosa, con un bouquet floral y maderas afrutadas. Una deliciosa nota de algodón de azúcar cremoso con notas de pera y flor de naranjo.",
+      "Image": "https://static.zara.net/assets/public/ffaf/7713/9de2475f81c8/31525fc26b1b/20310381999-000-e1/20310381999-000-e1.jpg?ts=1747319107871&w=2400",
+      "Capacity": [
+        "50 ML",
+        "50 ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/hello-kitty--magic-rainbow-edt-50-ml--1-69-fl-oz--p20310381.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "HELLO KITTY © EDT 50 ML (1.7 FL.OZ)",
+      "Price": 9.95,
+      "Description": "Eau de toilette. La pirámide olfativa incluye notas de bergamota, pera y peonía. Es una fragancia envolvente y divertida.",
+      "Image": "https://static.zara.net/assets/public/8cf7/a669/d5b14119a5f6/b952f45e3ace/20310380999-e1/20310380999-e1.jpg?ts=1749202203727&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/hello-kitty---edt-50-ml--1-7-fl-oz--p20310380.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "KUROMI © SANRIO EDT 60 ML (2.03 FL. OZ.)",
+      "Price": 0.0,
+      "Description": "Eau de toilette cítrica floral. Descubre el mundo de los amigos de Hello Kitty con la fragancia de KUROMI © SANRIO. Esta colonia combina intenso almizcle negro, refrescante bergamota y suave fresia para componer una colonia llena de aventura y diversión.",
+      "Image": "https://static.zara.net/assets/public/2ff7/18b0/7f7d4ed6bc0d/4bacfee57275/20310461999-e1/20310461999-e1.jpg?ts=1764086148207&w=2400",
+      "Capacity": [
+        "60ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/kuromi---sanrio-edt-60-ml--2-03-fl--oz---p20310461.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "MY MELODY © SANRIO EDT 60 ML (2.03 FL. OZ.)",
+      "Price": 0.0,
+      "Description": "Eau de toilette amabarada floral. Descubre el mundo de los amigos de Hello Kitty con la fragancia de MY MELODY © SANRIO. Esta colonia combina suave leche de almendra, miel cítrica y magnolia para componer una colonia llena de aventura y diversión.",
+      "Image": "https://static.zara.net/assets/public/cb48/7e4c/492a4294b8cc/1ba297e30aa9/20310462999-e1/20310462999-e1.jpg?ts=1764086162045&w=2400",
+      "Capacity": [
+        "60ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/my-melody---sanrio-edt-60-ml--2-03-fl--oz---p20310462.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "CINNAMOROLL © SANRIO EDT 60 ML (2.03 FL. OZ.)",
+      "Price": 0.0,
+      "Description": "Eau de toilette frutal amaderada. Descubre el mundo de los amigos de Hello Kitty con la fragancia de CINNAMOROLL © SANRIO. Esta colonia combina la dulzura de la piña y la pera con un toque suave de madera de cedro para componer una colonia llena de aventura y diversión.",
+      "Image": "https://static.zara.net/assets/public/4833/e7ab/c49b4d69a8dd/b305ac099c46/20310463999-e1/20310463999-e1.jpg?ts=1764089592449&w=2400",
+      "Capacity": [
+        "60ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/cinnamoroll---sanrio-edt-60-ml--2-03-fl--oz---p20310463.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "KUROMI © SANRIO EDT 60 ML (2.03 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Eau de toilette cítrica floral. Descubre el mundo de los amigos de Hello Kitty con la fragancia de KUROMI © SANRIO. Esta colonia combina intenso almizcle negro, refrescante bergamota y suave fresia para componer una colonia llena de aventura y diversión.",
+      "Image": "https://static.zara.net/assets/public/2ff7/18b0/7f7d4ed6bc0d/4bacfee57275/20310461999-e1/20310461999-e1.jpg?ts=1764086148207&w=2400",
+      "Capacity": [
+        "60ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/kuromi---sanrio-edt-60-ml--2-03-fl--oz---p20310461.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "CINNAMOROLL © SANRIO EDT 60 ML (2.03 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Eau de toilette frutal amaderada. Descubre el mundo de los amigos de Hello Kitty con la fragancia de CINNAMOROLL © SANRIO. Esta colonia combina la dulzura de la piña y la pera con un toque suave de madera de cedro para componer una colonia llena de aventura y diversión.",
+      "Image": "https://static.zara.net/assets/public/4833/e7ab/c49b4d69a8dd/b305ac099c46/20310463999-e1/20310463999-e1.jpg?ts=1764089592449&w=2400",
+      "Capacity": [
+        "60ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/cinnamoroll---sanrio-edt-60-ml--2-03-fl--oz---p20310463.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "MY MELODY © SANRIO EDT 60 ML (2.03 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Eau de toilette amabarada floral. Descubre el mundo de los amigos de Hello Kitty con la fragancia de MY MELODY © SANRIO. Esta colonia combina suave leche de almendra, miel cítrica y magnolia para componer una colonia llena de aventura y diversión.",
+      "Image": "https://static.zara.net/assets/public/cb48/7e4c/492a4294b8cc/1ba297e30aa9/20310462999-e1/20310462999-e1.jpg?ts=1764086162045&w=2400",
+      "Capacity": [
+        "60ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/my-melody---sanrio-edt-60-ml--2-03-fl--oz---p20310462.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "Botella de esmalte de uñas rosa con diseño de Stitch y Angel de Disney. Texto visible: \"Stitch Angel ZARA\". Fondo blanco con detalles rosados.",
+      "Price": 0.0,
+      "Description": "Ver en web",
+      "Image": "https://static.zara.net/assets/public/6dc2/65da/6502486aa92f/87a50ae93f51/20330026999-000-e1/20330026999-000-e1.jpg?ts=1759480193459&w=2400",
+      "Capacity": [],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-body-glitter-25ml--0-85-fl--oz---p20330026.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "STITCH ANGEL © DISNEY EDT 50ML (1.69 FL.OZ.)",
+      "Price": 9.95,
+      "Description": "Eau de toilette afrutada. Una colonia inspirada en el colorido y divertido mundo de STITCH ©DISNEY, en ella se combinan dulces notas de frambuesa, algodón de azúcar y suave malvavisco.",
+      "Image": "https://static.zara.net/assets/public/8e31/7845/998e4dc59a9f/7a51f7ea33c6/20310422999-e1/20310422999-e1.jpg?ts=1762331290221&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-edt-50ml--1-69-fl-oz---p20310422.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "LILO & STITCH © DISNEY EDT 50ML (1.69 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Eau de toilette floral afrutada. Una colonia inspirada en el colorido y divertido mundo de LILO & STITCH © DISNEY y sus amigos, en ella se combina jugosa piña, suave sándalo y delicada flor de Tiaré.",
+      "Image": "https://static.zara.net/assets/public/a1cf/a998/abfb4239aa0c/002275eab095/20310377999-e1/20310377999-e1.jpg?ts=1759419899449&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/lilo---stitch---disney-edt-50ml--1-69-fl--oz---p20310377.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "STITCH ANGEL © DISNEY BODY GLITTER 25ML (0.85 FL. OZ.)",
+      "Price": 7.95,
+      "Description": "Roll-on corporal de purpurina rosa con la fragancia del perfume de STITCH ANGEL © DISNEY. Un body glitter inspirado en la estética tropical lleno de magia, aventuras y diversión.",
+      "Image": "https://static.zara.net/assets/public/6dc2/65da/6502486aa92f/87a50ae93f51/20330026999-000-e1/20330026999-000-e1.jpg?ts=1759480193459&w=2400",
+      "Capacity": [
+        "25ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-body-glitter-25ml--0-85-fl--oz---p20330026.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "STITCH ANGEL © DISNEY BODY MIST 100 ML (3.4 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Bruma corporal afrutada. Una colonia inspirada en el colorido y divertido mundo de STITCH ANGEL © DISNEY y sus amigos, en ella se combinan dulces notas de frambuesa, algodón de azúcar y suave malvavisco.",
+      "Image": "https://static.zara.net/assets/public/271d/e4a4/ddcd421bbc6f/568ad236c6a7/20320067999-e1/20320067999-e1.jpg?ts=1762331244995&w=2400",
+      "Capacity": [
+        "100ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-body-mist-100-ml--3-4-fl--oz---p20320067.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "STITCH © DISNEY EDT & SHOWER GEL (50 ML + 40 ML) + (1.69 FL. OZ. + 1.35 FL.OZ.)",
+      "Price": 12.95,
+      "Description": "El regalo ideal para estas fiestas. Esta fragancia amaderada captura la esencia mágica de nuestros personajes favoritos. Esta colonia combina dulces notas de frambuesa, algodón de azúcar y suave malvavisco.",
+      "Image": "https://static.zara.net/assets/public/6aab/2a66/fcd54e059976/e4c7a7c9dff1/20310446999-e1/20310446999-e1.jpg?ts=1760457503229&w=2400",
+      "Capacity": [
+        "50ML",
+        "40ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/stitch---disney-edt---shower-gel--50-ml-40-ml---1-69-fl--oz--1-35-fl-oz---p20310446.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "FROZEN © DISNEY GLITTER EDT 60ML (2.03 FL. OZ.)",
+      "Price": 0.0,
+      "Description": "Eau de toilette afrutada. Un perfume inspirado en el mágico mundo de Frozen © DISNEY compuesta de dulce sandía, elegante jazmín y suave almizcle.",
+      "Image": "https://static.zara.net/assets/public/7726/e1cf/bd084d489ed0/d3b6a0deac54/20310340999-e1/20310340999-e1.jpg?ts=1762170025627&w=2400",
+      "Capacity": [
+        "60ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/frozen---disney-glitter-edt-60ml--2-03-fl--oz---p20310340.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "BERRY GLAZED EDT 30 ML (1.0 FL OZ)",
+      "Price": 0.0,
+      "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce arándanos, suave crema y galleta.",
+      "Image": "https://static.zara.net/assets/public/7774/e6a4/9c714df99bc7/62637f0d5dcd/20320074999-e1/20320074999-e1.jpg?ts=1764852378269&w=2400",
+      "Capacity": [
+        "30ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/berry-glazed-edt-30-ml--1-0-fl-oz--p20320074.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "MILKY FOAM EDT 30 ML (1.0 FL OZ)",
+      "Price": 0.0,
+      "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce fresas, suave magnolia y cedro.",
+      "Image": "https://static.zara.net/assets/public/a0be/3514/66ec4cae9c88/a507a13fef5b/20320075999-e1/20320075999-e1.jpg?ts=1764852691950&w=2400",
+      "Capacity": [
+        "30ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/milky-foam-edt-30-ml--1-0-fl-oz--p20320075.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "BERRY GLAZED EDT 30 ML (1.0 FL OZ)",
+      "Price": 9.95,
+      "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce arándanos, suave crema y galleta.",
+      "Image": "https://static.zara.net/assets/public/7774/e6a4/9c714df99bc7/62637f0d5dcd/20320074999-e1/20320074999-e1.jpg?ts=1764852378269&w=2400",
+      "Capacity": [
+        "30ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/berry-glazed-edt-30-ml--1-0-fl-oz--p20320074.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "MILKY FOAM EDT 30 ML (1.0 FL OZ)",
+      "Price": 9.95,
+      "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce fresas, suave magnolia y cedro.",
+      "Image": "https://static.zara.net/assets/public/a0be/3514/66ec4cae9c88/a507a13fef5b/20320075999-e1/20320075999-e1.jpg?ts=1764852691950&w=2400",
+      "Capacity": [
+        "30ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/milky-foam-edt-30-ml--1-0-fl-oz--p20320075.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "Botella de perfume con texto \"MI ABUELA FAVORITA I love my grandmom\" en el frente, tapa beige.",
+      "Price": 0.0,
+      "Description": "Ver en web",
+      "Image": "https://static.zara.net/assets/public/e6ae/6e9b/3370487c8e10/ac748afcc138/20320076999-e1/20320076999-e1.jpg?ts=1772554449122&w=2400",
+      "Capacity": [],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/mi-abuela-favorita-i-love-my-grandmom-edt-100-ml--3-4-fl-oz--p20320076.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "Botella de perfume con texto \"MI ABUELA FAVORITA I love my grandmom\" junto a bolsa de tela con el mismo texto y corazón negro.",
+      "Price": 0.0,
+      "Description": "Ver en web",
+      "Image": "https://static.zara.net/assets/public/e6ae/6e9b/3370487c8e10/ac748afcc138/20320076999-e1/20320076999-e1.jpg?ts=1772554449122&w=2400",
+      "Capacity": [],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/mi-abuela-favorita-i-love-my-grandmom-edt-100-ml--3-4-fl-oz--p20320076.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "Botella de perfume con tapa esférica blanca, texto \"ZARA baby\" en la etiqueta, adornada con mariposas de colores.",
+      "Price": 0.0,
+      "Description": "Ver en web",
+      "Image": "https://static.zara.net/assets/public/3d7b/63ae/cff04f928a07/c7bdebdf4081/20310440999-e1/20310440999-e1.jpg?ts=1762510342213&w=2400",
+      "Capacity": [],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/zara-baby-edt-50-ml--1-69-fl--oz---p20310440.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "ZARA BABY EDT 50 ML (1.69 FL. OZ.)",
+      "Price": 12.95,
+      "Description": "Eau de toilette almizclada. Ternura, delicadeza y frescura. Zara presenta una fragancia única para los más pequeños de la casa que combina suave neroli, elegante rosa y un toque ligero de almizcle.",
+      "Image": "https://static.zara.net/assets/public/3d7b/63ae/cff04f928a07/c7bdebdf4081/20310440999-e1/20310440999-e1.jpg?ts=1762510342213&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/zara-baby-edt-50-ml--1-69-fl--oz---p20310440.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "LE PETIT LULLABY EDC 60 ML (2.03 FL. OZ.)",
+      "Price": 0.0,
+      "Description": "Eau de cologne cítrica. Zara presenta su colección más exclusiva de la mano de la perfumista Nathalie Lorson y la creadora de Jo Loves. Le Petit Lullaby se inspira en el mundo mágico y encantador de los más pequeños de la casa, combinando notas frescas de agua de pera, suave almizcle y delicada fresia. Esta fragancia única evoca la ternura y la inocencia de la infancia, creando un ambiente único y especial.",
+      "Image": "https://static.zara.net/assets/public/efa8/75a3/9a6c48398d2c/90f71ef31536/20310392999-e1/20310392999-e1.jpg?ts=1755684653141&w=2400",
+      "Capacity": [
+        "60ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/le-petit-lullaby-edc-60-ml--2-03-fl--oz---p20310392.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "LE PETIT LULLABY EDC 60 ML (2.03 FL. OZ.)",
+      "Price": 15.95,
+      "Description": "Eau de cologne cítrica. Zara presenta su colección más exclusiva de la mano de la perfumista Nathalie Lorson y la creadora de Jo Loves. Le Petit Lullaby se inspira en el mundo mágico y encantador de los más pequeños de la casa, combinando notas frescas de agua de pera, suave almizcle y delicada fresia. Esta fragancia única evoca la ternura y la inocencia de la infancia, creando un ambiente único y especial.",
+      "Image": "https://static.zara.net/assets/public/efa8/75a3/9a6c48398d2c/90f71ef31536/20310392999-e1/20310392999-e1.jpg?ts=1755684653141&w=2400",
+      "Capacity": [
+        "60ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/le-petit-lullaby-edc-60-ml--2-03-fl--oz---p20310392.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "FROZEN © DISNEY GLITTER EDT 60ML (2.03 FL. OZ.)",
+      "Price": 12.95,
+      "Description": "Eau de toilette afrutada. Un perfume inspirado en el mágico mundo de Frozen © DISNEY compuesta de dulce sandía, elegante jazmín y suave almizcle.",
+      "Image": "https://static.zara.net/assets/public/7726/e1cf/bd084d489ed0/d3b6a0deac54/20310340999-e1/20310340999-e1.jpg?ts=1762170025627&w=2400",
+      "Capacity": [
+        "60ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/frozen---disney-glitter-edt-60ml--2-03-fl--oz---p20310340.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "GABBY'S DOLLHOUSE EDT 60 ML",
+      "Price": 9.95,
+      "Description": "Ver en web",
+      "Image": "https://static.zara.net/assets/public/efee/2fda/bd1141398733/2b86dd1f01ab/20310475999-e1/20310475999-e1.jpg?ts=1761907777571&w=2400",
+      "Capacity": [
+        "60 ML",
+        "60 ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/gabby-s-dollhouse-edt-60-ml-p20310475.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "HOLIDAY MOOD EDC 100 ML (3.4 FL. OZ.)",
+      "Price": 8.95,
+      "Description": "Eau de cologne floral afrutado. Zara Holiday Mood combina notas afrutadas como el sorbete de frutos rojos, la dulzura del hibiscus y una base cálida de madera de sándalo, un perfume único que transmite frescura, suavidad y calma.",
+      "Image": "https://static.zara.net/assets/public/0454/6eed/11e443fc8035/19e6c0f8c03e/20310442999-e1/20310442999-e1.jpg?ts=1747739751400&w=2400",
+      "Capacity": [
+        "100ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/holiday-mood-edc-100-ml--3-4-fl--oz---p20310442.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "STRANGER THINGS EDT 50 ML (1.69 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Ver en web",
+      "Image": "https://static.zara.net/assets/public/d93b/2f8a/0d3443a7b147/bfb3ffcc1e78/20310471999-e1/20310471999-e1.jpg?ts=1763728583200&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/stranger-things-edt-50-ml--1-69-fl--oz---p20310471.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "BLUEY © LUDO STUDIO EDT 100ML (3.4 FL. OZ.)",
+      "Price": 12.95,
+      "Description": "Ver en web",
+      "Image": "https://static.zara.net/assets/public/4d5c/bcb8/237240d1a373/cc872ac04a03/20310397999-e1/20310397999-e1.jpg?ts=1741160148343&w=2400",
+      "Capacity": [
+        "100ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/bluey---ludo-studio-edt-100ml--3-4-fl--oz---p20310397.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "MY LOVELY CAPYBARA EDT 80 ML (2.71 FL. OZ)",
+      "Price": 8.95,
+      "Description": "Eau de toilette afrutado. Un perfume cálido y suave que abraza como un gesto de cariño. Las notas dulces de pera aportan jugosidad y brillo, la peonia añade un corazón floral delicado y femenino, y el almizcle elegante se posa como un velo limpio y aterciopelado sobre la piel. Una fraganciatierna, luminosa y entrañable que transmite calma, dulzura y serenidad.",
+      "Image": "https://static.zara.net/assets/public/293f/1234/a0e34245830c/6030ce9cd283/20310464999-e1/20310464999-e1.jpg?ts=1764666596926&w=2400",
+      "Capacity": [
+        "80ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/my-lovely-capybara-edt-80-ml--2-71-fl--oz--p20310464.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "ZARA TEAM 67 SIX SEVEN EDT 50 ML (1.7 FL. OZ)",
+      "Price": 0.0,
+      "Description": "Eau de toilette frutal. Inspirado en la tendencia viral 67 este perfume se compone de jugosa piña, limpio tomillo blanco yenvolvente musgo, una fragancia que juega con contrastes frescos y urbanos, pensada para quienes entienden el código sin necesidad de explicarlo. Contiene una pulsera con el nombre de la colonia.",
+      "Image": "https://static.zara.net/assets/public/1f00/1f40/782943a68247/a5aa35890c06/20310509999-e3/20310509999-e3.jpg?ts=1770907310680&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/zara-team-67-six-seven-edt-50-ml--1-7-fl--oz--p20310509.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "ZARA TEAM 67 SIX SEVEN EDT 50 ML (1.7 FL. OZ)",
+      "Price": 7.95,
+      "Description": "Eau de toilette frutal. Inspirado en la tendencia viral 67 este perfume se compone de jugosa piña, limpio tomillo blanco yenvolvente musgo, una fragancia que juega con contrastes frescos y urbanos, pensada para quienes entienden el código sin necesidad de explicarlo. Contiene una pulsera con el nombre de la colonia.",
+      "Image": "https://static.zara.net/assets/public/1f00/1f40/782943a68247/a5aa35890c06/20310509999-e3/20310509999-e3.jpg?ts=1770907310680&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/zara-team-67-six-seven-edt-50-ml--1-7-fl--oz--p20310509.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "HELLO KITTY© MAGIC RAINBOW EDT 50 ML (1.69 FL.OZ)",
+      "Price": 9.95,
+      "Description": "Eau de toilette. Una fragancia luminosa, con un bouquet floral y maderas afrutadas. Una deliciosa nota de algodón de azúcar cremoso con notas de pera y flor de naranjo.",
+      "Image": "https://static.zara.net/assets/public/ffaf/7713/9de2475f81c8/31525fc26b1b/20310381999-000-e1/20310381999-000-e1.jpg?ts=1747319107871&w=2400",
+      "Capacity": [
+        "50 ML",
+        "50 ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/hello-kitty--magic-rainbow-edt-50-ml--1-69-fl-oz--p20310381.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "HELLO KITTY © EDT 50 ML (1.7 FL.OZ)",
+      "Price": 9.95,
+      "Description": "Eau de toilette. La pirámide olfativa incluye notas de bergamota, pera y peonía. Es una fragancia envolvente y divertida.",
+      "Image": "https://static.zara.net/assets/public/8cf7/a669/d5b14119a5f6/b952f45e3ace/20310380999-e1/20310380999-e1.jpg?ts=1749202203727&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/hello-kitty---edt-50-ml--1-7-fl-oz--p20310380.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "KUROMI © SANRIO EDT 60 ML (2.03 FL. OZ.)",
+      "Price": 0.0,
+      "Description": "Eau de toilette cítrica floral. Descubre el mundo de los amigos de Hello Kitty con la fragancia de KUROMI © SANRIO. Esta colonia combina intenso almizcle negro, refrescante bergamota y suave fresia para componer una colonia llena de aventura y diversión.",
+      "Image": "https://static.zara.net/assets/public/2ff7/18b0/7f7d4ed6bc0d/4bacfee57275/20310461999-e1/20310461999-e1.jpg?ts=1764086148207&w=2400",
+      "Capacity": [
+        "60ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/kuromi---sanrio-edt-60-ml--2-03-fl--oz---p20310461.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "MY MELODY © SANRIO EDT 60 ML (2.03 FL. OZ.)",
+      "Price": 0.0,
+      "Description": "Eau de toilette amabarada floral. Descubre el mundo de los amigos de Hello Kitty con la fragancia de MY MELODY © SANRIO. Esta colonia combina suave leche de almendra, miel cítrica y magnolia para componer una colonia llena de aventura y diversión.",
+      "Image": "https://static.zara.net/assets/public/cb48/7e4c/492a4294b8cc/1ba297e30aa9/20310462999-e1/20310462999-e1.jpg?ts=1764086162045&w=2400",
+      "Capacity": [
+        "60ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/my-melody---sanrio-edt-60-ml--2-03-fl--oz---p20310462.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "CINNAMOROLL © SANRIO EDT 60 ML (2.03 FL. OZ.)",
+      "Price": 0.0,
+      "Description": "Eau de toilette frutal amaderada. Descubre el mundo de los amigos de Hello Kitty con la fragancia de CINNAMOROLL © SANRIO. Esta colonia combina la dulzura de la piña y la pera con un toque suave de madera de cedro para componer una colonia llena de aventura y diversión.",
+      "Image": "https://static.zara.net/assets/public/4833/e7ab/c49b4d69a8dd/b305ac099c46/20310463999-e1/20310463999-e1.jpg?ts=1764089592449&w=2400",
+      "Capacity": [
+        "60ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/cinnamoroll---sanrio-edt-60-ml--2-03-fl--oz---p20310463.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "KUROMI © SANRIO EDT 60 ML (2.03 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Eau de toilette cítrica floral. Descubre el mundo de los amigos de Hello Kitty con la fragancia de KUROMI © SANRIO. Esta colonia combina intenso almizcle negro, refrescante bergamota y suave fresia para componer una colonia llena de aventura y diversión.",
+      "Image": "https://static.zara.net/assets/public/2ff7/18b0/7f7d4ed6bc0d/4bacfee57275/20310461999-e1/20310461999-e1.jpg?ts=1764086148207&w=2400",
+      "Capacity": [
+        "60ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/kuromi---sanrio-edt-60-ml--2-03-fl--oz---p20310461.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "CINNAMOROLL © SANRIO EDT 60 ML (2.03 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Eau de toilette frutal amaderada. Descubre el mundo de los amigos de Hello Kitty con la fragancia de CINNAMOROLL © SANRIO. Esta colonia combina la dulzura de la piña y la pera con un toque suave de madera de cedro para componer una colonia llena de aventura y diversión.",
+      "Image": "https://static.zara.net/assets/public/4833/e7ab/c49b4d69a8dd/b305ac099c46/20310463999-e1/20310463999-e1.jpg?ts=1764089592449&w=2400",
+      "Capacity": [
+        "60ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/cinnamoroll---sanrio-edt-60-ml--2-03-fl--oz---p20310463.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "MY MELODY © SANRIO EDT 60 ML (2.03 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Eau de toilette amabarada floral. Descubre el mundo de los amigos de Hello Kitty con la fragancia de MY MELODY © SANRIO. Esta colonia combina suave leche de almendra, miel cítrica y magnolia para componer una colonia llena de aventura y diversión.",
+      "Image": "https://static.zara.net/assets/public/cb48/7e4c/492a4294b8cc/1ba297e30aa9/20310462999-e1/20310462999-e1.jpg?ts=1764086162045&w=2400",
+      "Capacity": [
+        "60ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/my-melody---sanrio-edt-60-ml--2-03-fl--oz---p20310462.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "STITCH ANGEL © DISNEY BODY GLITTER 25ML (0.85 FL. OZ.)",
+      "Price": 0.0,
+      "Description": "Roll-on corporal de purpurina rosa con la fragancia del perfume de STITCH ANGEL © DISNEY. Un body glitter inspirado en la estética tropical lleno de magia, aventuras y diversión.",
+      "Image": "https://static.zara.net/assets/public/6dc2/65da/6502486aa92f/87a50ae93f51/20330026999-000-e1/20330026999-000-e1.jpg?ts=1759480193459&w=2400",
+      "Capacity": [
+        "25ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-body-glitter-25ml--0-85-fl--oz---p20330026.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "STITCH ANGEL © DISNEY EDT 50ML (1.69 FL.OZ.)",
+      "Price": 9.95,
+      "Description": "Eau de toilette afrutada. Una colonia inspirada en el colorido y divertido mundo de STITCH ©DISNEY, en ella se combinan dulces notas de frambuesa, algodón de azúcar y suave malvavisco.",
+      "Image": "https://static.zara.net/assets/public/8e31/7845/998e4dc59a9f/7a51f7ea33c6/20310422999-e1/20310422999-e1.jpg?ts=1762331290221&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-edt-50ml--1-69-fl-oz---p20310422.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "LILO & STITCH © DISNEY EDT 50ML (1.69 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Eau de toilette floral afrutada. Una colonia inspirada en el colorido y divertido mundo de LILO & STITCH © DISNEY y sus amigos, en ella se combina jugosa piña, suave sándalo y delicada flor de Tiaré.",
+      "Image": "https://static.zara.net/assets/public/a1cf/a998/abfb4239aa0c/002275eab095/20310377999-e1/20310377999-e1.jpg?ts=1759419899449&w=2400",
+      "Capacity": [
+        "50ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/lilo---stitch---disney-edt-50ml--1-69-fl--oz---p20310377.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "STITCH ANGEL © DISNEY BODY GLITTER 25ML (0.85 FL. OZ.)",
+      "Price": 7.95,
+      "Description": "Roll-on corporal de purpurina rosa con la fragancia del perfume de STITCH ANGEL © DISNEY. Un body glitter inspirado en la estética tropical lleno de magia, aventuras y diversión.",
+      "Image": "https://static.zara.net/assets/public/6dc2/65da/6502486aa92f/87a50ae93f51/20330026999-000-e1/20330026999-000-e1.jpg?ts=1759480193459&w=2400",
+      "Capacity": [
+        "25ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-body-glitter-25ml--0-85-fl--oz---p20330026.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "STITCH ANGEL © DISNEY BODY MIST 100 ML (3.4 FL. OZ.)",
+      "Price": 9.95,
+      "Description": "Bruma corporal afrutada. Una colonia inspirada en el colorido y divertido mundo de STITCH ANGEL © DISNEY y sus amigos, en ella se combinan dulces notas de frambuesa, algodón de azúcar y suave malvavisco.",
+      "Image": "https://static.zara.net/assets/public/271d/e4a4/ddcd421bbc6f/568ad236c6a7/20320067999-e1/20320067999-e1.jpg?ts=1762331244995&w=2400",
+      "Capacity": [
+        "100ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/stitch-angel---disney-body-mist-100-ml--3-4-fl--oz---p20320067.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "STITCH © DISNEY EDT & SHOWER GEL (50 ML + 40 ML) + (1.69 FL. OZ. + 1.35 FL.OZ.)",
+      "Price": 12.95,
+      "Description": "El regalo ideal para estas fiestas. Esta fragancia amaderada captura la esencia mágica de nuestros personajes favoritos. Esta colonia combina dulces notas de frambuesa, algodón de azúcar y suave malvavisco.",
+      "Image": "https://static.zara.net/assets/public/6aab/2a66/fcd54e059976/e4c7a7c9dff1/20310446999-e1/20310446999-e1.jpg?ts=1760457503229&w=2400",
+      "Capacity": [
+        "50ML",
+        "40ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/stitch---disney-edt---shower-gel--50-ml-40-ml---1-69-fl--oz--1-35-fl-oz---p20310446.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "FROZEN © DISNEY GLITTER EDT 60ML (2.03 FL. OZ.)",
+      "Price": 0.0,
+      "Description": "Eau de toilette afrutada. Un perfume inspirado en el mágico mundo de Frozen © DISNEY compuesta de dulce sandía, elegante jazmín y suave almizcle.",
+      "Image": "https://static.zara.net/assets/public/7726/e1cf/bd084d489ed0/d3b6a0deac54/20310340999-e1/20310340999-e1.jpg?ts=1762170025627&w=2400",
+      "Capacity": [
+        "60ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/frozen---disney-glitter-edt-60ml--2-03-fl--oz---p20310340.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "BERRY GLAZED EDT 30 ML (1.0 FL OZ)",
+      "Price": 0.0,
+      "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce arándanos, suave crema y galleta.",
+      "Image": "https://static.zara.net/assets/public/7774/e6a4/9c714df99bc7/62637f0d5dcd/20320074999-e1/20320074999-e1.jpg?ts=1764852378269&w=2400",
+      "Capacity": [
+        "30ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/berry-glazed-edt-30-ml--1-0-fl-oz--p20320074.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "MILKY FOAM EDT 30 ML (1.0 FL OZ)",
+      "Price": 0.0,
+      "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce fresas, suave magnolia y cedro.",
+      "Image": "https://static.zara.net/assets/public/a0be/3514/66ec4cae9c88/a507a13fef5b/20320075999-e1/20320075999-e1.jpg?ts=1764852691950&w=2400",
+      "Capacity": [
+        "30ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/milky-foam-edt-30-ml--1-0-fl-oz--p20320075.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "BERRY GLAZED EDT 30 ML (1.0 FL OZ)",
+      "Price": 9.95,
+      "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce arándanos, suave crema y galleta.",
+      "Image": "https://static.zara.net/assets/public/7774/e6a4/9c714df99bc7/62637f0d5dcd/20320074999-e1/20320074999-e1.jpg?ts=1764852378269&w=2400",
+      "Capacity": [
+        "30ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/berry-glazed-edt-30-ml--1-0-fl-oz--p20320074.html",
+      "Category": "GIRL - PERFUME"
+    },
+    {
+      "NameProduct": "MILKY FOAM EDT 30 ML (1.0 FL OZ)",
+      "Price": 9.95,
+      "Description": "Eau de toilette gourmand. Descubre el mágico mundo de la Navidad con esta dulce fragancia compuesta de notas de dulce fresas, suave magnolia y cedro.",
+      "Image": "https://static.zara.net/assets/public/a0be/3514/66ec4cae9c88/a507a13fef5b/20320075999-e1/20320075999-e1.jpg?ts=1764852691950&w=2400",
+      "Capacity": [
+        "30ML"
+      ],
+      "Mood": "Unknown",
+      "ProductLink": "https://www.zara.com/es/es/milky-foam-edt-30-ml--1-0-fl-oz--p20320075.html",
+      "Category": "GIRL - PERFUME"
+    }
+  ]
 }

@@ -67,17 +67,28 @@ public class FraganceAgent {
         StringBuilder catalogStr = new StringBuilder();
         catalog.forEach(p -> catalogStr.append("- ").append(p.getNameProduct()).append("\n"));
 
-        return """
-            Based on the following user profile, recommend 6 perfumes from the catalog.
-            
-            User Profile:
-            %s
-            Available perfumes (use EXACTLY these names):
-            %s
-            
-            Respond ONLY with a JSON array of objects with "name" and "score" (match percentage 0-100), no explanation, no markdown.
-            Example: [{"name": "Perfume A", "score": 85}, {"name": "Perfume B", "score": 60}]
-            """.formatted(profileStr, catalogStr);
+        // 🔥 LOGS DE DEBUG
+        log.info("=== CATALOG SIZE: {} perfumes ===", catalog.size());
+        log.info("=== FIRST 3 PERFUMES ===");
+        catalog.stream().limit(3).forEach(p ->
+                log.info("  - {}", p.getNameProduct())
+        );
+
+        String prompt = """
+        Based on the following user profile, recommend 6 perfumes from the catalog.
+        
+        User Profile:
+        %s
+        Available perfumes (use EXACTLY these names):
+        %s
+        
+        Respond ONLY with a JSON array of objects with "name" and "score" (match percentage 0-100), no explanation, no markdown.
+        Example: [{"name": "Perfume A", "score": 85}, {"name": "Perfume B", "score": 60}]
+        """.formatted(profileStr, catalogStr);
+
+        log.info("=== PROMPT SENT TO LLM ===\n{}", prompt);
+
+        return prompt;
     }
 
     private List<Perfume> parseResponse(String response, List<Perfume> catalog) {
