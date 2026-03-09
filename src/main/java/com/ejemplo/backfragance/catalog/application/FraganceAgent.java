@@ -81,15 +81,27 @@ public class FraganceAgent {
         );
 
         String prompt = """
+        You are a perfume expert. Based on the user profile below, select exactly 6 perfumes \\
+        from the catalog that best match the profile.
+                
+        Use the description of each perfume to evaluate its fit: consider notes, style, \\
+        occasion, and gender when assigning a match score.
         Based on the following user profile, recommend 6 perfumes from the catalog.
         
         User Profile:
         %s
-        Available perfumes (use EXACTLY these names):
+
+        Available perfumes (name | description):
         %s
-        
-        Respond ONLY with a JSON array of objects with "name" and "score" (match percentage 0-100), no explanation, no markdown.
-        Example: [{"name": "Perfume A", "score": 85}, {"name": "Perfume B", "score": 60}]
+
+        Rules:
+        - Return ONLY a JSON array, no markdown, no explanation.
+        - Include exactly 6 items.
+        - Use the EXACT perfume name as it appears in the catalog.
+        - Assign a "score" from 0 to 100 based on how well the perfume matches the profile.
+        - Sort results from highest to lowest score.
+
+        Format: [{"name": "Exact Perfume Name", "score": 85}, ...]
         """.formatted(profileStr, catalogStr);
 
         log.info("=== PROMPT SENT TO LLM ===\n{}", prompt);
