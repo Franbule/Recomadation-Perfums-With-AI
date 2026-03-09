@@ -12,11 +12,11 @@ import org.springframework.web.multipart.MultipartFile;
 import java.io.IOException;
 
 @Service
-public class GeminiVisionAdapter implements VisionClient {
+public class VisionModelAdapter implements VisionClient {
 
     private final ChatClient chatClient;
 
-    public GeminiVisionAdapter(ChatClient.Builder chatClientBuilder) {
+    public VisionModelAdapter(ChatClient.Builder chatClientBuilder) {
         this.chatClient = chatClientBuilder.build();
     }
 
