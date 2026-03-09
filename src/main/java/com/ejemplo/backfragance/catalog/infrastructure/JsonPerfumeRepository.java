@@ -27,12 +27,41 @@ public class JsonPerfumeRepository implements PerfumeRepository {
             InputStream is = new ClassPathResource("data/perfumes_zara.json").getInputStream();
             JsonNode root = mapper.readTree(is);
 
+            // Cargar perfumes de hombre
             for (JsonNode node : root.get("PerfumeMan")) {
                 perfumes.add(parsePerfume(node));
             }
+
+            // Cargar perfumes de mujer
             for (JsonNode node : root.get("PerfumeWoman")) {
                 perfumes.add(parsePerfume(node));
             }
+
+
+            if (root.has("PerfumeBoys")) {
+                for (JsonNode node : root.get("PerfumeBoys")) {
+                    perfumes.add(parsePerfume(node));
+                }
+            }
+
+
+            if (root.has("PerfumeGirls")) {
+                for (JsonNode node : root.get("PerfumeGirls")) {
+                    perfumes.add(parsePerfume(node));
+                }
+            }
+
+            System.out.println("=== PERFUMES LOADED ===");
+            perfumes.stream()
+                    .collect(java.util.stream.Collectors.groupingBy(
+                            p -> p.getCategory() != null ? p.getCategory() : "NULL",
+                            java.util.stream.Collectors.counting()
+                    ))
+                    .forEach((cat, count) ->
+                            System.out.println("  " + cat + ": " + count + " perfumes")
+                    );
+            System.out.println("TOTAL: " + perfumes.size() + " perfumes");
+
         } catch (Exception e) {
             throw new RuntimeException("Failed to load perfumes from JSON", e);
         }

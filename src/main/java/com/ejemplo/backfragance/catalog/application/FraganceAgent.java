@@ -8,7 +8,9 @@ import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Service;
 
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
 @Service
 public class FraganceAgent {
@@ -23,50 +25,70 @@ public class FraganceAgent {
         this.llmClient = llmClient;
     }
 
-    public List<Perfume> recommendPerfumes(String actitud, String plan, String look, String genero) {
+    public List<Perfume> recommendPerfumes(Map<String, String> params) {
+        String genero = params.getOrDefault("genero", "");
+
         List<Perfume> allPerfumes = perfumeRepository.findAll();
 
-        // Filtrar por género antes de pasarlo al LLM
         List<Perfume> catalog = allPerfumes.stream()
                 .filter(p -> {
                     if (p.getCategory() == null) return true;
                     String cat = p.getCategory().toUpperCase();
+
                     if (genero.equalsIgnoreCase("mujer") || genero.equalsIgnoreCase("woman")) {
-                        return cat.contains("WOMAN") || cat.contains("MUJER");
+                        return cat.equals("WOMAN - PERFUME");
+
                     } else if (genero.equalsIgnoreCase("hombre") || genero.equalsIgnoreCase("man")) {
-                        return cat.contains("MAN") && !cat.contains("WOMAN");
+                        return cat.equals("MAN - PERFUME");
+
+                    } else if (genero.equalsIgnoreCase("niña") || genero.equalsIgnoreCase("girls")) {
+                        return cat.equals("GIRL - PERFUME");
+
+                    } else if (genero.equalsIgnoreCase("niño") || genero.equalsIgnoreCase("boys")) {
+                        return cat.equals("BOY - PERFUME");
                     }
-                    return true; // si género no reconocido, devuelve todo
+
+                    return true;
                 })
                 .toList();
 
-        String prompt = buildPrompt(actitud, plan, look, genero, catalog);
+        String prompt = buildPrompt(params, catalog);
         String response = llmClient.generate(prompt);
         log.info("=== LLM RAW RESPONSE ===\n{}", response);
         return parseResponse(response, catalog);
     }
 
-    private String buildPrompt(String actitud, String plan, String look, String genero, List<Perfume> catalog) {
-        StringBuilder catalogStr = new StringBuilder();
-        for (Perfume p : catalog) {
-            catalogStr.append("- ").append(p.getNameProduct()).append("\n");
-        }
+    private String buildPrompt(Map<String, String> params, List<Perfume> catalog) {
+        StringBuilder profileStr = new StringBuilder();
+        params.forEach((key, value) ->
+                profileStr.append("- ").append(key).append(": ").append(value).append("\n")
+        );
 
-        return """
-                Based on the following user profile, recommend 3 to 5 perfumes from the catalog.
-                
-                User Profile:
-                - Actitud: %s
-                - Plan: %s
-                - Look: %s
-                - Género: %s
-                
-                Available perfumes for %s (use EXACTLY these names):
-                %s
-                
-                Respond ONLY with a JSON array of perfume names, no explanation, no markdown.
-                Example: ["Perfume A", "Perfume B"]
-                """.formatted(actitud, plan, look, genero, genero, catalogStr);
+        StringBuilder catalogStr = new StringBuilder();
+        catalog.forEach(p -> catalogStr.append("- ").append(p.getNameProduct()).append("\n"));
+
+        // 🔥 LOGS DE DEBUG
+        log.info("=== CATALOG SIZE: {} perfumes ===", catalog.size());
+        log.info("=== FIRST 3 PERFUMES ===");
+        catalog.stream().limit(3).forEach(p ->
+                log.info("  - {}", p.getNameProduct())
+        );
+
+        String prompt = """
+        Based on the following user profile, recommend 6 perfumes from the catalog.
+        
+        User Profile:
+        %s
+        Available perfumes (use EXACTLY these names):
+        %s
+        
+        Respond ONLY with a JSON array of objects with "name" and "score" (match percentage 0-100), no explanation, no markdown.
+        Example: [{"name": "Perfume A", "score": 85}, {"name": "Perfume B", "score": 60}]
+        """.formatted(profileStr, catalogStr);
+
+        log.info("=== PROMPT SENT TO LLM ===\n{}", prompt);
+
+        return prompt;
     }
 
     private List<Perfume> parseResponse(String response, List<Perfume> catalog) {
@@ -75,23 +97,36 @@ public class FraganceAgent {
                 .replaceAll("```", "")
                 .trim();
 
-        // Extraer los nombres que devolvió el LLM del JSON array
-        List<String> llmNames = new ArrayList<>();
+        // Mapa de nombre → score
+        Map<String, String> llmScores = new HashMap<>();
         try {
             com.fasterxml.jackson.databind.ObjectMapper mapper = new com.fasterxml.jackson.databind.ObjectMapper();
             com.fasterxml.jackson.databind.JsonNode array = mapper.readTree(clean);
-            array.forEach(node -> llmNames.add(node.asText().trim().toLowerCase()));
+            array.forEach(node -> {
+                String name  = node.get("name").asText().trim().toLowerCase();
+                String score = node.get("score").asText().trim() + "%";
+                llmScores.put(name, score);
+            });
         } catch (Exception e) {
             log.warn("Could not parse LLM response as JSON: {}", clean);
             return List.of();
         }
 
-        // Buscar en catálogo: el nombre del perfume empieza con lo que dijo el LLM
         return catalog.stream()
                 .filter(p -> {
                     if (p.getNameProduct() == null) return false;
                     String productName = p.getNameProduct().toLowerCase();
-                    return llmNames.stream().anyMatch(productName::startsWith);
+                    return llmScores.keySet().stream().anyMatch(productName::startsWith);
+                })
+                .map(p -> {
+                    String productName = p.getNameProduct().toLowerCase();
+                    String score = llmScores.entrySet().stream()
+                            .filter(e -> productName.startsWith(e.getKey()))
+                            .map(Map.Entry::getValue)
+                            .findFirst()
+                            .orElse(null);
+                    p.setMood(score); // ej: "85%"
+                    return p;
                 })
                 .toList();
     }

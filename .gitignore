@@ -34,3 +34,4 @@ build/
 
 nul
 .env
+application-local.properties
