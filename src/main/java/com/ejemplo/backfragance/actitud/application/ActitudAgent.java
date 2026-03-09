@@ -25,9 +25,14 @@ public class ActitudAgent {
                 Consider the person's mood, energy level, and overall feeling described.
                 """.formatted(description);
 
-        String response = llmClient.generate(prompt);
+        try {
+            String response = llmClient.generate(prompt);
 
-        return parseResponse(response);
+            return parseResponse(response);
+        } catch (Exception e) {
+            return new ActitudResponse(ActitudResponse.ActitudEnum.SEGURIDAD, "Valor por defecto, ERROR: " + e.getMessage());
+        }
+
     }
 
     private ActitudResponse parseResponse(String response) {

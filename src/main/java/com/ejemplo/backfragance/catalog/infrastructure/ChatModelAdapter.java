@@ -8,11 +8,11 @@ import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Component;
 
 @Component
-public class GeminiChatAdapter implements LlmClient {
+public class ChatModelAdapter implements LlmClient {
 
     private final ChatModel chatModel;
 
-    public GeminiChatAdapter(@Qualifier("textChatModel") ChatModel chatModel) {
+    public ChatModelAdapter(@Qualifier("textChatModel") ChatModel chatModel) {
         this.chatModel = chatModel;
     }
 

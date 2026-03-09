@@ -1,6 +1,7 @@
 package com.ejemplo.backfragance.look.application;
 
 import com.ejemplo.backfragance.look.ports.VisionClient;
+import com.ejemplo.backfragance.model.ActitudResponse;
 import com.ejemplo.backfragance.model.LookResponse;
 import org.springframework.stereotype.Component;
 import org.springframework.web.multipart.MultipartFile;
@@ -25,10 +26,15 @@ public class LookAgent {
             
             Choose the most appropriate style based on the clothing and overall appearance.
             """;
-        
-        String response = visionClient.analyze(image, prompt);
-        
-        return parseResponse(response);
+
+        try {
+            String response = visionClient.analyze(image, prompt);
+
+            return parseResponse(response);
+        } catch (Exception e) {
+            return new LookResponse(LookResponse.LookEnum.CASUAL, "Valor por defecto, ERROR: " + e.getMessage());
+        }
+
     }
 
     private LookResponse parseResponse(String response) {
