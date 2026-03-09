@@ -27,9 +27,13 @@ public class PlanAgent {
                 Respond ONLY with a JSON object, no explanation, no markdown:
                 {"plan": "trabajo", "description": "brief reason"}
                 """.formatted(description);
+        try{
+            String response = llmClient.generate(prompt);
+            return parseResponse(response);
+        } catch (Exception e) {
+            return new PlanResponse(PlanResponse.PlanEnum.TRABAJO, "Valor por defecto, ERROR: " + e.getMessage());
+        }
 
-        String response = llmClient.generate(prompt);
-        return parseResponse(response);
     }
 
     private PlanResponse parseResponse(String response) {

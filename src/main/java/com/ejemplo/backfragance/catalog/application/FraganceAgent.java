@@ -52,10 +52,16 @@ public class FraganceAgent {
                 })
                 .toList();
 
-        String prompt = buildPrompt(params, catalog);
-        String response = llmClient.generate(prompt);
-        log.info("=== LLM RAW RESPONSE ===\n{}", response);
-        return parseResponse(response, catalog);
+        try{
+            String prompt = buildPrompt(params, catalog);
+            String response = llmClient.generate(prompt);
+            log.info("=== LLM RAW RESPONSE ===\n{}", response);
+            return parseResponse(response, catalog);
+        } catch(Exception e){
+            log.warn("Error calling LLM: {}", e.getMessage());
+            return List.of();
+        }
+
     }
 
     private String buildPrompt(Map<String, String> params, List<Perfume> catalog) {
