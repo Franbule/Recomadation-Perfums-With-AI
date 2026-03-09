@@ -167,7 +167,7 @@ class ActitudAgentTest {
         assertEquals(ActitudEnum.SEGURIDAD, result.getActitud());
     }
 
-    /*
+
     @Test
     void analyzeDescription_shouldReturnSeguridad_whenLlmThrowsException() {
         when(llmClient.generate(anyString()))
@@ -177,5 +177,5 @@ class ActitudAgentTest {
 
         assertEquals(ActitudEnum.SEGURIDAD, result.getActitud());
     }
-    */
+
 }
