@@ -81,10 +81,10 @@ public class FraganceAgent {
         );
 
         String prompt = """
-        You are a perfume expert. Based on the user profile below, select exactly 6 perfumes \\
+        You are a perfume expert. Based on the user profile below, select exactly 6 perfumes
         from the catalog that best match the profile.
                 
-        Use the description of each perfume to evaluate its fit: consider notes, style, \\
+        Use the description of each perfume to evaluate its fit: consider notes, style,
         occasion, and gender when assigning a match score.
         Based on the following user profile, recommend 6 perfumes from the catalog.
         
