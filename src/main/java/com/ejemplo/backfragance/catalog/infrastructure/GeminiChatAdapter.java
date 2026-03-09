@@ -18,7 +18,19 @@ public class GeminiChatAdapter implements LlmClient {
 
     @Override
     public String generate(String prompt) {
-        ChatResponse response = chatModel.call(new Prompt(prompt));
-        return response.getResult().getOutput().getText();
+        try {
+            ChatResponse response = chatModel.call(new Prompt(prompt));
+
+            if (response == null || response.getResult() == null) {
+                throw new RuntimeException("El modelo LLM devolvió una respuesta vacía");
+            }
+
+            return response.getResult().getOutput().getText();
+
+        } catch (RuntimeException e) {
+            throw e;
+        } catch (Exception e) {
+            throw new RuntimeException("Error inesperado al llamar al modelo LLM: " + e.getMessage(), e);
+        }
     }
 }
