@@ -49,5 +49,3 @@ performance-test:
     paths:
       - target/gatling/
     when: always
-  rules:
-    - if: '$CI_COMMIT_BRANCH == "master"'
