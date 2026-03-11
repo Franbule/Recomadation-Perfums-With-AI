@@ -4,10 +4,9 @@ import com.ejemplo.backfragance.api.GeneratePlanApi;
 import com.ejemplo.backfragance.model.PlanResponse;
 import com.ejemplo.backfragance.plan.application.PlanAgent;
 import org.springframework.http.ResponseEntity;
-import org.springframework.web.bind.annotation.*;
+import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-
 public class GeneratePlanController implements GeneratePlanApi {
 
     private final PlanAgent planAgent;
@@ -16,8 +15,8 @@ public class GeneratePlanController implements GeneratePlanApi {
         this.planAgent = planAgent;
     }
 
-
-    public ResponseEntity<PlanResponse> generatePlan(@RequestParam("descripcion") String descripcion) {
+    @Override
+    public ResponseEntity<PlanResponse> generatePlan(String descripcion) {
         PlanResponse planResponse = planAgent.analyzePlan(descripcion);
         return ResponseEntity.ok(planResponse);
     }

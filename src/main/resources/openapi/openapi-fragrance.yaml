@@ -1,232 +1,55 @@
 openapi: 3.0.3
 info:
   title: Fragrance Generator API
-  description: API para la generación y recomendación de fragancias personalizadas.
-  version: 1.0.0
+  description: |
+    API para la generación y recomendación de fragancias personalizadas.
+    
+    ## Autenticación
+    Todos los endpoints requieren autenticación mediante API Key.
+    La clave debe enviarse en el header `X-API-Key` en cada request.
+    
+    ```
+    X-API-Key: tu-clave-secreta
+    ```
+    
+    ## Rate Limiting
+    La API aplica un límite de **20 requests por minuto por IP**.
+    Si se supera este límite, se recibirá un error `429 Too Many Requests`.
+    El header `Retry-After` de la respuesta indica los segundos a esperar.
+    
+    ## Validaciones generales
+    - Los campos de texto tienen límites mínimos y máximos de caracteres
+    - Las imágenes aceptan únicamente formato jpg, jpeg y png con un máximo de 5MB
+    
+    ## Códigos de respuesta
+    | Código | Descripción |
+    |--------|-------------|
+    | 200 | Éxito |
+    | 400 | Request mal formado o parámetro faltante |
+    | 401 | API Key ausente o inválida |
+    | 422 | Parámetros presentes pero con valores inválidos |
+    | 429 | Límite de requests por minuto superado |
+    | 500 | Error interno del servidor |
+  version: 3.0.0
 
-paths:
-  /generateFraganceAdult:
-    get:
-      summary: Genera una lista de fragancias personalizadas para adultos
-      description: Devuelve un array de perfumes recomendados según la actitud, plan, look y género del usuario.
-      operationId: generateFraganceAdult
-      tags:
-        - Fragrance Adult
-      parameters:
-        - name: actitud
-          in: query
-          required: true
-          description: Actitud del usuario
-          schema:
-            type: string
-        - name: plan
-          in: query
-          required: true
-          description: Plan o actividad del usuario
-          schema:
-            type: string
-        - name: look
-          in: query
-          required: true
-          description: Estilo o look del usuario
-          schema:
-            type: string
-        - name: genero
-          in: query
-          required: true
-          description: Género del usuario (hombre, mujer)
-          schema:
-            type: string
-            enum:
-              - hombre
-              - mujer
-      responses:
-        '200':
-          description: Lista de fragancias recomendadas
-          content:
-            application/json:
-              schema:
-                type: array
-                items:
-                  $ref: '#/components/schemas/Perfume'
-        '400':
-          description: Parámetros inválidos o faltantes
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/Error'
-        '500':
-          description: Error interno del servidor
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/Error'
+servers:
+  - url: https://accurate-purpose-production.up.railway.app
+    description: Producción (Railway)
 
-  /generateFraganceKids:
-    get:
-      summary: Genera una lista de fragancias personalizadas para niños
-      description: Devuelve un array de perfumes recomendados según el color favorito, superhéroe favorito, animal favorito y género del niño.
-      operationId: generateFraganceKids
-      tags:
-        - Fragrance Kids
-      parameters:
-        - name: color
-          in: query
-          required: true
-          description: Color favorito del niño
-          schema:
-            type: string
-        - name: superheroe
-          in: query
-          required: true
-          description: Superhéroe favorito del niño
-          schema:
-            type: string
-        - name: animal
-          in: query
-          required: true
-          description: Animal favorito del niño
-          schema:
-            type: string
-        - name: genero
-          in: query
-          required: true
-          description: Género del niño (niño, niña)
-          schema:
-            type: string
-            enum:
-              - niño
-              - niña
-      responses:
-        '200':
-          description: Lista de fragancias recomendadas
-          content:
-            application/json:
-              schema:
-                type: array
-                items:
-                  $ref: '#/components/schemas/Perfume'
-        '400':
-          description: Parámetros inválidos o faltantes
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/Error'
-        '500':
-          description: Error interno del servidor
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/Error'
-
-  /generateLook:
-    post:
-      summary: Analiza una foto y genera una descripción del look
-      description: Recibe una imagen y devuelve el estilo detectado.
-      operationId: generateLook
-      tags:
-        - Look Detection
-      requestBody:
-        required: true
-        content:
-          multipart/form-data:
-            schema:
-              type: object
-              required:
-                - foto
-              properties:
-                foto:
-                  type: string
-                  format: binary
-      responses:
-        '200':
-          description: Look detectado correctamente
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/LookResponse'
-        '400':
-          description: Parámetros inválidos
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/Error'
-        '500':
-          description: Error interno del servidor
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/Error'
-
-  /generatePlan:
-    get:
-      summary: Clasifica una descripción de plan en una categoría
-      description: Recibe una descripción en texto libre y devuelve el plan más adecuado.
-      operationId: generatePlan
-      tags:
-        - Plan Classification
-      parameters:
-        - name: descripcion
-          in: query
-          required: true
-          description: Descripción libre del plan del usuario
-          schema:
-            type: string
-      responses:
-        '200':
-          description: Plan determinado correctamente
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/PlanResponse'
-        '400':
-          description: Parámetros inválidos
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/Error'
-        '500':
-          description: Error interno del servidor
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/Error'
-
-  /generateActitud:
-    get:
-      summary: Clasifica una descripción de una actitud en una categoría
-      description: Recibe una descripción en texto libre y devuelve la actitud más adecuada.
-      operationId: generateActitud
-      tags:
-        - Actitud Classification
-      parameters:
-        - name: descripcion
-          in: query
-          required: true
-          description: Descripción libre de la actitud del usuario
-          schema:
-            type: string
-      responses:
-        '200':
-          description: Actitud determinada correctamente
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/ActitudResponse'
-        '400':
-          description: Parámetros inválidos
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/Error'
-        '500':
-          description: Error interno del servidor
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/Error'
+security:
+  - ApiKeyAuth: []
 
 components:
+  securitySchemes:
+    ApiKeyAuth:
+      type: apiKey
+      in: header
+      name: X-API-Key
+      description: |
+        Clave de API requerida para autenticar todos los requests.
+        Debe incluirse en el header `X-API-Key` en cada llamada.
+        Ejemplo: `X-API-Key: a3f8c2e1b4d9f7a8c3e2d1f6a9b0c5e4`
+
   schemas:
     Perfume:
       type: object
@@ -241,24 +64,32 @@ components:
       properties:
         NameProduct:
           type: string
+          example: "Acqua di Gio"
         Price:
           type: number
           format: float
+          example: 89.99
         Description:
           type: string
+          example: "Fragancia fresca y acuática inspirada en el mar Mediterráneo"
         Image:
           type: string
+          example: "https://cdn.ejemplo.com/perfumes/acqua-di-gio.jpg"
         Capacity:
           type: array
           items:
             type: string
+          example: ["50ml", "100ml", "150ml"]
         Mood:
           type: string
+          example: "Fresco y relajante"
         ProductLink:
           type: string
           format: uri
+          example: "https://tienda.ejemplo.com/acqua-di-gio"
         Category:
           type: string
+          example: "Acuático"
 
     LookResponse:
       type: object
@@ -274,8 +105,10 @@ components:
             - deportivo
             - urban
             - hippie
+          example: "casual"
         description:
           type: string
+          example: "Look relajado y cotidiano con ropa cómoda"
 
     PlanResponse:
       type: object
@@ -291,8 +124,10 @@ components:
             - en casita
             - gym
             - fiesta
+          example: "trabajo"
         description:
           type: string
+          example: "Ambiente profesional y formal de oficina"
 
     ActitudResponse:
       type: object
@@ -309,8 +144,10 @@ components:
             - atrevimiento
             - coqueteria
             - energia
+          example: "seguridad"
         description:
           type: string
+          example: "Actitud firme y confiada en uno mismo"
 
     Error:
       type: object
@@ -320,5 +157,515 @@ components:
       properties:
         code:
           type: integer
+          example: 400
         message:
           type: string
+          example: "Parámetro requerido ausente"
+
+    ValidationError:
+      type: object
+      required:
+        - code
+        - message
+        - field
+      properties:
+        code:
+          type: integer
+          example: 422
+        message:
+          type: string
+          example: "El valor del campo no cumple con las validaciones requeridas"
+        field:
+          type: string
+          example: "actitud"
+        detail:
+          type: string
+          example: "El campo debe tener entre 2 y 50 caracteres"
+
+    RateLimitError:
+      type: object
+      required:
+        - code
+        - message
+        - retryAfter
+      properties:
+        code:
+          type: integer
+          example: 429
+        message:
+          type: string
+          example: "Has superado el límite de 20 requests por minuto"
+        retryAfter:
+          type: integer
+          description: Segundos que debe esperar antes de reintentar
+          example: 30
+
+paths:
+  /generateFraganceAdult:
+    get:
+      summary: Genera una lista de fragancias personalizadas para adultos
+      description: |
+        Devuelve un array de perfumes recomendados según la actitud, plan, look y género del usuario.
+        
+        **Requiere API Key válida en el header `X-API-Key`.**
+        
+        ### Validaciones
+        - Todos los parámetros son obligatorios
+        - `actitud`, `plan` y `look` deben tener entre 2 y 50 caracteres
+        - `genero` solo acepta los valores `hombre` o `mujer`
+      operationId: generateFraganceAdult
+      tags:
+        - Fragrance Adult
+      security:
+        - ApiKeyAuth: []
+      parameters:
+        - name: actitud
+          in: query
+          required: true
+          description: Actitud del usuario
+          schema:
+            type: string
+            minLength: 2
+            maxLength: 50
+            example: "seguridad"
+        - name: plan
+          in: query
+          required: true
+          description: Plan o actividad del usuario
+          schema:
+            type: string
+            minLength: 2
+            maxLength: 50
+            example: "trabajo"
+        - name: look
+          in: query
+          required: true
+          description: Estilo o look del usuario
+          schema:
+            type: string
+            minLength: 2
+            maxLength: 50
+            example: "elegante"
+        - name: genero
+          in: query
+          required: true
+          description: Género del usuario
+          schema:
+            type: string
+            enum:
+              - hombre
+              - mujer
+            example: "mujer"
+      responses:
+        '200':
+          description: Lista de fragancias recomendadas
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Perfume'
+        '400':
+          description: Request mal formado o parámetro faltante
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                code: 400
+                message: "El parámetro 'genero' es requerido"
+        '401':
+          description: API Key ausente o inválida
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                code: 401
+                message: "API Key inválida o ausente. Incluye el header X-API-Key"
+        '422':
+          description: Parámetros presentes pero con valores inválidos
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ValidationError'
+              example:
+                code: 422
+                message: "El valor del campo no cumple con las validaciones requeridas"
+                field: "actitud"
+                detail: "El campo debe tener entre 2 y 50 caracteres"
+        '429':
+          description: Límite de requests por minuto superado
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/RateLimitError'
+        '500':
+          description: Error interno del servidor
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                code: 500
+                message: "Error interno del servidor. Intente más tarde"
+
+  /generateFraganceKids:
+    get:
+      summary: Genera una lista de fragancias personalizadas para niños
+      description: |
+        Devuelve un array de perfumes recomendados según el color favorito, superhéroe favorito, animal favorito y género del niño.
+        
+        **Requiere API Key válida en el header `X-API-Key`.**
+        
+        ### Validaciones
+        - Todos los parámetros son obligatorios
+        - `color`, `superheroe` y `animal` deben tener entre 2 y 50 caracteres
+        - `genero` solo acepta los valores `niño` o `niña`
+      operationId: generateFraganceKids
+      tags:
+        - Fragrance Kids
+      security:
+        - ApiKeyAuth: []
+      parameters:
+        - name: color
+          in: query
+          required: true
+          description: Color favorito del niño
+          schema:
+            type: string
+            minLength: 2
+            maxLength: 50
+            example: "azul"
+        - name: superheroe
+          in: query
+          required: true
+          description: Superhéroe favorito del niño
+          schema:
+            type: string
+            minLength: 2
+            maxLength: 50
+            example: "Spider-Man"
+        - name: animal
+          in: query
+          required: true
+          description: Animal favorito del niño
+          schema:
+            type: string
+            minLength: 2
+            maxLength: 50
+            example: "perro"
+        - name: genero
+          in: query
+          required: true
+          description: Género del niño
+          schema:
+            type: string
+            enum:
+              - niño
+              - niña
+            example: "niño"
+      responses:
+        '200':
+          description: Lista de fragancias recomendadas
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Perfume'
+        '400':
+          description: Request mal formado o parámetro faltante
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                code: 400
+                message: "El parámetro 'genero' es requerido"
+        '401':
+          description: API Key ausente o inválida
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                code: 401
+                message: "API Key inválida o ausente. Incluye el header X-API-Key"
+        '422':
+          description: Parámetros presentes pero con valores inválidos
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ValidationError'
+              example:
+                code: 422
+                message: "El valor del campo no cumple con las validaciones requeridas"
+                field: "color"
+                detail: "El campo debe tener entre 2 y 50 caracteres"
+        '429':
+          description: Límite de requests por minuto superado
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/RateLimitError'
+        '500':
+          description: Error interno del servidor
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                code: 500
+                message: "Error interno del servidor. Intente más tarde"
+
+  /generateLook:
+    post:
+      summary: Analiza una foto y genera una descripción del look
+      description: |
+        Recibe una imagen y devuelve el estilo detectado.
+        
+        **Requiere API Key válida en el header `X-API-Key`.**
+        
+        ### Validaciones de imagen
+        - Formatos aceptados: `jpg`, `jpeg`, `png`
+        - Tamaño máximo: **5MB**
+        - El campo `foto` es obligatorio
+      operationId: generateLook
+      tags:
+        - Look Detection
+      security:
+        - ApiKeyAuth: []
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              required:
+                - foto
+              properties:
+                foto:
+                  type: string
+                  format: binary
+                  description: |
+                    Imagen del usuario para detectar su estilo.
+                    - Formatos aceptados: jpg, jpeg, png
+                    - Tamaño máximo: 5MB
+      responses:
+        '200':
+          description: Look detectado correctamente
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/LookResponse'
+        '400':
+          description: Request mal formado o imagen no proporcionada
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                code: 400
+                message: "El campo 'foto' es requerido"
+        '401':
+          description: API Key ausente o inválida
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                code: 401
+                message: "API Key inválida o ausente. Incluye el header X-API-Key"
+        '422':
+          description: Imagen presente pero con formato o tamaño inválido
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ValidationError'
+              examples:
+                formato_invalido:
+                  summary: Formato de imagen no permitido
+                  value:
+                    code: 422
+                    message: "Formato de imagen no válido"
+                    field: "foto"
+                    detail: "Solo se aceptan imágenes en formato jpg, jpeg o png"
+                peso_excedido:
+                  summary: Imagen supera el tamaño máximo
+                  value:
+                    code: 422
+                    message: "La imagen supera el tamaño máximo permitido"
+                    field: "foto"
+                    detail: "El tamaño máximo permitido es 5MB"
+        '429':
+          description: Límite de requests por minuto superado
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/RateLimitError'
+        '500':
+          description: Error interno del servidor
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                code: 500
+                message: "Error interno del servidor. Intente más tarde"
+
+  /generatePlan:
+    get:
+      summary: Clasifica una descripción de plan en una categoría
+      description: |
+        Recibe una descripción en texto libre y devuelve el plan más adecuado.
+        
+        **Requiere API Key válida en el header `X-API-Key`.**
+        
+        ### Validaciones
+        - `descripcion` es obligatoria
+        - Debe tener entre 5 y 300 caracteres
+      operationId: generatePlan
+      tags:
+        - Plan Classification
+      security:
+        - ApiKeyAuth: []
+      parameters:
+        - name: descripcion
+          in: query
+          required: true
+          description: Descripción libre del plan del usuario
+          schema:
+            type: string
+            minLength: 5
+            maxLength: 300
+            example: "voy a una reunión importante con clientes"
+      responses:
+        '200':
+          description: Plan determinado correctamente
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PlanResponse'
+        '400':
+          description: Request mal formado o parámetro faltante
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                code: 400
+                message: "El parámetro 'descripcion' es requerido"
+        '401':
+          description: API Key ausente o inválida
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                code: 401
+                message: "API Key inválida o ausente. Incluye el header X-API-Key"
+        '422':
+          description: Parámetro presente pero con valor inválido
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ValidationError'
+              example:
+                code: 422
+                message: "El valor del campo no cumple con las validaciones requeridas"
+                field: "descripcion"
+                detail: "El campo debe tener entre 5 y 300 caracteres"
+        '429':
+          description: Límite de requests por minuto superado
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/RateLimitError'
+        '500':
+          description: Error interno del servidor
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                code: 500
+                message: "Error interno del servidor. Intente más tarde"
+
+  /generateActitud:
+    get:
+      summary: Clasifica una descripción de una actitud en una categoría
+      description: |
+        Recibe una descripción en texto libre y devuelve la actitud más adecuada.
+        
+        **Requiere API Key válida en el header `X-API-Key`.**
+        
+        ### Validaciones
+        - `descripcion` es obligatoria
+        - Debe tener entre 5 y 300 caracteres
+      operationId: generateActitud
+      tags:
+        - Actitud Classification
+      security:
+        - ApiKeyAuth: []
+      parameters:
+        - name: descripcion
+          in: query
+          required: true
+          description: Descripción libre de la actitud del usuario
+          schema:
+            type: string
+            minLength: 5
+            maxLength: 300
+            example: "me siento muy segura y lista para conquistar el mundo"
+      responses:
+        '200':
+          description: Actitud determinada correctamente
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ActitudResponse'
+        '400':
+          description: Request mal formado o parámetro faltante
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                code: 400
+                message: "El parámetro 'descripcion' es requerido"
+        '401':
+          description: API Key ausente o inválida
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                code: 401
+                message: "API Key inválida o ausente. Incluye el header X-API-Key"
+        '422':
+          description: Parámetro presente pero con valor inválido
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ValidationError'
+              example:
+                code: 422
+                message: "El valor del campo no cumple con las validaciones requeridas"
+                field: "descripcion"
+                detail: "El campo debe tener entre 5 y 300 caracteres"
+        '429':
+          description: Límite de requests por minuto superado
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/RateLimitError'
+        '500':
+          description: Error interno del servidor
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                code: 500
+                message: "Error interno del servidor. Intente más tarde"

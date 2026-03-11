@@ -4,7 +4,7 @@ import com.ejemplo.backfragance.actitud.application.ActitudAgent;
 import com.ejemplo.backfragance.api.GenerateActitudApi;
 import com.ejemplo.backfragance.model.ActitudResponse;
 import org.springframework.http.ResponseEntity;
-import org.springframework.web.bind.annotation.*;
+import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 public class GenerateActitudController implements GenerateActitudApi {
@@ -15,7 +15,8 @@ public class GenerateActitudController implements GenerateActitudApi {
         this.actitudAgent = actitudAgent;
     }
 
-    public ResponseEntity<ActitudResponse> generateActitud(@RequestParam("descripcion") String descripcion) {
+    @Override
+    public ResponseEntity<ActitudResponse> generateActitud(String descripcion) {
         ActitudResponse actitudResponse = actitudAgent.analyzeDescription(descripcion);
         return ResponseEntity.ok(actitudResponse);
     }
