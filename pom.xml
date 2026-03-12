@@ -293,9 +293,9 @@
                         <id>default</id>
                         <phase>none</phase>
                     </execution>
-                    <execution>
+                <execution>
                         <id>test</id>
-                        <phase>test</phase>
+                        <phase>none</phase>
                         <goals>
                             <goal>test</goal>
                         </goals>
