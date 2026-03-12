@@ -1,6 +1,7 @@
 package com.ejemplo.backfragance.look.api;
 
 import com.ejemplo.backfragance.api.GenerateLookApi;
+import com.ejemplo.backfragance.api.GeneratePlanApi;
 import com.ejemplo.backfragance.look.application.LookAgent;
 import com.ejemplo.backfragance.model.LookResponse;
 import com.ejemplo.backfragance.model.ValidationError;
