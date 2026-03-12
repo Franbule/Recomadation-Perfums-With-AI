@@ -36,3 +36,4 @@ nul
 .env
 application-local.properties
 application-test.properties
+*.log
