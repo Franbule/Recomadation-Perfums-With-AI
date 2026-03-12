@@ -4,7 +4,7 @@ stages:
   - performance-test
 
 variables:
-  MAVEN_OPTS: "-Dmaven.repo.local=$CI_PROJECT_DIR/.m2/repository"
+  MAVEN_OPTS: "-Dmaven.repo.local=C:/Users/EM2026008856/.m2/repository -Dmaven.wagon.http.retryHandler.count=3"
 
 cache:
   key: "maven-$CI_COMMIT_REF_SLUG"
