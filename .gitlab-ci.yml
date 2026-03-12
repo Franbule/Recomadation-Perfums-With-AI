@@ -1,11 +1,13 @@
 stages:
   - test
   - deploy
+  - performance-test
 
 variables:
   MAVEN_OPTS: "-Dmaven.repo.local=$CI_PROJECT_DIR/.m2/repository"
 
 cache:
+  key: "maven-$CI_COMMIT_REF_SLUG"
   paths:
     - .m2/repository/
 
@@ -32,5 +34,20 @@ deploy:
     - railway up --service $RAILWAY_SERVICE_ID --detach
   environment:
     name: production
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "master"'
+
+# ─── PERFORMANCE TEST ───────────────────────────────
+performance-test:
+  stage: performance-test
+  image: maven:3.9-eclipse-temurin-21
+  variables:
+    API_KEY: $API_KEY
+  script:
+    - ./mvnw gatling:test
+  artifacts:
+    paths:
+      - target/gatling/
+    when: always
   rules:
     - if: '$CI_COMMIT_BRANCH == "master"'
