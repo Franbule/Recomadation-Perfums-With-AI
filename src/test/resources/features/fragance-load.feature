@@ -1,7 +1,7 @@
 Feature: Load test endpoint generateFraganceAdult
 
   Scenario: Llamada al endpoint generateFraganceAdult con validacion de Perfume
-    * def apiKey = java.lang.System.getenv('API_KEY')
+    * def apiKey = karate.properties['API_KEY']
     Given url 'https://accurate-purpose-production.up.railway.app'
     And path '/generateFraganceAdult'
     And header X-API-Key = apiKey

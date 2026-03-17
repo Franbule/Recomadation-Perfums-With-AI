@@ -1,7 +1,7 @@
 Feature: Load test endpoint generateActitud
 
   Scenario: Llamada al endpoint generateActitud con validacion de enum
-    * def apiKey = java.lang.System.getenv('API_KEY')
+    * def apiKey = karate.properties['API_KEY']
     Given url 'https://accurate-purpose-production.up.railway.app'
     And path '/generateActitud'
     And header X-API-Key = apiKey

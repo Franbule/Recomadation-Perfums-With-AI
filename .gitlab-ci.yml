@@ -46,10 +46,8 @@ build:
 performance-test:
   stage: performance-test
   image: maven:3.9-eclipse-temurin-21
-  variables:
-    API_KEY: $API_KEY
   script:
-    - ./mvnw gatling:test
+    - ./mvnw gatling:test -DAPI_KEY=$API_KEY
   artifacts:
     paths:
       - target/gatling/
