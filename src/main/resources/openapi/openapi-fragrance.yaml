@@ -90,6 +90,21 @@ components:
         Category:
           type: string
           example: "Acuático"
+        MainChords:
+          type: string
+          example: "Amaderado: 40% | Cítrico: 15% | Dulce: 45%"
+        DayTime:
+          type: string
+          example: "Día: 80% | Noche: 20%"
+        Season:
+          type: string
+          example: "Invierno: 5% | Primavera: 30% | Verano: 60% | Otoño: 5%"
+        Projection:
+          type: string
+          example: "Íntima: 25% | Moderada: 55% | Fuerte: 15% | Enorme: 5%"
+        Longevity:
+          type: string
+          example: "Escasa: 15% | Débil: 30% | Moderada: 40% | Duradera: 15% | Muy duradera/Eterna: 0%"
 
     LookResponse:
       type: object

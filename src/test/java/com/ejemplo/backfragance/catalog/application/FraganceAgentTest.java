@@ -45,9 +45,9 @@ class FraganceAgentTest {
     @Test
     void recommendPerfumes_shouldFilterByGeneroMujer() {
         List<Perfume> allPerfumes = List.of(
-                createPerfume("Perfume Woman 1", "WOMAN - PERFUME"),
-                createPerfume("Perfume Woman 2", "WOMAN - PERFUME"),
-                createPerfume("Perfume Man 1", "MAN - PERFUME")
+                createPerfume("Perfume Woman 1", "WOMAN"),
+                createPerfume("Perfume Woman 2", "WOMAN"),
+                createPerfume("Perfume Man 1", "MAN")
         );
         when(perfumeRepository.findAll()).thenReturn(allPerfumes);
         when(llmClient.generate(anyString())).thenReturn("""
@@ -73,9 +73,9 @@ class FraganceAgentTest {
     @Test
     void recommendPerfumes_shouldFilterByGeneroHombre() {
         List<Perfume> allPerfumes = List.of(
-                createPerfume("Perfume Woman 1", "WOMAN - PERFUME"),
-                createPerfume("Perfume Man 1", "MAN - PERFUME"),
-                createPerfume("Perfume Man 2", "MAN - PERFUME")
+                createPerfume("Perfume Woman 1", "WOMAN"),
+                createPerfume("Perfume Man 1", "MAN"),
+                createPerfume("Perfume Man 2", "MAN")
         );
         when(perfumeRepository.findAll()).thenReturn(allPerfumes);
         when(llmClient.generate(anyString())).thenReturn("""
@@ -101,8 +101,8 @@ class FraganceAgentTest {
     @Test
     void recommendPerfumes_shouldFilterByGeneroWoman() {
         List<Perfume> allPerfumes = List.of(
-                createPerfume("Perfume Woman 1", "WOMAN - PERFUME"),
-                createPerfume("Perfume Man 1", "MAN - PERFUME")
+                createPerfume("Perfume Woman 1", "WOMAN"),
+                createPerfume("Perfume Man 1", "MAN")
         );
         when(perfumeRepository.findAll()).thenReturn(allPerfumes);
         when(llmClient.generate(anyString())).thenReturn("""
@@ -127,8 +127,8 @@ class FraganceAgentTest {
     @Test
     void recommendPerfumes_shouldFilterByGeneroMan() {
         List<Perfume> allPerfumes = List.of(
-                createPerfume("Perfume Woman 1", "WOMAN - PERFUME"),
-                createPerfume("Perfume Man 1", "MAN - PERFUME")
+                createPerfume("Perfume Woman 1", "WOMAN"),
+                createPerfume("Perfume Man 1", "MAN")
         );
         when(perfumeRepository.findAll()).thenReturn(allPerfumes);
         when(llmClient.generate(anyString())).thenReturn("""
@@ -150,8 +150,8 @@ class FraganceAgentTest {
     @Test
     void recommendPerfumes_shouldReturnAll_whenGeneroUnknown() {
         List<Perfume> allPerfumes = List.of(
-                createPerfume("Perfume Woman 1", "WOMAN - PERFUME"),
-                createPerfume("Perfume Man 1", "MAN - PERFUME")
+                createPerfume("Perfume Woman 1", "WOMAN"),
+                createPerfume("Perfume Man 1", "MAN")
         );
         when(perfumeRepository.findAll()).thenReturn(allPerfumes);
         when(llmClient.generate(anyString())).thenReturn("""
@@ -173,8 +173,8 @@ class FraganceAgentTest {
     @Test
     void recommendPerfumes_shouldReturnMatchedPerfumes_whenLlmReturnsValidJson() {
         List<Perfume> catalog = List.of(
-                createPerfume("ZARA MAN BLUE", "MAN - PERFUME"),
-                createPerfume("ZARA WOMAN PINK", "WOMAN - PERFUME")
+                createPerfume("ZARA MAN BLUE", "MAN"),
+                createPerfume("ZARA WOMAN PINK", "WOMAN")
         );
         when(perfumeRepository.findAll()).thenReturn(catalog);
 
@@ -202,7 +202,7 @@ class FraganceAgentTest {
     @Test
     void recommendPerfumes_shouldReturnEmpty_whenLlmReturnsInvalidJson() {
         List<Perfume> catalog = List.of(
-                createPerfume("ZARA MAN BLUE", "MAN - PERFUME")
+                createPerfume("ZARA MAN BLUE", "MAN")
         );
         when(perfumeRepository.findAll()).thenReturn(catalog);
         when(llmClient.generate(anyString())).thenReturn("invalid json");
@@ -217,7 +217,7 @@ class FraganceAgentTest {
     @Test
     void recommendPerfumes_shouldReturnEmpty_whenLlmThrowsException() {
         List<Perfume> catalog = List.of(
-                createPerfume("ZARA MAN BLUE", "MAN - PERFUME")
+                createPerfume("ZARA MAN BLUE", "MAN")
         );
         when(perfumeRepository.findAll()).thenReturn(catalog);
         when(llmClient.generate(anyString())).thenThrow(new RuntimeException("LLM error"));
@@ -232,7 +232,7 @@ class FraganceAgentTest {
     @Test
     void recommendPerfumes_shouldSetMoodScore_whenMatched() {
         List<Perfume> catalog = List.of(
-                createPerfume("ZARA MAN BLUE", "MAN - PERFUME")
+                createPerfume("ZARA MAN BLUE", "MAN")
         );
         when(perfumeRepository.findAll()).thenReturn(catalog);
 
@@ -255,7 +255,7 @@ class FraganceAgentTest {
     void recommendPerfumes_shouldHandleNullCategory() {
         List<Perfume> allPerfumes = List.of(
                 createPerfume("Perfume Unknown", null),
-                createPerfume("Perfume Woman", "WOMAN - PERFUME")
+                createPerfume("Perfume Woman", "WOMAN")
         );
         when(perfumeRepository.findAll()).thenReturn(allPerfumes);
         when(llmClient.generate(anyString())).thenReturn("""

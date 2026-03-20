@@ -86,6 +86,47 @@ public class JsonPerfumeRepository implements PerfumeRepository {
         }
         p.setCapacity(capacities);
 
+        JsonNode mc = node.path("MainChords");
+        if (!mc.isMissingNode() && !mc.isNull()) {
+            // Unificamos todos los acordes posibles (Hombre y Mujer). Si uno no existe en el JSON, asInt(0) le pone 0%
+            p.setMainChords("Amaderado: " + mc.path("am").asInt(0) + "% | " +
+                    "Cítrico: " + mc.path("ci").asInt(0) + "% | " +
+                    "Dulce: " + mc.path("du").asInt(0) + "% | " +
+                    "Frutal: " + mc.path("fr").asInt(0) + "% | " +
+                    "Floral: " + mc.path("fl").asInt(0) + "%");
+        }
+
+        JsonNode dt = node.path("DayTime");
+        if (!dt.isMissingNode() && !dt.isNull()) {
+            p.setDayTime("Día: " + dt.path("di").asInt(0) + "% | " +
+                    "Noche: " + dt.path("no").asInt(0) + "%");
+        }
+
+        JsonNode s = node.path("Season");
+        if (!s.isMissingNode() && !s.isNull()) {
+            p.setSeason("Invierno: " + s.path("in").asInt(0) + "% | " +
+                    "Primavera: " + s.path("pr").asInt(0) + "% | " +
+                    "Verano: " + s.path("ve").asInt(0) + "% | " +
+                    "Otoño: " + s.path("ot").asInt(0) + "%");
+        }
+
+        JsonNode pj = node.path("Projection");
+        if (!pj.isMissingNode() && !pj.isNull()) {
+            p.setProjection("Íntima: " + pj.path("int").asInt(0) + "% | " +
+                    "Moderada: " + pj.path("mod").asInt(0) + "% | " +
+                    "Fuerte: " + pj.path("fue").asInt(0) + "% | " +
+                    "Enorme: " + pj.path("eno").asInt(0) + "%");
+        }
+
+        JsonNode l = node.path("Longevity");
+        if (!l.isMissingNode() && !l.isNull()) {
+            p.setLongevity("Escasa: " + l.path("esc").asInt(0) + "% | " +
+                    "Débil: " + l.path("deb").asInt(0) + "% | " +
+                    "Moderada: " + l.path("mod").asInt(0) + "% | " +
+                    "Duradera: " + l.path("dur").asInt(0) + "% | " +
+                    "Muy duradera: " + l.path("mdu").asInt(0) + "%");
+        }
+
         return p;
     }
 
