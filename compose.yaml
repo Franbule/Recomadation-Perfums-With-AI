@@ -1,12 +1,66 @@
 services:
+  pulsar:
+    image: apachepulsar/pulsar:3.3.0
+    command: bin/pulsar standalone
+    ports:
+      - "6650:6650"
+      - "8081:8080"
+    volumes:
+      - pulsar_data:/pulsar/data
+      - pulsar_conf:/pulsar/conf
+    healthcheck:
+      test: ["CMD", "bin/pulsar-admin", "brokers", "healthcheck"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      - POSTGRES_DB=fragrance
+      - POSTGRES_USER=fragrance
+      - POSTGRES_PASSWORD=fragrance
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U fragrance -d fragrance"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  adminer:
+    image: adminer:latest
+    ports:
+      - "8082:8080"
+    depends_on:
+      - postgres
+    environment:
+      - ADMINER_DEFAULT_SERVER=postgres
+
   app:
     build: .
     ports:
       - "8080:8080"
+    depends_on:
+      pulsar:
+        condition: service_healthy
+      postgres:
+        condition: service_healthy
     environment:
-      - OPENROUTER_API_KEY=${OPENROUTER_API_KEY}
+      - OPENROUTER_API_KEY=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
       - OPENROUTER_BASE_URL=https://openrouter.ai/api
       - OPENROUTER_MODEL=openrouter/free
       - SERVER_PORT=8080
-      - CORS_ALLOWED_ORIGINS=${CORS_ALLOWED_ORIGINS}
-      - API_KEY=${API_KEY}
+      - CORS_ALLOWED_ORIGINS=http://localhost:5173
+      - API_KEY=243bae54147373be0186e5b3c2d828773113ffb739eecba62b20c7646df6c6d1
+      - PULSAR_SERVICE_URL=pulsar://pulsar:6650
+      - DATABASE_URL=jdbc:postgresql://postgres:5432/fragrance
+      - DATABASE_USERNAME=fragrance
+      - DATABASE_PASSWORD=fragrance
+
+volumes:
+  postgres_data:
+  pulsar_data:
+  pulsar_conf:

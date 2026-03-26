@@ -1,7 +1,7 @@
 package com.ejemplo.backfragance.catalog.api;
 
 import com.ejemplo.backfragance.api.GenerateFraganceKidsApi;
-import com.ejemplo.backfragance.catalog.application.FraganceAgent;
+import com.ejemplo.backfragance.messaging.application.RecommendationEventService;
 import com.ejemplo.backfragance.model.Perfume;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.RestController;
@@ -12,10 +12,10 @@ import java.util.Map;
 @RestController
 public class GenerateFraganceKidsController implements GenerateFraganceKidsApi {
 
-    private final FraganceAgent fraganceAgent;
+    private final RecommendationEventService recommendationEventService;
 
-    public GenerateFraganceKidsController(FraganceAgent fraganceAgent) {
-        this.fraganceAgent = fraganceAgent;
+    public GenerateFraganceKidsController(RecommendationEventService recommendationEventService) {
+        this.recommendationEventService = recommendationEventService;
     }
 
     @Override
@@ -25,12 +25,12 @@ public class GenerateFraganceKidsController implements GenerateFraganceKidsApi {
             String animal,
             String genero) {
 
-        List<Perfume> perfumes = fraganceAgent.recommendPerfumes(Map.of(
+        List<Perfume> perfumes = recommendationEventService.recommendAndPublish(Map.of(
                 "color",      color,
                 "superheroe", superheroe,
                 "animal",     animal,
                 "genero",     genero
-        ));
+        ), "KIDS");
 
         return ResponseEntity.ok(perfumes);
     }
