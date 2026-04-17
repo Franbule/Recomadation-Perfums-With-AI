@@ -18,7 +18,7 @@ Clave API de OpenRouter configurada como variable de entorno
 ⚙️ Instalación
 Clonar el repositorio
 
-bashgit clone https://github.com/tu-usuario/back-fragance.git
+bash git clone https://github.com/Franbule/Recomadation-Perfums-With-AI-Backend.git
 cd back-fragance
 
 Configurar variables de entorno
