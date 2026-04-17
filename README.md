@@ -1,81 +1,118 @@
-Back-Fragance
+# Back-Fragance
+
 Backend de recomendación de perfumes Zara potenciado por IA que sugiere fragancias personalizadas basándose en el perfil visual y personal del usuario.
 
-🚀 Características
-Recomendaciones inteligentes: Usa modelos de IA para analizar preferencias de usuario (actitud, plan, género) y sugerir perfumes del catálogo Zara
-Análisis visual: Detecta el estilo de vestimenta mediante visión artificial procesando fotos del usuario
-API First: Desarrollo basado en contrato OpenAPI, garantizando consistencia entre documentación y código
-Arquitectura hexagonal: Diseñada con puertos y adaptadores para facilitar escalabilidad y mantenimiento
-Repositorio abstraído: Preparado para migrar de JSON en memoria a cualquier base de datos (MongoDB, PostgreSQL) sin cambios en la lógica de negocio
-Procesamiento asíncrono: Sistema de mensajería para desacoplar recomendaciones y persistencia
+---
 
-📋 Prerequisitos
-Java 21+
-Maven 3.8+
-Docker y Docker Compose
-Clave API de OpenRouter configurada como variable de entorno
+## 🚀 Características
 
-⚙️ Instalación
-Clonar el repositorio
+* 🧠 **Recomendaciones inteligentes**: IA que analiza actitud, plan, género y preferencias del usuario para sugerir perfumes del catálogo Zara
+* 👕 **Análisis visual**: visión por computadora para detectar el estilo de vestimenta a partir de imágenes
+* 📄 **API First**: contrato OpenAPI como fuente de verdad del sistema
+* 🧱 **Arquitectura hexagonal**: puertos y adaptadores para escalabilidad y mantenimiento
+* 🗄️ **Repositorio abstraído**: preparado para migrar de JSON a MongoDB/PostgreSQL sin cambios en negocio
+* ⚡ **Procesamiento asíncrono**: mensajería desacoplada para recomendaciones y persistencia
 
-bash git clone https://github.com/Franbule/Recomadation-Perfums-With-AI-Backend.git
+---
+
+## 📋 Prerrequisitos
+
+* Java 21+
+* Maven 3.8+
+* Docker y Docker Compose
+* Clave API de OpenRouter
+
+---
+
+## ⚙️ Instalación
+
+### 1. Clonar el repositorio
+
+```bash
+git clone https://github.com/Franbule/Recomadation-Perfums-With-AI-Backend.git
 cd back-fragance
+```
 
-Configurar variables de entorno
+### 2. Configurar variables de entorno
 
-Crear archivo .env en la raíz del proyecto:
-bashOPENROUTER_API_KEY=tu_clave_api_aqui
+Crear archivo `.env`:
 
-Iniciar infraestructura con Docker Compose
+```bash
+OPENROUTER_API_KEY=tu_clave_api_aqui
+```
 
-bashdocker-compose up -d
-Esto iniciará:
+### 3. Levantar infraestructura
 
-PostgreSQL (puerto 5432)
-Apache Pulsar Broker (puerto 6650)
-Pulsar Admin UI (puerto 8081)
-Adminer (puerto 8082)
+```bash
+docker-compose up -d
+```
 
+Incluye:
 
-Compilar y ejecutar la aplicación
+| Servicio        | Puerto | Descripción               |
+| --------------- | ------ | ------------------------- |
+| PostgreSQL      | 5432   | Base de datos             |
+| Pulsar Broker   | 6650   | Mensajería                |
+| Pulsar Admin UI | 8081   | Dashboard Pulsar          |
+| Adminer         | 8082   | Interfaz de base de datos |
 
-bashmvn clean install
+---
+
+### 4. Ejecutar aplicación
+
+```bash
+mvn clean install
 mvn spring-boot:run
-La aplicación estará disponible en http://localhost:8080
+```
 
-🐳 Servicios Docker
-ServicioPuertoCredencialesPostgreSQL5432DB: fragrance, User: fragrance, Pass: fragranceAdminer8082Interfaz web para gestión de BDPulsar Broker6650MensajeríaPulsar Admin UI8081Dashboard de PulsarAPI8080Backend principal
+📍 App: [http://localhost:8080](http://localhost:8080)
 
-📚 Documentación API
-Una vez iniciada la aplicación, accede a la documentación interactiva en:
-Swagger UI: http://localhost:8080/swagger-ui.html
-Endpoints Principales
-GET /generateFragance
-Genera recomendaciones de perfumes basadas en el perfil del usuario.
-Parámetros de consulta (todos requeridos):
+---
 
-actitud (String): Personalidad/actitud del usuario (ej: "aventurera", "elegante", "casual")
-plan (String): Contexto de uso (ej: "cena romántica", "trabajo", "deporte")
-look (String): Estilo de vestimenta (ej: "formal", "urbano", "bohemio")
-genero (String): Género del usuario (ej: "hombre", "mujer", "unisex")
+## 📚 API
 
-Respuesta: Array de objetos Perfume
-Ejemplo:
-bashcurl "http://localhost:8080/generateFragance?actitud=elegante&plan=cena&look=formal&genero=mujer"
+### Swagger
 
-POST /generateLook
-Analiza una fotografía para detectar el estilo de vestimenta del usuario.
-Body: multipart/form-data
+[http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html)
 
-foto (file, requerido): Imagen del usuario
+---
 
-Respuesta: String describiendo el estilo detectado
-Ejemplo:
-bashcurl -X POST http://localhost:8080/generateLook \
+### GET `/generateFragance`
+
+Genera recomendaciones de perfumes.
+
+**Parámetros:**
+
+| Parámetro | Tipo   | Ejemplo        |
+| --------- | ------ | -------------- |
+| actitud   | String | elegante       |
+| plan      | String | cena romántica |
+| look      | String | formal         |
+| genero    | String | mujer          |
+
+**Ejemplo:**
+
+```bash
+curl "http://localhost:8080/generateFragance?actitud=elegante&plan=cena&look=formal&genero=mujer"
+```
+
+---
+
+### POST `/generateLook`
+
+Detecta estilo de vestimenta desde imagen.
+
+```bash
+curl -X POST http://localhost:8080/generateLook \
   -F "foto=@mi_foto.jpg"
-🗂️ Modelo de Datos
-Perfume
-json{
+```
+
+---
+
+## 🗂️ Modelo de Datos
+
+```json
+{
   "NameProduct": "ZARA VIBRANT LEATHER EAU DE PARFUM",
   "Price": 15.95,
   "Description": "Una fragancia intensa con notas de cuero y especias",
@@ -85,124 +122,97 @@ json{
   "ProductLink": "https://www.zara.com/...",
   "Category": "MAN"
 }
-🏗️ Arquitectura del Proyecto
-src/main/
-├── java/com/ejemplo/backfragance/
-│   ├── actitud/           # Módulo de recomendaciones
-│   │   ├── adapter/       # Adaptadores (controllers, consumers)
-│   │   ├── domain/        # Lógica de negocio y agentes IA
-│   │   └── port/          # Interfaces de puertos
-│   ├── catalog/           # Módulo de catálogo de perfumes
-│   │   ├── adapter/       # Repositorio JSON
-│   │   └── port/          # Interface PerfumeRepository
-│   ├── look/              # Módulo de análisis visual
-│   ├── plan/              # Módulo de clasificación de contexto
-│   ├── api/               # Interfaces generadas por OpenAPI
-│   └── model/             # DTOs generados automáticamente
-└── resources/
-    ├── openapi/
-    │   └── openapi-fragrance.yaml   # Contrato API (fuente de verdad)
-    └── data/
-        └── perfumes_zara.json       # Catálogo de perfumes
-Arquitectura Hexagonal
-El proyecto sigue una arquitectura de puertos y adaptadores:
+```
 
-Puertos de entrada (driving): Controllers que implementan las interfaces generadas por OpenAPI
-Puertos de salida (driven): Interfaces de repositorio, agentes IA, productores de eventos
-Adaptadores de entrada: REST Controllers, Pulsar Consumers
-Adaptadores de salida: PerfumeRepositoryJson, FraganceAgent, PlanAgent, Pulsar Producers
+---
 
-Contract-First Development:
-El archivo openapi-fragrance.yaml es la fuente de verdad
-Los controllers implementan las interfaces generadas (sin anotaciones manuales)
-Cambios → editar YAML → regenerar código con mvn clean install
+## 🏗️ Arquitectura
 
+### Estructura del proyecto
 
-Separación de Responsabilidades:
-Agentes IA: lógica de razonamiento y prompts
-Repositorios: abstracción de acceso a datos
-Controllers: enrutamiento e implementación de contratos
-Consumers: procesamiento asíncrono de eventos
+```
+src/main/java/com/ejemplo/backfragance/
+├── actitud/   # Recomendaciones IA
+├── catalog/   # Catálogo perfumes
+├── look/      # Análisis visual
+├── plan/      # Clasificación contexto
+├── api/       # OpenAPI generated
+└── model/     # DTOs
+```
 
+---
 
-Configuración de IA:
-Dos beans de ChatModel: uno para texto, otro para visión
-Provider: OpenRouter con modelos free-tier
-Base URL: https://openrouter.ai/api/v1 (incluye /api/v1)
-FraganceAgent: maneja unwrapping de markdown y fuzzy matching de nombres
-PlanAgent: clasifica descripciones libres en categorías de plan
+### Arquitectura hexagonal
 
+* **Puertos de entrada**: Controllers OpenAPI
+* **Puertos de salida**: repositorios, IA, eventos
+* **Adaptadores**: REST, Pulsar consumers/producers
 
-Gestión de Datos:
-Seed data en perfumes_zara.json con estructura jerárquica para categoría infantil
-Script Python para generación/transformación de datos
-PostgreSQL para persistencia de recomendaciones históricas
+---
 
-🔧 Configuración
-application.properties
-properties# OpenRouter AI
+### Conceptos clave
+
+* 📌 Contract-first con OpenAPI
+* 🤖 Agentes IA separados (texto / visión)
+* 🗄️ Repositorios intercambiables
+* ⚡ Procesamiento asíncrono con Pulsar
+
+---
+
+## ⚙️ Configuración
+
+```properties
 spring.ai.openai.api-key=${OPENROUTER_API_KEY}
 spring.ai.openai.base-url=https://openrouter.ai/api/v1
 spring.ai.openai.chat.options.model=meta-llama/llama-3.2-3b-instruct:free
 
-# Springdoc
 springdoc.api-docs.path=/api-docs
 springdoc.swagger-ui.path=/swagger-ui.html
-🧪 Testing
-bash# Ejecutar tests (usa @MockitoBean en lugar de @MockBean deprecado)
+```
+
+---
+
+## 🧪 Testing
+
+```bash
 mvn test
-
-# Con coverage
 mvn clean verify
-🔄 Workflow de Desarrollo
-Actualizar código de la aplicación
-bashdocker-compose up -d --build app
-Cambios en la infraestructura (PostgreSQL, Pulsar)
-bashdocker-compose up -d
-Regenerar código desde OpenAPI
-bashmvn clean install
-IntelliJ reconocerá automáticamente las fuentes generadas gracias a build-helper-maven-plugin.
-📝 GitLab Workflow
-bash# Crear feature branch
-git checkout -b feature/nueva-funcionalidad
+```
 
-# Desarrollo y commits...
+---
 
-# Antes de mergear, rebase con develop
-git fetch origin
-git rebase origin/develop
+## 🔄 Workflow
 
-# Push y crear Merge Request
-git push origin feature/nueva-funcionalidad
+```bash
+docker-compose up -d --build app
+mvn clean install
+```
 
-Usar squash commits al mergear
-Eliminar la rama tras el merge
-Las variables de CI/CD están configuradas como secretos enmascarados
+---
 
-🚀 Roadmap
- Arquitectura hexagonal con módulos
- Integración con Spring AI + OpenRouter
- Sistema de mensajería con Apache Pulsar
- Persistencia en PostgreSQL
- Análisis visual con modelo de visión
- Clasificación de contexto (PlanAgent)
- Migración a modelos de pago para mayor estabilidad
- Implementar RAG para búsqueda semántica en catálogos grandes
- Sistema de cache para recomendaciones frecuentes
- Endpoints de gestión de catálogo (CRUD perfumes)
- Análisis de tendencias y feedback de usuarios
- Soporte multiidioma
+## 🚀 Roadmap
 
-🤝 Contribuciones
-Las contribuciones son bienvenidas. Por favor:
+* Arquitectura hexagonal completa
+* Integración Spring AI + OpenRouter
+* Persistencia PostgreSQL
+* Análisis visual avanzado
+* RAG para catálogo semántico
+* Cache de recomendaciones
+* CRUD de perfumes
+* Multiidioma
 
-Fork el proyecto
-Crea una rama para tu feature (git checkout -b feature/AmazingFeature)
-Commit tus cambios (git commit -m 'Add some AmazingFeature')
-Push a la rama (git push origin feature/AmazingFeature)
-Abre un Pull Request
+---
 
-Revisor de código: @AlejandroCalderón
+## 🤝 Contribuciones
 
-👥 Autores
-Francisco Bueno - Desarrollo inicial y arquitectura
+1. Fork
+2. Branch: `feature/nueva-feature`
+3. Commit
+4. Push
+5. Pull Request
+
+---
+
+## 👥 Autor
+
+Francisco Bueno
